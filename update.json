@@ -1,9 +1,9 @@
 {
- "n": 2611271703,
- "v": "2026.11.27 17:03",
- "file": "tehkarta-2611271703.tkz",
- "sha256": "260d4ddc2c964f3c59ceaf13312559052151d2d62c51cdd8372a207184cb1441",
- "sig": "1XMWDL/75CYeExQDbnROOXqI9GQcC0JuzFxgoi4PVcnFTjE1qxRNkQPVIasQ1LnmOpYJwdZFogcZfqiwnflHBA==",
- "size": 2850326,
- "notes": "Объёмный вид: сторона петель определяется и по петле, нарисованной отдельной деталью на боковине; если петель в файле нет — программа пишет об этом"
+ "n": 2611301302,
+ "v": "2026.11.30 13:02",
+ "file": "tehkarta-2611301302.tkz",
+ "sha256": "8488293d583c804038623a581ad9374434885896f5e893464cb614ab71ba8c70",
+ "sig": "H+iTsCDeh3CieROZvcTbRz8NR5Nw7lHhHLWJtVW4ta8YzZ2dyGmtIDOQgf90uM6QcO/reOe+IdXX1sXCkz2tCw==",
+ "size": 2850962,
+ "notes": "Смена пароля человеку: программа отдельным окном сообщает, сменён пароль или нет, и показывает, каким он стал"
 }
