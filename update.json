@@ -1,9 +1,9 @@
 {
- "n": 2611301337,
- "v": "2026.11.30 13:37",
- "file": "tehkarta-2611301337.tkz",
- "sha256": "da0e9fa4584a6e435c135eca78b420f8197b4b1c1544d8333df901c23401aa8f",
- "sig": "S9YvOwgyvgy6HS7F05pfSWYZIYMARepFNDKG6inAu/kaT6XhNrnYwA/EXOaq71LNqbuWh/n0mHL+H6M3H2FsBw==",
- "size": 2851726,
- "notes": "В заказе появилась галочка «Заказ собран»: пока её нет, на карточке заказа написано «собирается», после — «заказ готов»"
+ "n": 2611301403,
+ "v": "2026.11.30 14:03",
+ "file": "tehkarta-2611301403.tkz",
+ "sha256": "72814571667b2b9fb05b983f2fbaec7923d0d36bd5f06dc7498b34f38e916335",
+ "sig": "XI5OFYnRc6nzYQuqGjrX2CXq3gT5HU+AS1rKuXTzwlZDI0zU80bpqIVlOuuVXb0jrjZgsNHuDOCpLy/cpCbFAg==",
+ "size": 2852280,
+ "notes": "В заказе — площадь деталей в обоях по видам и «Всего деталей в обоях», как у крашеных. В «Итоге» модели — строка: сколько позиций, площадь под краску и под обои"
 }
