@@ -1,9 +1,9 @@
 {
- "n": 2611301403,
- "v": "2026.11.30 14:03",
- "file": "tehkarta-2611301403.tkz",
- "sha256": "72814571667b2b9fb05b983f2fbaec7923d0d36bd5f06dc7498b34f38e916335",
- "sig": "XI5OFYnRc6nzYQuqGjrX2CXq3gT5HU+AS1rKuXTzwlZDI0zU80bpqIVlOuuVXb0jrjZgsNHuDOCpLy/cpCbFAg==",
- "size": 2852280,
- "notes": "В заказе — площадь деталей в обоях по видам и «Всего деталей в обоях», как у крашеных. В «Итоге» модели — строка: сколько позиций, площадь под краску и под обои"
+ "n": 2611301437,
+ "v": "2026.11.30 14:37",
+ "file": "tehkarta-2611301437.tkz",
+ "sha256": "2fb7b40226a4de8410465222f2a745a9d72c8fb563796e2e02b9d20e3634a9a5",
+ "sig": "Hp1Cm3jZk4NLQcIH94li++tGwkCwMH8zJCdLo1q7RtvuW1UnllsEY/29caVIdfRMDrrOEQ9xQFkAVzH8ZbhpCA==",
+ "size": 2852482,
+ "notes": "Строка «Шлифовка-Грунд-Краска-Полировка М2» считает только крашеные детали: детали в обоях в неё больше не входят"
 }
