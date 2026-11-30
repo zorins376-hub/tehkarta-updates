@@ -1,9 +1,9 @@
 {
- "n": 2611301302,
- "v": "2026.11.30 13:02",
- "file": "tehkarta-2611301302.tkz",
- "sha256": "8488293d583c804038623a581ad9374434885896f5e893464cb614ab71ba8c70",
- "sig": "H+iTsCDeh3CieROZvcTbRz8NR5Nw7lHhHLWJtVW4ta8YzZ2dyGmtIDOQgf90uM6QcO/reOe+IdXX1sXCkz2tCw==",
- "size": 2850962,
- "notes": "Смена пароля человеку: программа отдельным окном сообщает, сменён пароль или нет, и показывает, каким он стал"
+ "n": 2611301337,
+ "v": "2026.11.30 13:37",
+ "file": "tehkarta-2611301337.tkz",
+ "sha256": "da0e9fa4584a6e435c135eca78b420f8197b4b1c1544d8333df901c23401aa8f",
+ "sig": "S9YvOwgyvgy6HS7F05pfSWYZIYMARepFNDKG6inAu/kaT6XhNrnYwA/EXOaq71LNqbuWh/n0mHL+H6M3H2FsBw==",
+ "size": 2851726,
+ "notes": "В заказе появилась галочка «Заказ собран»: пока её нет, на карточке заказа написано «собирается», после — «заказ готов»"
 }
