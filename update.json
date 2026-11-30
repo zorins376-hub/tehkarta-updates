@@ -1,9 +1,9 @@
 {
- "n": 2611301456,
- "v": "2026.11.30 14:56",
- "file": "tehkarta-2611301456.tkz",
- "sha256": "f24ddca10a62db41b7ed0719e7add132a52509329ed1487b97acc04fa7c3b583",
- "sig": "Sj+IywVGNMPdeMYPI6rOC8F/YjySMg2TRHqePB3/gHcJDeSPuPEtAXf4/97Y4NRzT8VjVPFergJ4TeooyAA8CQ==",
- "size": 2853637,
- "notes": "Поле «Модель, исполнение» у позиции заказа заполняется само: полные названия обоев и краски фасадов из карточки модели"
+ "n": 2611301540,
+ "v": "2026.11.30 15:40",
+ "file": "tehkarta-2611301540.tkz",
+ "sha256": "5bf9a04bf20975cd004faee9698dc06a62f5ff9dcd1b97471306375dcb477584",
+ "sig": "LnYS2tHn7GI+t8vG/elYJJSd/KCq7B6B7/CUEFQ64H/RAAmAQhbsHQBNBKvFe/oxMXu0gbbVHUIhqvTceD6nBg==",
+ "size": 2853717,
+ "notes": "Поле «Модель, исполнение» у позиции заказа — красным и в несколько строк, название декора видно целиком"
 }
