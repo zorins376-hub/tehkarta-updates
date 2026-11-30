@@ -1,9 +1,9 @@
 {
- "n": 2611301437,
- "v": "2026.11.30 14:37",
- "file": "tehkarta-2611301437.tkz",
- "sha256": "2fb7b40226a4de8410465222f2a745a9d72c8fb563796e2e02b9d20e3634a9a5",
- "sig": "Hp1Cm3jZk4NLQcIH94li++tGwkCwMH8zJCdLo1q7RtvuW1UnllsEY/29caVIdfRMDrrOEQ9xQFkAVzH8ZbhpCA==",
- "size": 2852482,
- "notes": "Строка «Шлифовка-Грунд-Краска-Полировка М2» считает только крашеные детали: детали в обоях в неё больше не входят"
+ "n": 2611301456,
+ "v": "2026.11.30 14:56",
+ "file": "tehkarta-2611301456.tkz",
+ "sha256": "f24ddca10a62db41b7ed0719e7add132a52509329ed1487b97acc04fa7c3b583",
+ "sig": "Sj+IywVGNMPdeMYPI6rOC8F/YjySMg2TRHqePB3/gHcJDeSPuPEtAXf4/97Y4NRzT8VjVPFergJ4TeooyAA8CQ==",
+ "size": 2853637,
+ "notes": "Поле «Модель, исполнение» у позиции заказа заполняется само: полные названия обоев и краски фасадов из карточки модели"
 }
