@@ -1,9 +1,9 @@
 {
- "n": 2612020133,
- "v": "2026.12.02 01:33",
- "file": "tehkarta-2612020133.tkz",
- "sha256": "7a863181e620bcd081889ed9035ea4bae28129c9491a3d188e6fc66aeb1c0752",
- "sig": "c0QVQeCrHhiiYQG7/wbpQJPwlLqxPgmLZ+R5pc1wP9m/6d3Ov9EngrjwVKXunXwT3NdrOuGhon/8Q8B0SO9uBw==",
- "size": 2873594,
- "notes": "Окно печати этикеток — на весь экран: крупный список, счётчик блоков, большая кнопка следующего блока"
+ "n": 2612020137,
+ "v": "2026.12.02 01:37",
+ "file": "tehkarta-2612020137.tkz",
+ "sha256": "da0d449cfa19a61f9381bb7d2cd883bc2bfa4e37bfcd5d262f4a42246075c54d",
+ "sig": "g1oxj9l6UTLQd3Dc42rhVIYDJoVs25iHeLf7SzvxZ1UcYHv0pLgtpM8TndosgWYb3C2HYdyjWAmAN/4OQoiXDA==",
+ "size": 2873591,
+ "notes": "Окно этикеток: кнопка «Печатать» наверху"
 }
