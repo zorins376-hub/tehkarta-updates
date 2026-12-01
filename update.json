@@ -1,9 +1,9 @@
 {
- "n": 2612020300,
- "v": "2026.12.02 03:00",
- "file": "tehkarta-2612020300.tkz",
- "sha256": "0073c82521bf0e85d27aa378d8bacf7a3433926091f0db2d929d03fddafb116a",
- "sig": "rgU1S4EAAGmSiwPxJxw/2CGoDz+Ox0ylqXpFw2T4M86mKA+pD7eP8IhGT+N3l42CR8vWmLwbyCb1Chp6We2pAQ==",
- "size": 2894200,
- "notes": "Окно коробок: для каждой коробки подбирается магазин и бумага станка, видна развёртка для сверки со станком, заказ можно выгрузить одним файлом"
+ "n": 2612020307,
+ "v": "2026.12.02 03:07",
+ "file": "tehkarta-2612020307.tkz",
+ "sha256": "37c84fbda9274e66afa4f6aa0f500bcdf45cbb1ce0ac9b5ee5c98220daa2c0d3",
+ "sig": "+cHc+mCgCK/n5JRtHYqVKuT/wmVwzIxsBytPf6rJMEIQARnMASTrgqSxRvsu+lIkwv3QMEwmCxUy8leuHX7CBA==",
+ "size": 2894993,
+ "notes": "Если вышла новая версия, а открыто окно, программа показывает полоску «Программа обновилась — закрой окно» с кнопкой перезагрузки"
 }
