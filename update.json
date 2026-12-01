@@ -1,9 +1,9 @@
 {
- "n": 2612020342,
- "v": "2026.12.02 03:42",
- "file": "tehkarta-2612020342.tkz",
- "sha256": "4ca838d4c41c52467deef1dac2220a55fc5ebf3724c5747999a2799f6a5f1079",
- "sig": "ixzzpiTJrsFMp4tSDpKNHW5pZKiAFQ0VaQG/Zv2YPjKzOqqeJAz2TkZjqoCXe1FdfRxrNvmfz74T0q4y6ibXAg==",
- "size": 2903304,
- "notes": "Коробка: запас на сторону ставится сам — крашеное изделие 2 см, в обоях 1 см; с ним идут размеры в файл коробочного станка"
+ "n": 2612020345,
+ "v": "2026.12.02 03:45",
+ "file": "tehkarta-2612020345.tkz",
+ "sha256": "a58ff8d4ee932873d52932cd3f01f5b0b3483a9cc4fe404bcb9fe19cf8a9a618",
+ "sig": "QHrVupXLpSfPwbdteeomO7jjhqaM13slI0q3dG63dhMgHJ9TM4umaOe31jrdG3ozWkRI5VWn9t+7g1DuXOfyDw==",
+ "size": 2904129,
+ "notes": "Окно коробок: файлы каждого заказа кладутся в свою папку с номером заказа"
 }
