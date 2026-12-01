@@ -1,9 +1,9 @@
 {
- "n": 2612020307,
- "v": "2026.12.02 03:07",
- "file": "tehkarta-2612020307.tkz",
- "sha256": "37c84fbda9274e66afa4f6aa0f500bcdf45cbb1ce0ac9b5ee5c98220daa2c0d3",
- "sig": "+cHc+mCgCK/n5JRtHYqVKuT/wmVwzIxsBytPf6rJMEIQARnMASTrgqSxRvsu+lIkwv3QMEwmCxUy8leuHX7CBA==",
- "size": 2894993,
- "notes": "Если вышла новая версия, а открыто окно, программа показывает полоску «Программа обновилась — закрой окно» с кнопкой перезагрузки"
+ "n": 2612020320,
+ "v": "2026.12.02 03:20",
+ "file": "tehkarta-2612020320.tkz",
+ "sha256": "dbbcc2e3cff44b68010a0638dbe302869db13ac8f6fbe93bd9ae6ebc8a4b8255",
+ "sig": "cKnbPfY7r9XXhOXxweu/aEAKRHT6c4ModWQonDuVjfHWv1Y4y0k+7gdHeogmXu9Yj90reQQuQ/1d/KfRzbnGAA==",
+ "size": 2899786,
+ "notes": "Окно коробок: галочка «Коробки готовы» по заказу и сворачивание карточек; на карточке заказа у всех видна отметка «коробки ✓»"
 }
