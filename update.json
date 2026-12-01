@@ -1,9 +1,9 @@
 {
- "n": 2612020445,
- "v": "2026.12.02 04:45",
- "file": "tehkarta-2612020445.tkz",
- "sha256": "bcaa369de57070f0a30a5dc11b741c6587da30d1d9fe95d366f70826e80398ae",
- "sig": "3ld1O8RjQKWCiEZBJZW+SVIsCfH3Joso0nSdDBqi7fSY/coRwnYIcD9QvvYDeKhmS7fX8T4t5cwmh/sLxmfzBw==",
- "size": 2920137,
- "notes": "Кнопки «Коробки для станка», «Фасады для ЧПУ» и «Открыть окно маляра» теперь работают и в программе на компьютере: окно открывается в этом же окне, обратно — в тот же заказ"
+ "n": 2612020452,
+ "v": "2026.12.02 04:52",
+ "file": "tehkarta-2612020452.tkz",
+ "sha256": "ad99ae1c401a8884ba879ec03ba815f1c6675e7fb8a7f48abc39f0be4241bbdb",
+ "sig": "S6T93lhqqv+wNBYnczBMr+06s4hMa2GQ2tJ9DoKbr+XDeJNgdL94BWpPPyBOYwI79oYN+JELQkPFMSmOAKrkBg==",
+ "size": 2920552,
+ "notes": "Окно ЧПУ: в размере фасада длинная сторона всегда первая"
 }
