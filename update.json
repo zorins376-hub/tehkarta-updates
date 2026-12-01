@@ -1,9 +1,9 @@
 {
- "n": 2612020452,
- "v": "2026.12.02 04:52",
- "file": "tehkarta-2612020452.tkz",
- "sha256": "ad99ae1c401a8884ba879ec03ba815f1c6675e7fb8a7f48abc39f0be4241bbdb",
- "sig": "S6T93lhqqv+wNBYnczBMr+06s4hMa2GQ2tJ9DoKbr+XDeJNgdL94BWpPPyBOYwI79oYN+JELQkPFMSmOAKrkBg==",
- "size": 2920552,
- "notes": "Окно ЧПУ: в размере фасада длинная сторона всегда первая"
+ "n": 2612020502,
+ "v": "2026.12.02 05:02",
+ "file": "tehkarta-2612020502.tkz",
+ "sha256": "4a21e4bc90f241eadf64c8f3643fd6a1353d2990cd6406e8b0241f3724fe33c8",
+ "sig": "iAQLBrryhap9dhjwtisQMrg1LQIG+SaJZaarSFUJOOM5K4z5juBLHYgxosFobdbAySp5P/xtkENF87J2FVB0DA==",
+ "size": 2924078,
+ "notes": "Окно ЧПУ: галочка «Фасады готовы» (в программе у всех отметка «ЧПУ ✓»), убран блок «Всего по заказу», фасад пишется как «размер × размер = шт.» красным"
 }
