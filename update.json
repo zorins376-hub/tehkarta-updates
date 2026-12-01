@@ -1,9 +1,9 @@
 {
- "n": 2612020422,
- "v": "2026.12.02 04:22",
- "file": "tehkarta-2612020422.tkz",
- "sha256": "a620fc128efab14f545686368081d3f98e9cdff26fc7d2cd1e53510d7d8f263a",
- "sig": "1uGZnJ8NKcpb97OLl24A7r2YPg1DJbCYzCyZBErwP5GeiPiV0qrczW9rBpMjgVkYLgpN0cxOL6yUskHLtfyhCQ==",
- "size": 2910036,
- "notes": "Окно коробок: файлы по папкам Люкс / Эконом / LED, отбор по типу, последний заказ сверху. В заказе убрана галочка «Заказ выполнен». В списке заказов последний заказ сверху"
+ "n": 2612020439,
+ "v": "2026.12.02 04:39",
+ "file": "tehkarta-2612020439.tkz",
+ "sha256": "7bc7b4d9f59638402be959f322969efe31994a4849b8b3f13e50e3177798162f",
+ "sig": "z2LysoL7XUBiFCk2FuIO+uVwW6cSGmW8xxWPDqRJ1PS9cpOjx8nB2yQh0O9iE+VgJrUOB7thOhunU/PJoETtBw==",
+ "size": 2919670,
+ "notes": "Роль «ЧПУ» и окно ЧПУ: фасады по заказам (детали из МДФ «1 сторон» и «2 сторон»), их размеры и количество — итогом по размерам и по моделям"
 }
