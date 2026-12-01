@@ -1,9 +1,9 @@
 {
- "n": 2612012158,
- "v": "2026.12.01 21:58",
- "file": "tehkarta-2612012158.tkz",
- "sha256": "d22b122bb9a21fa6329e2a5b6b5c3a8c69d148fa862ae090286064a61defef21",
- "sig": "XgTb4Fay2az06uGyUVovbPygji8KmbyuGXY+XmOg+U3azwY9ifIAn0yoyJ+4uJmwTy6Nr8cTcUB31xSCUZ/NCQ==",
- "size": 2855671,
- "notes": "Модель из Базиса: назначенный материал с другим названием запоминается и в следующий раз подставляется сам"
+ "n": 2612012219,
+ "v": "2026.12.01 22:19",
+ "file": "tehkarta-2612012219.tkz",
+ "sha256": "fe7f243a8e7ab1fd8d620dde559b05e5917673112086086be63d401d672e5e18",
+ "sig": "A8FYMQis/KlD1cmDpGsacAKSqfs4Z0kxYUvpxuyVPiDP/CbLwkQrvtqjRy1LxycVjsI6/RfBb7DFRAte+SRpBA==",
+ "size": 2862237,
+ "notes": "Заказ: кнопка «Этикетки на коробки» — 75 × 120 мм, по две на каждое изделие, с QR-кодом названия"
 }
