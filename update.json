@@ -1,9 +1,9 @@
 {
- "n": 2612020345,
- "v": "2026.12.02 03:45",
- "file": "tehkarta-2612020345.tkz",
- "sha256": "a58ff8d4ee932873d52932cd3f01f5b0b3483a9cc4fe404bcb9fe19cf8a9a618",
- "sig": "QHrVupXLpSfPwbdteeomO7jjhqaM13slI0q3dG63dhMgHJ9TM4umaOe31jrdG3ozWkRI5VWn9t+7g1DuXOfyDw==",
- "size": 2904129,
- "notes": "Окно коробок: файлы каждого заказа кладутся в свою папку с номером заказа"
+ "n": 2612020349,
+ "v": "2026.12.02 03:49",
+ "file": "tehkarta-2612020349.tkz",
+ "sha256": "7d7078da4fdfe12260428db8b6bc52560b397483369e489f0ff5b65470bf2ffd",
+ "sig": "6ZQbOK12ATavxhEN1QhMTMb+ZN6y45J+K5OVCvemQEq4Y3/2zR96Dwk2ueQwI1csLSM2Lg2dxpdhrRPmUxRSBw==",
+ "size": 2906580,
+ "notes": "Запас коробки (краска 2 см, обои 1 см на сторону) — только в файле станка и в окне коробочника; расчёт упаковки в программе снова без него. Окно коробок само подбирает положение коробки по бумаге станка"
 }
