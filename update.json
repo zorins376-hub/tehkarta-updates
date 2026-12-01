@@ -1,9 +1,9 @@
 {
- "n": 2612012317,
- "v": "2026.12.01 23:17",
- "file": "tehkarta-2612012317.tkz",
- "sha256": "6ad52c15069b9e22906f8f080363a55cb64f911b8b3b3f7ad70f65cb5ba4ef38",
- "sig": "ELT36B9hwhwppZINp9wVXx5PSfGhp9I4RyLzfAvy6g6VDFhiZx5RwkETjbKFaRxFScKYnl756oeF+XgaRCziAg==",
- "size": 2868538,
- "notes": "Этикетки на коробки печатаются сразу на принтер этикеток главного компьютера, без окна печати; принтер выбирается один раз"
+ "n": 2612020021,
+ "v": "2026.12.02 00:21",
+ "file": "tehkarta-2612020021.tkz",
+ "sha256": "fbd5b48e5a21cd9f7b984f204b42b5eba288c040e8abdee4a81808f81a7be844",
+ "sig": "p/Pmw0Ac0YKAl7Ngr3KNKhfvc9bxeqMHbEkl73/Zxcpa8Oamw63QMoVrtglX5QgQj42I+Mb6rF+pvcC3j1msDw==",
+ "size": 2869171,
+ "notes": "Этикетка на коробку: название модели максимально крупно, добавлена дата печати, крупная ширина и габариты убраны"
 }
