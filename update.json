@@ -1,9 +1,9 @@
 {
- "n": 2612012219,
- "v": "2026.12.01 22:19",
- "file": "tehkarta-2612012219.tkz",
- "sha256": "fe7f243a8e7ab1fd8d620dde559b05e5917673112086086be63d401d672e5e18",
- "sig": "A8FYMQis/KlD1cmDpGsacAKSqfs4Z0kxYUvpxuyVPiDP/CbLwkQrvtqjRy1LxycVjsI6/RfBb7DFRAte+SRpBA==",
- "size": 2862237,
- "notes": "Заказ: кнопка «Этикетки на коробки» — 75 × 120 мм, по две на каждое изделие, с QR-кодом названия"
+ "n": 2612012317,
+ "v": "2026.12.01 23:17",
+ "file": "tehkarta-2612012317.tkz",
+ "sha256": "6ad52c15069b9e22906f8f080363a55cb64f911b8b3b3f7ad70f65cb5ba4ef38",
+ "sig": "ELT36B9hwhwppZINp9wVXx5PSfGhp9I4RyLzfAvy6g6VDFhiZx5RwkETjbKFaRxFScKYnl756oeF+XgaRCziAg==",
+ "size": 2868538,
+ "notes": "Этикетки на коробки печатаются сразу на принтер этикеток главного компьютера, без окна печати; принтер выбирается один раз"
 }
