@@ -1,9 +1,9 @@
 {
- "n": 2612020028,
- "v": "2026.12.02 00:28",
- "file": "tehkarta-2612020028.tkz",
- "sha256": "80eb8b2ae0522caba8413c7054ac08a001ad4519f7f56194270ee7683de61bf6",
- "sig": "u/PHFZMCe0xXlf/bpzQrsuVgwyDS4QsMOCdCPv4ZWDHMsn9FSfSpvS2JrbJeQPCflGalkew9E52bJOoFhyerCA==",
- "size": 2869223,
- "notes": "Этикетка на коробку: название модели ещё крупнее"
+ "n": 2612020056,
+ "v": "2026.12.02 00:56",
+ "file": "tehkarta-2612020056.tkz",
+ "sha256": "20fde1dddf390d4ce8f14ee50eee4e8c715fca48765faf7dccbb6d596325ecf1",
+ "sig": "LJD9yYKFf2ib8/eLPY1bjrZXbPWIoRCARFavZQaA5SyzS/tAzwZEFwwuxNGgk7Hpk58yjWRk4stEzM7wgXtBBQ==",
+ "size": 2869281,
+ "notes": "Этикетка на коробку: исполнение убрано, QR-код наверху, название занимает всё до нижнего края"
 }
