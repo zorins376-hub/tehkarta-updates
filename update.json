@@ -1,9 +1,9 @@
 {
- "n": 2612020140,
- "v": "2026.12.02 01:40",
- "file": "tehkarta-2612020140.tkz",
- "sha256": "e0c704770290f3f3c1778ff57fc3f45ebfa318850bdcd6452d7e734261139a35",
- "sig": "mMAg7RQQf1Ab6Webp5erhyamCzULRR582tDrCrw8tqc2K55zX3x9mu0XxkYnUid0zkZWTOrS9kcY+A/qzjdACg==",
- "size": 2874236,
- "notes": "Окно этикеток: предпросмотр этикетки"
+ "n": 2612020141,
+ "v": "2026.12.02 01:41",
+ "file": "tehkarta-2612020141.tkz",
+ "sha256": "9618fc3c20e768275e253b4bde4645e13e688ef593cf8fb56152c34b7494ccdc",
+ "sig": "fNWid/8AP2TLvD+36j2ubnDSOqRC/+ilcmeyrPzr0bSVk6RAGluCp3VwFuDsaN0BMmHW8b5AMWdJwQCRIMdsDw==",
+ "size": 2874416,
+ "notes": "Окно этикеток: после «Печатать» сразу открывается окно блоков и ждёт Enter, первый блок сам не печатается"
 }
