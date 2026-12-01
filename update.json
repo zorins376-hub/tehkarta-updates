@@ -1,9 +1,9 @@
 {
- "n": 2612020143,
- "v": "2026.12.02 01:43",
- "file": "tehkarta-2612020143.tkz",
- "sha256": "63b8b93e8dfc9b5c9363a09c3e799edbe41feac89a20f2212d545cc43fa6d0b4",
- "sig": "9Y/ySQyoMFVCxtZaeofC2wrbX9hOOMiNYI28Rt7DXh5tDOHLNXHz0cjSdOsZhuDty/Y3WGQt2nZuXNaCDqSQAg==",
- "size": 2874738,
- "notes": "Заказ: кнопка «Этикетка на упаковку» перенесена наверх, рядом с номером заказа"
+ "n": 2612020245,
+ "v": "2026.12.02 02:45",
+ "file": "tehkarta-2612020245.tkz",
+ "sha256": "e1184bcc921a9d24f1be216f55a0bd1b9557308bf5f6c55a91dd7c20a36ceec7",
+ "sig": "8D3WGYraQpy6/+eblhtJ34MMwLBap1ShNwWLc3TAxNGnnWOeAXma+Zm8kXj/IEeUlmQHfk91ejdPbqN32NueCg==",
+ "size": 2890981,
+ "notes": "Роль «коробка» и окно коробочного станка: размеры коробок по заказам и выгрузка файлов для станка в его папку"
 }
