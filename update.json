@@ -1,9 +1,9 @@
 {
- "n": 2612020126,
- "v": "2026.12.02 01:26",
- "file": "tehkarta-2612020126.tkz",
- "sha256": "a1515a0ea940e5e772db5932bfff74395a6a4dee15e7454d905a6661d0306d93",
- "sig": "ElzdwD2/T7y/Ivfsv7bAsvTFWrltmY0H1eG5Zgx78JTuH412qWsE2v6Z9sERnE1toq/EUMs8z6fjVNi35AoJAA==",
- "size": 2872174,
- "notes": "Этикетки без окна печати Windows на принтер этого компьютера (через помощника печати). Факт маляра: расход на 1 м² выше расчётного — красным"
+ "n": 2612020133,
+ "v": "2026.12.02 01:33",
+ "file": "tehkarta-2612020133.tkz",
+ "sha256": "7a863181e620bcd081889ed9035ea4bae28129c9491a3d188e6fc66aeb1c0752",
+ "sig": "c0QVQeCrHhiiYQG7/wbpQJPwlLqxPgmLZ+R5pc1wP9m/6d3Ov9EngrjwVKXunXwT3NdrOuGhon/8Q8B0SO9uBw==",
+ "size": 2873594,
+ "notes": "Окно печати этикеток — на весь экран: крупный список, счётчик блоков, большая кнопка следующего блока"
 }
