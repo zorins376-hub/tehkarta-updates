@@ -1,9 +1,9 @@
 {
- "n": 2612020137,
- "v": "2026.12.02 01:37",
- "file": "tehkarta-2612020137.tkz",
- "sha256": "da0d449cfa19a61f9381bb7d2cd883bc2bfa4e37bfcd5d262f4a42246075c54d",
- "sig": "g1oxj9l6UTLQd3Dc42rhVIYDJoVs25iHeLf7SzvxZ1UcYHv0pLgtpM8TndosgWYb3C2HYdyjWAmAN/4OQoiXDA==",
- "size": 2873591,
- "notes": "Окно этикеток: кнопка «Печатать» наверху"
+ "n": 2612020140,
+ "v": "2026.12.02 01:40",
+ "file": "tehkarta-2612020140.tkz",
+ "sha256": "e0c704770290f3f3c1778ff57fc3f45ebfa318850bdcd6452d7e734261139a35",
+ "sig": "mMAg7RQQf1Ab6Webp5erhyamCzULRR582tDrCrw8tqc2K55zX3x9mu0XxkYnUid0zkZWTOrS9kcY+A/qzjdACg==",
+ "size": 2874236,
+ "notes": "Окно этикеток: предпросмотр этикетки"
 }
