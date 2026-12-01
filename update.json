@@ -1,9 +1,9 @@
 {
- "n": 2612020141,
- "v": "2026.12.02 01:41",
- "file": "tehkarta-2612020141.tkz",
- "sha256": "9618fc3c20e768275e253b4bde4645e13e688ef593cf8fb56152c34b7494ccdc",
- "sig": "fNWid/8AP2TLvD+36j2ubnDSOqRC/+ilcmeyrPzr0bSVk6RAGluCp3VwFuDsaN0BMmHW8b5AMWdJwQCRIMdsDw==",
- "size": 2874416,
- "notes": "Окно этикеток: после «Печатать» сразу открывается окно блоков и ждёт Enter, первый блок сам не печатается"
+ "n": 2612020143,
+ "v": "2026.12.02 01:43",
+ "file": "tehkarta-2612020143.tkz",
+ "sha256": "63b8b93e8dfc9b5c9363a09c3e799edbe41feac89a20f2212d545cc43fa6d0b4",
+ "sig": "9Y/ySQyoMFVCxtZaeofC2wrbX9hOOMiNYI28Rt7DXh5tDOHLNXHz0cjSdOsZhuDty/Y3WGQt2nZuXNaCDqSQAg==",
+ "size": 2874738,
+ "notes": "Заказ: кнопка «Этикетка на упаковку» перенесена наверх, рядом с номером заказа"
 }
