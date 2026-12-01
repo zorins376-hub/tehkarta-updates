@@ -1,9 +1,9 @@
 {
- "n": 2612020439,
- "v": "2026.12.02 04:39",
- "file": "tehkarta-2612020439.tkz",
- "sha256": "7bc7b4d9f59638402be959f322969efe31994a4849b8b3f13e50e3177798162f",
- "sig": "z2LysoL7XUBiFCk2FuIO+uVwW6cSGmW8xxWPDqRJ1PS9cpOjx8nB2yQh0O9iE+VgJrUOB7thOhunU/PJoETtBw==",
- "size": 2919670,
- "notes": "Роль «ЧПУ» и окно ЧПУ: фасады по заказам (детали из МДФ «1 сторон» и «2 сторон»), их размеры и количество — итогом по размерам и по моделям"
+ "n": 2612020445,
+ "v": "2026.12.02 04:45",
+ "file": "tehkarta-2612020445.tkz",
+ "sha256": "bcaa369de57070f0a30a5dc11b741c6587da30d1d9fe95d366f70826e80398ae",
+ "sig": "3ld1O8RjQKWCiEZBJZW+SVIsCfH3Joso0nSdDBqi7fSY/coRwnYIcD9QvvYDeKhmS7fX8T4t5cwmh/sLxmfzBw==",
+ "size": 2920137,
+ "notes": "Кнопки «Коробки для станка», «Фасады для ЧПУ» и «Открыть окно маляра» теперь работают и в программе на компьютере: окно открывается в этом же окне, обратно — в тот же заказ"
 }
