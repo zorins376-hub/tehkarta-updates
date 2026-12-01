@@ -1,9 +1,9 @@
 {
- "n": 2612020323,
- "v": "2026.12.02 03:23",
- "file": "tehkarta-2612020323.tkz",
- "sha256": "bd72e9b0302c7a624ec5b4a47b8256c4ca174d3cdb7a3d4c3c79e543c10d76f3",
- "sig": "jSozDFFGSAujvPghRclLxk1wJyvZNZvRLO6vbI3xETZnxKvLyjDyyhhjWdT5HdswbdVvhV/c5auWUd9iCF7bCQ==",
- "size": 2900142,
- "notes": "Упаковка: лежачее изделие (пенал) кладётся плашмя — в коробке и в файле станка ширина больше высоты, как в листе размеров"
+ "n": 2612020329,
+ "v": "2026.12.02 03:29",
+ "file": "tehkarta-2612020329.tkz",
+ "sha256": "f6e6186393c2916dabf5a2451d5f05c654f1573dc5b97e901bb9994ba4b47166",
+ "sig": "8pBAT48+nMoWg9AndUkY1vQMw0aASpkg+arMTurzi1FvcAtjD+4zldaLnU5tfGnCUpl59ugpKz4vtpWBLGUPCw==",
+ "size": 2902820,
+ "notes": "Маляр вписывает вес только в граммах: переключатель «г / кг» убран, уже вписанное переведено в граммы"
 }
