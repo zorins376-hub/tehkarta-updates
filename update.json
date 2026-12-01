@@ -1,9 +1,9 @@
 {
- "n": 2612020357,
- "v": "2026.12.02 03:57",
- "file": "tehkarta-2612020357.tkz",
- "sha256": "f64af0900f03ba4caf92b2534e354fe11c0710388da07a006dcd80e079368c52",
- "sig": "CG0yvUdMFIZuwfgyvpYb/ceGNn9xqJ9SGGJY8FoYZEPORJ8BI4QPVl5PdWvxXUjAWbjvUp5kwfvGfdk+nIKTDA==",
- "size": 2907832,
- "notes": "Отметка «коробки готовы» больше не слетает из-за смены размеров коробок; слетевшие отметки возвращены. Вместо «заказ изменился» — «заказ меняли» с пояснением в заказе"
+ "n": 2612020422,
+ "v": "2026.12.02 04:22",
+ "file": "tehkarta-2612020422.tkz",
+ "sha256": "a620fc128efab14f545686368081d3f98e9cdff26fc7d2cd1e53510d7d8f263a",
+ "sig": "1uGZnJ8NKcpb97OLl24A7r2YPg1DJbCYzCyZBErwP5GeiPiV0qrczW9rBpMjgVkYLgpN0cxOL6yUskHLtfyhCQ==",
+ "size": 2910036,
+ "notes": "Окно коробок: файлы по папкам Люкс / Эконом / LED, отбор по типу, последний заказ сверху. В заказе убрана галочка «Заказ выполнен». В списке заказов последний заказ сверху"
 }
