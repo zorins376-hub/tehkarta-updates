@@ -1,9 +1,9 @@
 {
- "n": 2612020056,
- "v": "2026.12.02 00:56",
- "file": "tehkarta-2612020056.tkz",
- "sha256": "20fde1dddf390d4ce8f14ee50eee4e8c715fca48765faf7dccbb6d596325ecf1",
- "sig": "LJD9yYKFf2ib8/eLPY1bjrZXbPWIoRCARFavZQaA5SyzS/tAzwZEFwwuxNGgk7Hpk58yjWRk4stEzM7wgXtBBQ==",
- "size": 2869281,
- "notes": "Этикетка на коробку: исполнение убрано, QR-код наверху, название занимает всё до нижнего края"
+ "n": 2612020116,
+ "v": "2026.12.02 01:16",
+ "file": "tehkarta-2612020116.tkz",
+ "sha256": "38c595fa5fcf5037be4a2857459206fea86100f0419c1bb6f6b2a6674e31d77a",
+ "sig": "R5M05SXwqwnzEsqd9tXiBjZnaA/2DRrR/1Ogsg78aOxUf+jvIYbJG7wbCmTEDRLwIZTUY36PNmUI7BdUnZihDA==",
+ "size": 2870787,
+ "notes": "Этикетки: своё окно печати — выбор моделей, количество, печать блоками по Enter. Факт маляра: перерасход против выданного красным"
 }
