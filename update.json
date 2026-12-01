@@ -1,9 +1,9 @@
 {
- "n": 2612020021,
- "v": "2026.12.02 00:21",
- "file": "tehkarta-2612020021.tkz",
- "sha256": "fbd5b48e5a21cd9f7b984f204b42b5eba288c040e8abdee4a81808f81a7be844",
- "sig": "p/Pmw0Ac0YKAl7Ngr3KNKhfvc9bxeqMHbEkl73/Zxcpa8Oamw63QMoVrtglX5QgQj42I+Mb6rF+pvcC3j1msDw==",
- "size": 2869171,
- "notes": "Этикетка на коробку: название модели максимально крупно, добавлена дата печати, крупная ширина и габариты убраны"
+ "n": 2612020028,
+ "v": "2026.12.02 00:28",
+ "file": "tehkarta-2612020028.tkz",
+ "sha256": "80eb8b2ae0522caba8413c7054ac08a001ad4519f7f56194270ee7683de61bf6",
+ "sig": "u/PHFZMCe0xXlf/bpzQrsuVgwyDS4QsMOCdCPv4ZWDHMsn9FSfSpvS2JrbJeQPCflGalkew9E52bJOoFhyerCA==",
+ "size": 2869223,
+ "notes": "Этикетка на коробку: название модели ещё крупнее"
 }
