@@ -1,9 +1,9 @@
 {
- "n": 2612020116,
- "v": "2026.12.02 01:16",
- "file": "tehkarta-2612020116.tkz",
- "sha256": "38c595fa5fcf5037be4a2857459206fea86100f0419c1bb6f6b2a6674e31d77a",
- "sig": "R5M05SXwqwnzEsqd9tXiBjZnaA/2DRrR/1Ogsg78aOxUf+jvIYbJG7wbCmTEDRLwIZTUY36PNmUI7BdUnZihDA==",
- "size": 2870787,
- "notes": "Этикетки: своё окно печати — выбор моделей, количество, печать блоками по Enter. Факт маляра: перерасход против выданного красным"
+ "n": 2612020126,
+ "v": "2026.12.02 01:26",
+ "file": "tehkarta-2612020126.tkz",
+ "sha256": "a1515a0ea940e5e772db5932bfff74395a6a4dee15e7454d905a6661d0306d93",
+ "sig": "ElzdwD2/T7y/Ivfsv7bAsvTFWrltmY0H1eG5Zgx78JTuH412qWsE2v6Z9sERnE1toq/EUMs8z6fjVNi35AoJAA==",
+ "size": 2872174,
+ "notes": "Этикетки без окна печати Windows на принтер этого компьютера (через помощника печати). Факт маляра: расход на 1 м² выше расчётного — красным"
 }
