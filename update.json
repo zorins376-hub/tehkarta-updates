@@ -1,9 +1,9 @@
 {
- "n": 2612021635,
- "v": "2026.12.02 16:35",
- "file": "tehkarta-2612021635.tkz",
- "sha256": "31ba35984ef9fe059ab5cc26db4af29cd874a2d79e19e1ab634477e91c81435a",
- "sig": "euErSbulY2nVVt2FzDRfyLWg2dSpM07S7+iPWi9ah7Yj4W2H08QQx4plhrTSLPi31mDIJUeI3ojOTV54ErLSCQ==",
- "size": 2946812,
- "notes": "Окно ЧПУ: у каждого заказа кнопка «Выгрузить в Excel» — фасады заказа одним листом: модель, артикул, сколько изделий, фасад, материал, длина и ширина, штук на изделие и всего, внизу итог."
+ "n": 2612021700,
+ "v": "2026.12.02 17:00",
+ "file": "tehkarta-2612021700.tkz",
+ "sha256": "6ee2561dda64cebfa1da4de0764787a68d3dde6d63df72e8c31f450724990bfd",
+ "sig": "c/xwL6N4mDoDGSiE9VMdghGTprE5OQFx7+yaw7BWZBdtz4c2ezcCqlViGEPlR7dlyH15XuYbh6C5EdDpylcAAg==",
+ "size": 2947052,
+ "notes": "Окно ЧПУ: лист Excel стал проще и выглядит как сам экран — модель и сколько изделий жирной строкой, под ней фасады: слева название и материал, справа красным «размер = сколько штук»."
 }
