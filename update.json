@@ -1,9 +1,9 @@
 {
- "n": 2612112110,
- "v": "2026.12.11 21:10",
- "file": "tehkarta-2612112110.tkz",
- "sha256": "790e50874f0b9b15556078848a7c5b3ea5fb258a226194bef8e6ca9e1e1482d2",
- "sig": "/cQI7WDN+4YutPWcoVWwgQkhBey0PXZ2gNAc8XNql066mVtewHR8X+Z/dRvXVM87MxiZeqg7m6WvBjHn9rCMBQ==",
- "size": 2995862,
- "notes": "Коробка для зеркал LED без буквы W: запас по 3 см с каждой стороны."
+ "n": 2612112117,
+ "v": "2026.12.11 21:17",
+ "file": "tehkarta-2612112117.tkz",
+ "sha256": "49aa93e5115f013872e1d34fb7552041962e0c41d345c472ac5c8382c60ccc98",
+ "sig": "wYQbrzVKn7JrUM2vNu9ucxnhgq4TVE/w269ax1qlz9czIJOz9rzd7Slz7nkwrok5h0ukbifyf3skO+0QGbQ9CA==",
+ "size": 2997783,
+ "notes": "Зеркала LED: по букве в конце названия ставится управление — 1K «1 кнопка», 2K «2 кнопки», W «Датчик взмаха», S «Датчик движение». «Без губки» и коробка LED W теперь относятся к «LED W.» (зеркало-шкаф), а не к букве W в конце."
 }
