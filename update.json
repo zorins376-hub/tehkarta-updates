@@ -1,9 +1,9 @@
 {
- "n": 2612120234,
- "v": "2026.12.12 02:34",
- "file": "tehkarta-2612120234.tkz",
- "sha256": "d75b7cc8b2f4393803926fdaacc03e51ad57c6af158a05271e511269a5cc400f",
- "sig": "NHiPFRU3UXGeacWAR9g04fG2kbq/t+vAIJkT+sIyJk7aHvBPuXZofFI+AlX8d8tXRaSvh8TbljkAs57nIiaZDQ==",
- "size": 3013200,
- "notes": "Этикетки: если принтером этикеток выбран обычный принтер, программа сама ставит этикеточный на этикетки, а обычный — на листы А4."
+ "n": 2612120249,
+ "v": "2026.12.12 02:49",
+ "file": "tehkarta-2612120249.tkz",
+ "sha256": "4ac97ce49c43541e7d19fe6444635abca160cf2f6fd8f0bb72af717a95047939",
+ "sig": "yPGGWGaaSxbdwFfrx7LcUQ+4ZzKYB2reiWFOgNMZAQV0NKx26EVNqAvg9/HnsMeoPzDFKRA1Wo+DH2wPp7VGAg==",
+ "size": 3013255,
+ "notes": "Окно коробок: размеры снова в прежнем порядке, без перестановки."
 }
