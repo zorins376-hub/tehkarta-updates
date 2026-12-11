@@ -1,9 +1,9 @@
 {
- "n": 2612021700,
- "v": "2026.12.02 17:00",
- "file": "tehkarta-2612021700.tkz",
- "sha256": "6ee2561dda64cebfa1da4de0764787a68d3dde6d63df72e8c31f450724990bfd",
- "sig": "c/xwL6N4mDoDGSiE9VMdghGTprE5OQFx7+yaw7BWZBdtz4c2ezcCqlViGEPlR7dlyH15XuYbh6C5EdDpylcAAg==",
- "size": 2947052,
- "notes": "Окно ЧПУ: лист Excel стал проще и выглядит как сам экран — модель и сколько изделий жирной строкой, под ней фасады: слева название и материал, справа красным «размер = сколько штук»."
+ "n": 2612111616,
+ "v": "2026.12.11 16:16",
+ "file": "tehkarta-2612111616.tkz",
+ "sha256": "162ee682b33a2c017605f4c29db4b8ca8d06d60b7273d98d75cb34470ba30e41",
+ "sig": "Ft4MJao7PPbrvBa4ffkHOZV147qSXD84OInDLoU1KKXcTSFODLjbx7m99yJ+qESoXN/+2cfSTxzKQVcx4XT7CA==",
+ "size": 2947042,
+ "notes": "Запас на коробку по высоте: заказ «Люкс» — +3 см (было +2), «Эконом» — +2 см (было +1). Ширина и глубина — как раньше."
 }
