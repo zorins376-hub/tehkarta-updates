@@ -1,9 +1,9 @@
 {
- "n": 2612112032,
- "v": "2026.12.11 20:32",
- "file": "tehkarta-2612112032.tkz",
- "sha256": "d7ee273dc27ea99b08a1f410c6bb23951194d8a1b5cae0e7ad59709c63a9e5bf",
- "sig": "0QV7J9zzV9lClRcZB/S0fWkBKONSv7rch7oIrwnVzxc+rmf7rkbNDxaofNqW6jw3zOIrKGWIEtKmyh9aVmxbCw==",
- "size": 2994380,
- "notes": "Зеркала LED: в списке губки теперь все материалы справочника и пункт «завести новый: Губка Профиль LED»."
+ "n": 2612112034,
+ "v": "2026.12.11 20:34",
+ "file": "tehkarta-2612112034.tkz",
+ "sha256": "14b8f0d5b2f3a8ff5f50014b47d97074688a0c29fe1444c4ec1ac663dff8c853",
+ "sig": "EUhebHAxmPpuogSD6xFTaoZEWPX74q/INDghqzei1Yy8ErPaSVMNZnHkqDbe4cWPLrX1EArKnDwgYQviKhM5Dw==",
+ "size": 2994597,
+ "notes": "Зеркала LED: губка на профиль — всегда один периметр, у двойной ленты H/C на два не умножается. Старые карточки поправятся сами."
 }
