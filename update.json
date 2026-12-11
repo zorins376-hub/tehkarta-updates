@@ -1,9 +1,9 @@
 {
- "n": 2612120309,
- "v": "2026.12.12 03:09",
- "file": "tehkarta-2612120309.tkz",
- "sha256": "8d1c75ffa676cad0d04dd3932014351542bf73bc610096ee4e68667c78543aeb",
- "sig": "uyKW3dCMf8EffalcdCpgSxEBLgZ9q4rIXJigOg2osOS/fBw3muW5MNLq8R1T9tJiKlfRGE20pOTJ7jP+zRMsAg==",
- "size": 3013283,
- "notes": "Excel заказов: в файле остаётся только лист «Спецификация»."
+ "n": 2612120314,
+ "v": "2026.12.12 03:14",
+ "file": "tehkarta-2612120314.tkz",
+ "sha256": "2c7649770756ad6f8502783bb0f5609e4109c09161b17c4d56f9256ca0774662",
+ "sig": "O1yYJdue4zHKr6Oel1rdY3nN1R5VEb+9pT65BThKHprRNP4mypo5c0IKCqxT6IAgBKyDA7tmRoxcR+pv/DcZDQ==",
+ "size": 3013644,
+ "notes": "Лист А4: фото на 2 см крупнее, название крупнее, шапка в одну строку."
 }
