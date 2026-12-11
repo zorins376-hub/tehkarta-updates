@@ -1,9 +1,9 @@
 {
- "n": 2612112303,
- "v": "2026.12.11 23:03",
- "file": "tehkarta-2612112303.tkz",
- "sha256": "1059d0f0418bbd5a55c921e2eef87de149ddb39bed69320c252b20aee7c519ec",
- "sig": "ZE5kvDOgNI4WL+P2Ckezmba0Qs3IQmPlcCfCpctQwues8TlhATIQ+ip85niksaeTB7PjBURbnghnjFUAKxTDCA==",
- "size": 3006360,
- "notes": "Клей ПУР больше не считается на ленту LED — только на настоящую кромку."
+ "n": 2612112304,
+ "v": "2026.12.11 23:04",
+ "file": "tehkarta-2612112304.tkz",
+ "sha256": "37cd698c9973c3a8b04e32feb7c1cf780aadb267fade6caed340add154fd09fd",
+ "sig": "M9A+IgnIbWr5no79YG6A5AuTFouEyMGMfPDnlNsPTReTM59/iVNjalWwSsyJr0+R5PLf/b7/lh3i+bnXX9i9DQ==",
+ "size": 3006525,
+ "notes": "Зеркала LED: коробка всегда трёхслойная; клей ПУР не считается на ленту LED."
 }
