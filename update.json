@@ -1,9 +1,9 @@
 {
- "n": 2612120145,
- "v": "2026.12.12 01:45",
- "file": "tehkarta-2612120145.tkz",
- "sha256": "d8e7c81604696885643b7f07c9bce3919699d1606d6c0911b7a941aaadd63a09",
- "sig": "8qqA+aqiC4Omre94Dvc+2BWw8ZhMYa+ZkKgbhozpiy32GEhE1GBUiRdhPJ66eDVdWC296fYC+KOnisLv5V/TCQ==",
- "size": 3012787,
- "notes": "Этикетки: маленькая — без штрихкода; окно пишет, почему листы А4 не печатаются на этом компьютере."
+ "n": 2612120234,
+ "v": "2026.12.12 02:34",
+ "file": "tehkarta-2612120234.tkz",
+ "sha256": "d75b7cc8b2f4393803926fdaacc03e51ad57c6af158a05271e511269a5cc400f",
+ "sig": "NHiPFRU3UXGeacWAR9g04fG2kbq/t+vAIJkT+sIyJk7aHvBPuXZofFI+AlX8d8tXRaSvh8TbljkAs57nIiaZDQ==",
+ "size": 3013200,
+ "notes": "Этикетки: если принтером этикеток выбран обычный принтер, программа сама ставит этикеточный на этикетки, а обычный — на листы А4."
 }
