@@ -2,8 +2,8 @@
  "n": 2612111946,
  "v": "2026.12.11 19:46",
  "file": "tehkarta-2612111946.tkz",
- "sha256": "524ccf8b574f27011919cd044f4f2872a36323af093da02a1c12aec2a6674b66",
- "sig": "dJbaKG0WlaL2qWAb5SYRG559KL34i1qlrbYQBEIMDe6TWmSIC1/osnHGw1ccymN2GwH0yjys1yh6KhuJNWG0CA==",
+ "sha256": "ca99c261321ebb272e4cb6ca4dced4bbe5bfea33774dd1df5c245883115152d9",
+ "sig": "+OmJ7gqxPZ/AC2YTELowMjXfObpNz6YJ2PJorHaZV4+GkKrJDinDPutCziIar5vQ24Gy7bXFRgMCyT2NkVQXDg==",
  "size": 2990218,
  "notes": "Новое право «распил»: своё окно — заказы, модели, детали под распил с количеством на заказ (без МДФ «1 сторон» / «2 сторон», HPL и ПВС) и счётчик «распилено N из M»; в заказе у всех видно «распил ✓» или «распил N из M»."
 }
