@@ -1,9 +1,9 @@
 {
- "n": 2612112216,
- "v": "2026.12.11 22:16",
- "file": "tehkarta-2612112216.tkz",
- "sha256": "9a7dd348c9e0a36e183771adc374cb1cbcf8a2cfcb05599cc1e570d660e76ba1",
- "sig": "fl9gGOICg8GFzeCoK+rJ8MdkOwYa18rOr4lIYfZ3jZGNGU/xAi4aDcsesB5h3Ge3H+4hfR0mxIqVdrPT6TTJBw==",
- "size": 3000453,
- "notes": "Зеркала LED: силикон — 900 N (вместо ошибочного 90 N)."
+ "n": 2612112237,
+ "v": "2026.12.11 22:37",
+ "file": "tehkarta-2612112237.tkz",
+ "sha256": "0945dcb3649c7532d48c303d2cc0267def9fc06466e2ad13fffd978c15857562",
+ "sig": "arJUWLmd7zCSbC+YEgTEBHGbAooyIxqVpUIUfu8p8rBD9gJ9V0b8yjf1O6K9huKcj8Sz5kEruweCE6COEoRTDQ==",
+ "size": 3005431,
+ "notes": "Новая вкладка «Фото»: снимки изделий с названиями. В окне этикеток новый вид — «с фото»: снимок подставляется по названию модели."
 }
