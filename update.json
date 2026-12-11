@@ -1,9 +1,9 @@
 {
- "n": 2612120135,
- "v": "2026.12.12 01:35",
- "file": "tehkarta-2612120135.tkz",
- "sha256": "8a2480dcd7a0ce7f88d83cee0d7c4908d6cf05469a935ee025ddd9736c05900a",
- "sig": "onuq8pQYNll3V1IfvXFPFcMgHKIYMROgj+jnq6dG9ehvNynLN61mRSmStn6S3KsZzKHVssbbtpql8DalCSqCDg==",
- "size": 3011058,
- "notes": "Этикетки: маленькая (GA2408T) — без фото; лист А4 — угловая наклейка, две одинаковые половины с фото на листе."
+ "n": 2612120139,
+ "v": "2026.12.12 01:39",
+ "file": "tehkarta-2612120139.tkz",
+ "sha256": "9d22ec078ecd346cb32c541ec1c9efd7ddcebbc0990d292b9eaabad98288cdb9",
+ "sig": "FjpeNcUO+V1fQO+X7/25F2tL/d+WGuf4zTguOlHWqJ9cUnlyYTIMG5tzMsh2xR9BwQQ4oA8T73h5WzQBdkSqDg==",
+ "size": 3012672,
+ "notes": "Этикетки: вместо QR-кода — штрихкод (Code 128) внизу маленькой этикетки и каждой половины листа А4."
 }
