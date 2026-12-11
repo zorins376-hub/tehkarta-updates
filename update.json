@@ -1,9 +1,9 @@
 {
- "n": 2612112050,
- "v": "2026.12.11 20:50",
- "file": "tehkarta-2612112050.tkz",
- "sha256": "9279d8461331643d1beb77704a06c9dd1b61149d86f178f75e2107e25cce3b99",
- "sig": "cWTUpuhQ6RhZqI1mVPqUMyF1nUmr3bUbpwhDz2Z9qo1MN55cRys6h9F7F5dR9WKn4VScKTrPtU9IJqpWfmhtAg==",
- "size": 2995218,
- "notes": "Коробка LED W: запас виден и на чертеже во вкладке «Упаковка», и в расходе картона."
+ "n": 2612112052,
+ "v": "2026.12.11 20:52",
+ "file": "tehkarta-2612112052.tkz",
+ "sha256": "cb72cb18cded243ae21e28ac3c9757a3f2e4cb71bb60e31938f73e2a22fe0784",
+ "sig": "4KiyHrNdEmrQGapctWsFvg7k8oc4+j0b6NmKvqCkNIzOs26KS5M6OgKHi8VArNYqBfPMHF4sIRayBiz0UZm9CA==",
+ "size": 2995412,
+ "notes": "Коробка LED W: запас +2 см всего на каждый размер."
 }
