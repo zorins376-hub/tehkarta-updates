@@ -1,9 +1,9 @@
 {
- "n": 2612112023,
- "v": "2026.12.11 20:23",
- "file": "tehkarta-2612112023.tkz",
- "sha256": "ead86e0de563a2a564d98641741bd3f70cf6a4443a04447227168cea406c378e",
- "sig": "HJEO2BD/0hwc5sytBGRn/Gc1FEfKC7J7RLxAWKn8c0wFEB0FfVllkz4P+x+uoB6IOBT/3dyUsQmi1bZ/AnggBQ==",
- "size": 2993674,
- "notes": "Лента LED у зеркал считается по периметру детали-зеркала из модели (у H/C — два периметра); старые карточки пересчитаются сами."
+ "n": 2612112030,
+ "v": "2026.12.11 20:30",
+ "file": "tehkarta-2612112030.tkz",
+ "sha256": "2f434a1ba1885d6dc8415415d3dab20f7e035fc7795f76bf42836b5560ea6d9c",
+ "sig": "MmF9IsI73YDpG+tmC45YOxzdzDYVnM0pFcaHawUi0p1e0elHXT//1iyPKFX5E52JJvwlGnaRNrM0puXUt6mCAg==",
+ "size": 2994345,
+ "notes": "Зеркала LED: вместе с лентой ставится «Губка Профиль LED» — столько же метров; если в названии есть W, губка не ставится. Старые карточки пересчитаются сами."
 }
