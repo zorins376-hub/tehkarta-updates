@@ -1,9 +1,9 @@
 {
- "n": 2612111722,
- "v": "2026.12.11 17:22",
- "file": "tehkarta-2612111722.tkz",
- "sha256": "dc93b6b75f4a896e9de5a28cc00b8527c7228dc229e43e79955bedb6fcd08064",
- "sig": "jLSNR6adt3ClbJNDZd/SCdahnJHmPNJ3CC+AIMnFEXEXdQsvjHXAcn3iVwf8bs2BW7tFk/FNRklSsUPmdSV1BA==",
- "size": 2961103,
- "notes": "Окно сборщика: добавлены кнопки «Взрыв» (взрыв-схема — детали раздвигаются от середины изделия) и «Прозрачный» (полупрозрачные детали, видно, что внутри). Размеры детали по нажатию работают и в этих видах."
+ "n": 2612111723,
+ "v": "2026.12.11 17:23",
+ "file": "tehkarta-2612111723.tkz",
+ "sha256": "ebcd7cd495b252cf7fac50e69d01b963cb8f0e1fd5c53ade8a673468dcda7e25",
+ "sig": "8uEtwKGFVM8puES1YXuwK6NxUdmLq+3p8SEO3PfI7CP4BymA2o7WVhn3nMT4epydybBQj12UavTFKx1zn/MDAw==",
+ "size": 2961806,
+ "notes": "Окно сборщика: сверху кнопки отбора заказов по типу — Все, Люкс, Эконом, LED, как в окнах ЧПУ и коробок. Выбор запоминается."
 }
