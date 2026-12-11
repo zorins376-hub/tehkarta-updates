@@ -1,9 +1,9 @@
 {
- "n": 2612112300,
- "v": "2026.12.11 23:00",
- "file": "tehkarta-2612112300.tkz",
- "sha256": "72486738de777f382305c4f9742be52a479463c06ec53d1dfec2175bf488a7c3",
- "sig": "IpxNeLFPDarCFxusVOBpZmuXpZUfXML53mLZbjedhL5iXL4ynm6QV1RUcZZvODdzRq/xD/yq7TewwCNnUiJaBQ==",
- "size": 3006257,
- "notes": "Зеркала LED: картонный уголок не добавляется, даже если есть крашеные детали."
+ "n": 2612112303,
+ "v": "2026.12.11 23:03",
+ "file": "tehkarta-2612112303.tkz",
+ "sha256": "1059d0f0418bbd5a55c921e2eef87de149ddb39bed69320c252b20aee7c519ec",
+ "sig": "ZE5kvDOgNI4WL+P2Ckezmba0Qs3IQmPlcCfCpctQwues8TlhATIQ+ip85niksaeTB7PjBURbnghnjFUAKxTDCA==",
+ "size": 3006360,
+ "notes": "Клей ПУР больше не считается на ленту LED — только на настоящую кромку."
 }
