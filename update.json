@@ -1,9 +1,9 @@
 {
- "n": 2612112017,
- "v": "2026.12.11 20:17",
- "file": "tehkarta-2612112017.tkz",
- "sha256": "a5e49a49b93aea6d54d793385cb5e71a5d5ed3fb2038859c4387b52d66ecbd5f",
- "sig": "Yabi57o6CSVIvLU6TnXq7FGlSFiZnFJdzKKsaSGnkfyviPhKzz2xuthGdFYa09ZcA0Rt1dn0eifkhxYvzUoZAQ==",
- "size": 2992701,
- "notes": "Зеркала LED с H/C: лента двойная — длина два периметра."
+ "n": 2612112020,
+ "v": "2026.12.11 20:20",
+ "file": "tehkarta-2612112020.tkz",
+ "sha256": "d190f00874900b97d684458c7fb47b2feff687fec891ae807f7ffc35590768e5",
+ "sig": "FAq5WlhKB4TiwqlwZlmVm9556aB/e4ARXbGUc7IKZJyPXXTtxfapOXMffjuOo87enkx11CCUPPJDLfiJH1mYCg==",
+ "size": 2993505,
+ "notes": "Лента LED пересчитывается и в старых карточках зеркал: периметр по размеру из названия, у H/C — два периметра и лента «теплый и холдный»."
 }
