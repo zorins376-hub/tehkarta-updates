@@ -1,9 +1,9 @@
 {
- "n": 2612112208,
- "v": "2026.12.11 22:08",
- "file": "tehkarta-2612112208.tkz",
- "sha256": "ef2b7d34bb6ff5cbb0ad36f05e91e7cdb5f005141a2f4ec16f8836df58b3138f",
- "sig": "ip9bcq6qelrc0D3EKkbccPsh0fi+nPxxS4J220rW8gSEFXRVzdqz6dhbaoNRFdyaGnQcKtopH/Axa2/RYk7bAg==",
- "size": 2999894,
- "notes": "Зеркала LED: в каждую карточку добавляется силикон 90 N, 0,01."
+ "n": 2612112210,
+ "v": "2026.12.11 22:10",
+ "file": "tehkarta-2612112210.tkz",
+ "sha256": "672abcdd44f1003b32badc733e5d93f7c46ec748ac1f90d472a7ed6e4247b860",
+ "sig": "d4EZW0D5vTGwtForOdktkA6/Mpz8dH2VJhctblUl+YYN0gbUB/tn+M9CuTXUKMjQFFqRbMOT3JdWYP4go3JWAA==",
+ "size": 3000044,
+ "notes": "Зеркала LED: в каждую карточку добавляется растворитель 646 (чистка), 0,035."
 }
