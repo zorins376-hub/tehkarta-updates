@@ -1,9 +1,9 @@
 {
- "n": 2612112136,
- "v": "2026.12.11 21:36",
- "file": "tehkarta-2612112136.tkz",
- "sha256": "431a93a080c8e88a99222437284fbb676454914b868b7ab4f2f1b20e725fedb8",
- "sig": "0RFG8A7mZkEBXVx0XE1/PmmKPWqIa9e580OuS0PYnslrFuUKttwUe+vcXFHmBShssX0p8tjCM5smjroLfccWBA==",
- "size": 2998159,
- "notes": "Зеркала LED: пенопласт со всех сторон по размеру коробки."
+ "n": 2612112142,
+ "v": "2026.12.11 21:42",
+ "file": "tehkarta-2612112142.tkz",
+ "sha256": "4b4dc9b6e5f284bec50d57ce0042c80212dc73c4f68d7d35725a79171d7b514f",
+ "sig": "H/wOeGN3V1DT9qWoV9j2S1vcdY/LZWb+y9S15FaLbzF6HEyl16EF17Hv4+e/lZTBjWB5/UaiwKfogLkJ4M/5Ag==",
+ "size": 2998349,
+ "notes": "Зеркала LED: к ленте LED добавляется блок питания, 1 шт."
 }
