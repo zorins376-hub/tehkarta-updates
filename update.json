@@ -1,9 +1,9 @@
 {
- "n": 2612112151,
- "v": "2026.12.11 21:51",
- "file": "tehkarta-2612112151.tkz",
- "sha256": "66fb6b893824533aaa4adfa0a4e0ec5e113bf01a973e9f4ff448dd2d3db2e2c9",
- "sig": "25OekT5riuWeu6q1cnl9wida7LYFvJ9SQJEkujleBLN258K0/CN4BQ7o1bHW16g8RXYhCKAi6y/hWyJrk1MODg==",
- "size": 2999455,
- "notes": "Зеркала-шкафы LED W.: добавляется кабельный канал 60 см."
+ "n": 2612112200,
+ "v": "2026.12.11 22:00",
+ "file": "tehkarta-2612112200.tkz",
+ "sha256": "88fc6e5d0092d1ed5309bbe213190bec8b65be410611f742f9078d0b651035ee",
+ "sig": "Bq4vPccKVeSA6nmWtOvB9QedQGE6tnC3y6dQFdzSbZormMOghPklAVlDgJR2kzR679R8H/Nop300/dpMroqnCg==",
+ "size": 2999557,
+ "notes": "Кабельный канал для LED W.: если материала нет в справочнике, он заводится сам."
 }
