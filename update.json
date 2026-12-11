@@ -1,9 +1,9 @@
 {
- "n": 2612111656,
- "v": "2026.12.11 16:56",
- "file": "tehkarta-2612111656.tkz",
- "sha256": "1997e9d97e7f99ba02b33dd61c508368927aee996930e0affe357f978365711e",
- "sig": "13VZ7G5Gkc5BjrU4w/iMNIblRP2q9TZEGELfvycd6jzsrOwKWmTVNTvXiot7osRyh6XuoKCiu88nEMQ4JsI6DA==",
- "size": 2948187,
- "notes": "Окно «Отделка»: у краски появилось третье поле «Лак — поверх краски». Лак идёт третьим слоем после грунта и краски и считается в расходе по своей норме."
+ "n": 2612111701,
+ "v": "2026.12.11 17:01",
+ "file": "tehkarta-2612111701.tkz",
+ "sha256": "220b87b9622f03ac0e94c4d3cd3132e783571a8d654a2b3f82da72b2294de21e",
+ "sig": "o0YfFmF8qD8cpIyrGRWwcuKnn0XBqstm0IcQqzO7KLu5DiVzzRH6JOmrJULvk+j2/u3ibzMHNlSuIdENoNZsCA==",
+ "size": 2948188,
+ "notes": "Окно маляра: лак из отделки идёт отдельной строкой после краски, свой компонент в замесе подписан «Сам лак»."
 }
