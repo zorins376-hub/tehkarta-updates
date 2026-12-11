@@ -1,9 +1,9 @@
 {
- "n": 2612112311,
- "v": "2026.12.11 23:11",
- "file": "tehkarta-2612112311.tkz",
- "sha256": "7883dc4e4ea261e1d77e2f8d9efd11fcd97d8844bbaa41d824ff2d90661a950b",
- "sig": "6q1KPk3BnUBCBcO9FAwXFXrYsohLI8DDwxRoEvKwbePgFNwGUUivb1WXRF94jWPw16Xh9q5lbII9NVfnxbO+Cw==",
- "size": 3006589,
- "notes": "Клей ПУР не считается на губку LED (она тоже заведена типом «кромка»)."
+ "n": 2612112321,
+ "v": "2026.12.11 23:21",
+ "file": "tehkarta-2612112321.tkz",
+ "sha256": "f7a2379fc78cff4e668b54b312af235c7e50927a845bf52c490d8232545dabe5",
+ "sig": "AwZ7Qvc3K+bl5T6D95xL2K5w/5N2ltglKOMDtkbdy6ca5hZ2VUGVVF2fU6hWEY8V+owE2UR6uAdf4y81INCnDg==",
+ "size": 3008250,
+ "notes": "Этикетки: на изделие одна маленькая и одна большая на листе А4 (кнопка «А4» в окне этикеток)."
 }
