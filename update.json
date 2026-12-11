@@ -1,9 +1,9 @@
 {
- "n": 2612112255,
- "v": "2026.12.11 22:55",
- "file": "tehkarta-2612112255.tkz",
- "sha256": "23eb118b4e2429921d380199a0466d682fa6618102f8dcf417d71a68816b89a2",
- "sig": "8haVXFE06bZg74Weav4jEvDE2rrbfhDndVsAFOF41bffd3xNzSRRRsKgxcgychKE2dI/yKZFR14EzpjO1VE0AA==",
- "size": 3005913,
- "notes": "Зеркала LED: комплектация не добавляет полироль."
+ "n": 2612112256,
+ "v": "2026.12.11 22:56",
+ "file": "tehkarta-2612112256.tkz",
+ "sha256": "6a394c74410d6532a6e2176eb935bb08373e2f431fd5bb22874414f2749ae684",
+ "sig": "HgDr+yJUxSIlJZMaHXmrfosSrxbdrgz0lQOk/PwMZqlY2h4Qyp4Lwed0oayRE4cvQPqzSHdgqRocPXgyZHgECg==",
+ "size": 3005918,
+ "notes": "Зеркала LED: комплектация не добавляет силикон и полироль; «Силикон 100 E» не добавляется."
 }
