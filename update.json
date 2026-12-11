@@ -1,9 +1,9 @@
 {
- "n": 2612112125,
- "v": "2026.12.11 21:25",
- "file": "tehkarta-2612112125.tkz",
- "sha256": "bca6f8972fa0636424af78ed7d84b60963415ac374d15485535ca7f17deb017c",
- "sig": "DWRasjIItsX5VOrcSf3rWGYJoz7ssCf72BpTurrVp1ImFa6o8qfphaEDb8D1XMq89IRXiSsaiDnnWHFYEaUABQ==",
- "size": 2997760,
- "notes": "Коробка обычных зеркал LED: глубина всегда 90 мм, ширина и высота по 3 см на сторону."
+ "n": 2612112126,
+ "v": "2026.12.11 21:26",
+ "file": "tehkarta-2612112126.tkz",
+ "sha256": "897c5e80ea0cf61c9f2a2370c6a5c7ff7fe629efdeb42ffe96a7b596655c3941",
+ "sig": "/deAWX9cdEyHR9/oSMTo6qFfHgC+pt8lY4etj0tf1P7kw//kikTOA6OgG89GP7vy5vRww1AMECXDxDoBdv8+Bw==",
+ "size": 2998005,
+ "notes": "Размеры коробки показываются от большего к меньшему — в карточке, в печати и в окне коробок."
 }
