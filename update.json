@@ -1,9 +1,9 @@
 {
- "n": 2612112117,
- "v": "2026.12.11 21:17",
- "file": "tehkarta-2612112117.tkz",
- "sha256": "49aa93e5115f013872e1d34fb7552041962e0c41d345c472ac5c8382c60ccc98",
- "sig": "wYQbrzVKn7JrUM2vNu9ucxnhgq4TVE/w269ax1qlz9czIJOz9rzd7Slz7nkwrok5h0ukbifyf3skO+0QGbQ9CA==",
- "size": 2997783,
- "notes": "Зеркала LED: по букве в конце названия ставится управление — 1K «1 кнопка», 2K «2 кнопки», W «Датчик взмаха», S «Датчик движение». «Без губки» и коробка LED W теперь относятся к «LED W.» (зеркало-шкаф), а не к букве W в конце."
+ "n": 2612112125,
+ "v": "2026.12.11 21:25",
+ "file": "tehkarta-2612112125.tkz",
+ "sha256": "bca6f8972fa0636424af78ed7d84b60963415ac374d15485535ca7f17deb017c",
+ "sig": "DWRasjIItsX5VOrcSf3rWGYJoz7ssCf72BpTurrVp1ImFa6o8qfphaEDb8D1XMq89IRXiSsaiDnnWHFYEaUABQ==",
+ "size": 2997760,
+ "notes": "Коробка обычных зеркал LED: глубина всегда 90 мм, ширина и высота по 3 см на сторону."
 }
