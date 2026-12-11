@@ -1,9 +1,9 @@
 {
- "n": 2612112030,
- "v": "2026.12.11 20:30",
- "file": "tehkarta-2612112030.tkz",
- "sha256": "2f434a1ba1885d6dc8415415d3dab20f7e035fc7795f76bf42836b5560ea6d9c",
- "sig": "MmF9IsI73YDpG+tmC45YOxzdzDYVnM0pFcaHawUi0p1e0elHXT//1iyPKFX5E52JJvwlGnaRNrM0puXUt6mCAg==",
- "size": 2994345,
- "notes": "Зеркала LED: вместе с лентой ставится «Губка Профиль LED» — столько же метров; если в названии есть W, губка не ставится. Старые карточки пересчитаются сами."
+ "n": 2612112032,
+ "v": "2026.12.11 20:32",
+ "file": "tehkarta-2612112032.tkz",
+ "sha256": "d7ee273dc27ea99b08a1f410c6bb23951194d8a1b5cae0e7ad59709c63a9e5bf",
+ "sig": "0QV7J9zzV9lClRcZB/S0fWkBKONSv7rch7oIrwnVzxc+rmf7rkbNDxaofNqW6jw3zOIrKGWIEtKmyh9aVmxbCw==",
+ "size": 2994380,
+ "notes": "Зеркала LED: в списке губки теперь все материалы справочника и пункт «завести новый: Губка Профиль LED»."
 }
