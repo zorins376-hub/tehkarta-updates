@@ -1,9 +1,9 @@
 {
- "n": 2612120328,
- "v": "2026.12.12 03:28",
- "file": "tehkarta-2612120328.tkz",
- "sha256": "0db99267e04f3e34ccf0e02c14a67468babc5d31d11e551beb631dd7468ee7f6",
- "sig": "+NZ0yrKBIqxZHboLGt2XUyVGtDrxeS7MjQTA+qjtrVXmbxmA6eK+7lPupfJvLekgdR7Nd7HZ8iK2UJywNPf2Bg==",
- "size": 3013885,
- "notes": "Этикетки: режим «только маленькие, по две на изделие» — без листов А4."
+ "n": 2612120329,
+ "v": "2026.12.12 03:29",
+ "file": "tehkarta-2612120329.tkz",
+ "sha256": "8ae944fde82623f1e9687cd873cd65f4f8d3ebc4cb2dfa7b6e243f82f0593881",
+ "sig": "FEMUqHN++vwkUOy0B1tr9omuiXtjeEm1Hmy8iMO1QVtRvkJEcax6SgvZHP+T0Xl22+E0lAgKW36z932srFCxDg==",
+ "size": 3014130,
+ "notes": "Этикетки: на маленькую этикетку возвращён штрихкод."
 }
