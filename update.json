@@ -2,8 +2,8 @@
  "n": 2612112255,
  "v": "2026.12.11 22:55",
  "file": "tehkarta-2612112255.tkz",
- "sha256": "ea28dc87d7ffca0ad42ba25ee92caea22bbacd036cff63aecb562b32cd2795b5",
- "sig": "QNo6LTswh1X0V19EmHq/cUzm7ftx/tiDwo/0SYqTM2FUqyZw7ZDVImu3dQAUZXgoFgnqdq0vEQIjQkkf/RuiDw==",
- "size": 3005843,
- "notes": "Комплектация: «Силикон 100 E» больше не добавляется; зеркалам LED комплектация силикон не добавляет — у них свой «Силикон 900 N»."
+ "sha256": "23eb118b4e2429921d380199a0466d682fa6618102f8dcf417d71a68816b89a2",
+ "sig": "8haVXFE06bZg74Weav4jEvDE2rrbfhDndVsAFOF41bffd3xNzSRRRsKgxcgychKE2dI/yKZFR14EzpjO1VE0AA==",
+ "size": 3005913,
+ "notes": "Зеркала LED: комплектация не добавляет полироль."
 }
