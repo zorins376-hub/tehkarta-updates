@@ -1,9 +1,9 @@
 {
- "n": 2612112304,
- "v": "2026.12.11 23:04",
- "file": "tehkarta-2612112304.tkz",
- "sha256": "37cd698c9973c3a8b04e32feb7c1cf780aadb267fade6caed340add154fd09fd",
- "sig": "M9A+IgnIbWr5no79YG6A5AuTFouEyMGMfPDnlNsPTReTM59/iVNjalWwSsyJr0+R5PLf/b7/lh3i+bnXX9i9DQ==",
- "size": 3006525,
- "notes": "Зеркала LED: коробка всегда трёхслойная; клей ПУР не считается на ленту LED."
+ "n": 2612112311,
+ "v": "2026.12.11 23:11",
+ "file": "tehkarta-2612112311.tkz",
+ "sha256": "7883dc4e4ea261e1d77e2f8d9efd11fcd97d8844bbaa41d824ff2d90661a950b",
+ "sig": "6q1KPk3BnUBCBcO9FAwXFXrYsohLI8DDwxRoEvKwbePgFNwGUUivb1WXRF94jWPw16Xh9q5lbII9NVfnxbO+Cw==",
+ "size": 3006589,
+ "notes": "Клей ПУР не считается на губку LED (она тоже заведена типом «кромка»)."
 }
