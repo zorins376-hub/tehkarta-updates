@@ -1,9 +1,9 @@
 {
- "n": 2612112147,
- "v": "2026.12.11 21:47",
- "file": "tehkarta-2612112147.tkz",
- "sha256": "b410e7d8e7c4e5b6aba2746cc047608d7133128f52424fb757602a796f1c0469",
- "sig": "ZnKKBsf4125NGyd15075iJts2QTZdxc6ZFcAXCGTbBwTNYYs48MvoRLG4k7d6WzwI9EkJvLobTl7KLDJ1hbZAQ==",
- "size": 2999011,
- "notes": "Окно заведения зеркал LED запоминает выбранные материалы: ленту, губку, кнопку и датчик."
+ "n": 2612112151,
+ "v": "2026.12.11 21:51",
+ "file": "tehkarta-2612112151.tkz",
+ "sha256": "66fb6b893824533aaa4adfa0a4e0ec5e113bf01a973e9f4ff448dd2d3db2e2c9",
+ "sig": "25OekT5riuWeu6q1cnl9wida7LYFvJ9SQJEkujleBLN258K0/CN4BQ7o1bHW16g8RXYhCKAi6y/hWyJrk1MODg==",
+ "size": 2999455,
+ "notes": "Зеркала-шкафы LED W.: добавляется кабельный канал 60 см."
 }
