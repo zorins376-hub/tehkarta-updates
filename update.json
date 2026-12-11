@@ -1,9 +1,9 @@
 {
- "n": 2612112020,
- "v": "2026.12.11 20:20",
- "file": "tehkarta-2612112020.tkz",
- "sha256": "d190f00874900b97d684458c7fb47b2feff687fec891ae807f7ffc35590768e5",
- "sig": "FAq5WlhKB4TiwqlwZlmVm9556aB/e4ARXbGUc7IKZJyPXXTtxfapOXMffjuOo87enkx11CCUPPJDLfiJH1mYCg==",
- "size": 2993505,
- "notes": "Лента LED пересчитывается и в старых карточках зеркал: периметр по размеру из названия, у H/C — два периметра и лента «теплый и холдный»."
+ "n": 2612112023,
+ "v": "2026.12.11 20:23",
+ "file": "tehkarta-2612112023.tkz",
+ "sha256": "ead86e0de563a2a564d98641741bd3f70cf6a4443a04447227168cea406c378e",
+ "sig": "HJEO2BD/0hwc5sytBGRn/Gc1FEfKC7J7RLxAWKn8c0wFEB0FfVllkz4P+x+uoB6IOBT/3dyUsQmi1bZ/AnggBQ==",
+ "size": 2993674,
+ "notes": "Лента LED у зеркал считается по периметру детали-зеркала из модели (у H/C — два периметра); старые карточки пересчитаются сами."
 }
