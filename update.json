@@ -1,9 +1,9 @@
 {
- "n": 2612112200,
- "v": "2026.12.11 22:00",
- "file": "tehkarta-2612112200.tkz",
- "sha256": "88fc6e5d0092d1ed5309bbe213190bec8b65be410611f742f9078d0b651035ee",
- "sig": "Bq4vPccKVeSA6nmWtOvB9QedQGE6tnC3y6dQFdzSbZormMOghPklAVlDgJR2kzR679R8H/Nop300/dpMroqnCg==",
- "size": 2999557,
- "notes": "Кабельный канал для LED W.: если материала нет в справочнике, он заводится сам."
+ "n": 2612112208,
+ "v": "2026.12.11 22:08",
+ "file": "tehkarta-2612112208.tkz",
+ "sha256": "ef2b7d34bb6ff5cbb0ad36f05e91e7cdb5f005141a2f4ec16f8836df58b3138f",
+ "sig": "ip9bcq6qelrc0D3EKkbccPsh0fi+nPxxS4J220rW8gSEFXRVzdqz6dhbaoNRFdyaGnQcKtopH/Axa2/RYk7bAg==",
+ "size": 2999894,
+ "notes": "Зеркала LED: в каждую карточку добавляется силикон 90 N, 0,01."
 }
