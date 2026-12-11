@@ -1,9 +1,9 @@
 {
- "n": 2612111946,
- "v": "2026.12.11 19:46",
- "file": "tehkarta-2612111946.tkz",
- "sha256": "b4ac20a7ec8ce55798f9bcf3e04efecd7427df9c2b69092e61cab429b7bad282",
- "sig": "6POMw+PvSzMJodG8wyr7EcLaTnZjTIw5xR806zonBvY+eARG5mwntp6Go1nW7iHCC5iHKhJ7so1DdlitmcodBQ==",
- "size": 2990218,
- "notes": "Новое право «распил»: своё окно — заказы, модели, детали под распил с количеством на заказ (без МДФ «1 сторон» / «2 сторон», HPL и ПВС) и счётчик «распилено N из M»; в заказе у всех видно «распил ✓» или «распил N из M»."
+ "n": 2612111948,
+ "v": "2026.12.11 19:48",
+ "file": "tehkarta-2612111948.tkz",
+ "sha256": "5c5670923c3b60b392ceb469d32e598f1bca7041ba740167e89f6138110fe148",
+ "sig": "AHw1lqXeYEHUyaZf5S5RRlAmjXoS6GxTZb6s4/PGMgEHyVnL8wy8mmksgPSiPiXXLHzfAnk+gZwmewLy1fdtDA==",
+ "size": 2990249,
+ "notes": "Распил: детали из зеркала и стекла в окно распила не идут."
 }
