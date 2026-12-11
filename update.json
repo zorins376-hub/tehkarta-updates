@@ -1,9 +1,9 @@
 {
- "n": 2612120006,
- "v": "2026.12.12 00:06",
- "file": "tehkarta-2612120006.tkz",
- "sha256": "8832a9d2bcd0ffba85402876e57b5209ea11978e0af231564929ddf57828de21",
- "sig": "CJ55op6pF1DB21tz4VrGK3Nw08TqWZXyzfO6H7WckbhDc6fEVXbz3P+wYPnd0ES8sTx5n4oSGXTv1+6XllbYBA==",
- "size": 3010525,
- "notes": "Этикетки: принтеры выбираются сами — GA2408T для маленьких этикеток, Epson для листов А4."
+ "n": 2612120135,
+ "v": "2026.12.12 01:35",
+ "file": "tehkarta-2612120135.tkz",
+ "sha256": "8a2480dcd7a0ce7f88d83cee0d7c4908d6cf05469a935ee025ddd9736c05900a",
+ "sig": "onuq8pQYNll3V1IfvXFPFcMgHKIYMROgj+jnq6dG9ehvNynLN61mRSmStn6S3KsZzKHVssbbtpql8DalCSqCDg==",
+ "size": 3011058,
+ "notes": "Этикетки: маленькая (GA2408T) — без фото; лист А4 — угловая наклейка, две одинаковые половины с фото на листе."
 }
