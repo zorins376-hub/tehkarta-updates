@@ -1,9 +1,9 @@
 {
- "n": 2612112059,
- "v": "2026.12.11 20:59",
- "file": "tehkarta-2612112059.tkz",
- "sha256": "13c2c3354bb59fb202df6ce9e10e4504059a270e0dee7a66419fd74ed4da9ea4",
- "sig": "F861HwfyraF6xNvHZMxUwZmstvUQcAa3rl2LEnQynB6XuDH2/mGo7Ub7ZBgNTGzgQsZNlA963rVz4kh30V55Bg==",
- "size": 2995439,
- "notes": "Коробка LED W: ширина +4 см, высота +4 см, глубина всегда 175 мм."
+ "n": 2612112110,
+ "v": "2026.12.11 21:10",
+ "file": "tehkarta-2612112110.tkz",
+ "sha256": "790e50874f0b9b15556078848a7c5b3ea5fb258a226194bef8e6ca9e1e1482d2",
+ "sig": "/cQI7WDN+4YutPWcoVWwgQkhBey0PXZ2gNAc8XNql066mVtewHR8X+Z/dRvXVM87MxiZeqg7m6WvBjHn9rCMBQ==",
+ "size": 2995862,
+ "notes": "Коробка для зеркал LED без буквы W: запас по 3 см с каждой стороны."
 }
