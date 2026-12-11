@@ -1,9 +1,9 @@
 {
- "n": 2612112055,
- "v": "2026.12.11 20:55",
- "file": "tehkarta-2612112055.tkz",
- "sha256": "2eaa6c0661e3e3440387d1227de9108cf572851a7532e4f31eb0e38fa8b8e4e3",
- "sig": "JVB360zRT/G2U/xSMn7HTddjimxEBZZKhH1855Q6P3Mlks3cz3stMZ4zhfONOdU+8z3X9xamPNDBPIgpeZzhBQ==",
- "size": 2995455,
- "notes": "Коробка LED W: глубина коробки всегда 175 мм."
+ "n": 2612112059,
+ "v": "2026.12.11 20:59",
+ "file": "tehkarta-2612112059.tkz",
+ "sha256": "13c2c3354bb59fb202df6ce9e10e4504059a270e0dee7a66419fd74ed4da9ea4",
+ "sig": "F861HwfyraF6xNvHZMxUwZmstvUQcAa3rl2LEnQynB6XuDH2/mGo7Ub7ZBgNTGzgQsZNlA963rVz4kh30V55Bg==",
+ "size": 2995439,
+ "notes": "Коробка LED W: ширина +4 см, высота +4 см, глубина всегда 175 мм."
 }
