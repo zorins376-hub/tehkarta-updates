@@ -1,9 +1,9 @@
 {
- "n": 2612111948,
- "v": "2026.12.11 19:48",
- "file": "tehkarta-2612111948.tkz",
- "sha256": "5c5670923c3b60b392ceb469d32e598f1bca7041ba740167e89f6138110fe148",
- "sig": "AHw1lqXeYEHUyaZf5S5RRlAmjXoS6GxTZb6s4/PGMgEHyVnL8wy8mmksgPSiPiXXLHzfAnk+gZwmewLy1fdtDA==",
- "size": 2990249,
- "notes": "Распил: детали из зеркала и стекла в окно распила не идут."
+ "n": 2612112005,
+ "v": "2026.12.11 20:05",
+ "file": "tehkarta-2612112005.tkz",
+ "sha256": "cc7ad4b73c82a12a87a5adc3448c666c8ed57550ca004b969071786eebb38ded",
+ "sig": "Hb6cH7FFyc8IzR/jR9SNby8gNwlhhyO3hVf9L18FuBTt/eS+dV9nFN19b8HZXLnDrsIVipfEURf5GbMcstlpBw==",
+ "size": 2992612,
+ "notes": "Зеркала LED: при заведении модели из Базиса лента LED ставится сама — длина по периметру зеркала (размер из названия); если в названии H/C — «Лента LED (теплый и холдный)»."
 }
