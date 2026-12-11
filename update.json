@@ -1,9 +1,9 @@
 {
- "n": 2612120314,
- "v": "2026.12.12 03:14",
- "file": "tehkarta-2612120314.tkz",
- "sha256": "2c7649770756ad6f8502783bb0f5609e4109c09161b17c4d56f9256ca0774662",
- "sig": "O1yYJdue4zHKr6Oel1rdY3nN1R5VEb+9pT65BThKHprRNP4mypo5c0IKCqxT6IAgBKyDA7tmRoxcR+pv/DcZDQ==",
- "size": 3013644,
- "notes": "Лист А4: фото на 2 см крупнее, название крупнее, шапка в одну строку."
+ "n": 2612120317,
+ "v": "2026.12.12 03:17",
+ "file": "tehkarta-2612120317.tkz",
+ "sha256": "114d66bc62d2910c29b8b2825f8126f58abb0743a5fdf310265b822d4e332517",
+ "sig": "SrgA+6boqIowdlxX4jTyXkgimYzKu/QCha9F7IlZ6F6cLwDTSXq/kLzCbUC3mUOZxCjRdQPYvZeJ7nGkj4MUAw==",
+ "size": 3013494,
+ "notes": "Лист А4: фото на 2 см меньше прежнего, название ещё крупнее."
 }
