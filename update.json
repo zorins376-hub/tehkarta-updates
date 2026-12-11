@@ -1,9 +1,9 @@
 {
- "n": 2612120251,
- "v": "2026.12.12 02:51",
- "file": "tehkarta-2612120251.tkz",
- "sha256": "3d916e7ab4bc2b2c18526dcdf056025268649a429fa6fb1a20d0da12bab90ab5",
- "sig": "TtLj/cTPi68xx9eSjgPzIB+JmwSFGH10sZpLn1c/tsR3tsj+KdB+qR9KwtIoaWhNtXiQLm3gYSruce/8TIw/Cg==",
- "size": 3013278,
- "notes": "Итог: «Силикон 100 E» возвращён всем моделям, кроме зеркал LED."
+ "n": 2612120309,
+ "v": "2026.12.12 03:09",
+ "file": "tehkarta-2612120309.tkz",
+ "sha256": "8d1c75ffa676cad0d04dd3932014351542bf73bc610096ee4e68667c78543aeb",
+ "sig": "uyKW3dCMf8EffalcdCpgSxEBLgZ9q4rIXJigOg2osOS/fBw3muW5MNLq8R1T9tJiKlfRGE20pOTJ7jP+zRMsAg==",
+ "size": 3013283,
+ "notes": "Excel заказов: в файле остаётся только лист «Спецификация»."
 }
