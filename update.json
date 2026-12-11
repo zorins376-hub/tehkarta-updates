@@ -1,9 +1,9 @@
 {
- "n": 2612112257,
- "v": "2026.12.11 22:57",
- "file": "tehkarta-2612112257.tkz",
- "sha256": "bc52befb7cf28f530a3c7be023ea3801de10b8d99648ec477bc5b9eecbe16bea",
- "sig": "/Nk5FWySL3dcJXUwVCBiTQbl3Zh/hqitS/hVgJvoUHZapGhxlSWppenbIjaZYLuJ2W16sKn+CTkvKhVW7BezDQ==",
- "size": 3006210,
- "notes": "Зеркала LED: в работе по отделке только шлифовка и грунт, без краски и полировки."
+ "n": 2612112300,
+ "v": "2026.12.11 23:00",
+ "file": "tehkarta-2612112300.tkz",
+ "sha256": "72486738de777f382305c4f9742be52a479463c06ec53d1dfec2175bf488a7c3",
+ "sig": "IpxNeLFPDarCFxusVOBpZmuXpZUfXML53mLZbjedhL5iXL4ynm6QV1RUcZZvODdzRq/xD/yq7TewwCNnUiJaBQ==",
+ "size": 3006257,
+ "notes": "Зеркала LED: картонный уголок не добавляется, даже если есть крашеные детали."
 }
