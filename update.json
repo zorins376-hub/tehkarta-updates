@@ -1,9 +1,9 @@
 {
- "n": 2612112005,
- "v": "2026.12.11 20:05",
- "file": "tehkarta-2612112005.tkz",
- "sha256": "cc7ad4b73c82a12a87a5adc3448c666c8ed57550ca004b969071786eebb38ded",
- "sig": "Hb6cH7FFyc8IzR/jR9SNby8gNwlhhyO3hVf9L18FuBTt/eS+dV9nFN19b8HZXLnDrsIVipfEURf5GbMcstlpBw==",
- "size": 2992612,
- "notes": "Зеркала LED: при заведении модели из Базиса лента LED ставится сама — длина по периметру зеркала (размер из названия); если в названии H/C — «Лента LED (теплый и холдный)»."
+ "n": 2612112017,
+ "v": "2026.12.11 20:17",
+ "file": "tehkarta-2612112017.tkz",
+ "sha256": "a5e49a49b93aea6d54d793385cb5e71a5d5ed3fb2038859c4387b52d66ecbd5f",
+ "sig": "Yabi57o6CSVIvLU6TnXq7FGlSFiZnFJdzKKsaSGnkfyviPhKzz2xuthGdFYa09ZcA0Rt1dn0eifkhxYvzUoZAQ==",
+ "size": 2992701,
+ "notes": "Зеркала LED с H/C: лента двойная — длина два периметра."
 }
