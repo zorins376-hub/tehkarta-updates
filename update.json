@@ -1,9 +1,9 @@
 {
- "n": 2612112126,
- "v": "2026.12.11 21:26",
- "file": "tehkarta-2612112126.tkz",
- "sha256": "897c5e80ea0cf61c9f2a2370c6a5c7ff7fe629efdeb42ffe96a7b596655c3941",
- "sig": "/deAWX9cdEyHR9/oSMTo6qFfHgC+pt8lY4etj0tf1P7kw//kikTOA6OgG89GP7vy5vRww1AMECXDxDoBdv8+Bw==",
- "size": 2998005,
- "notes": "Размеры коробки показываются от большего к меньшему — в карточке, в печати и в окне коробок."
+ "n": 2612112136,
+ "v": "2026.12.11 21:36",
+ "file": "tehkarta-2612112136.tkz",
+ "sha256": "431a93a080c8e88a99222437284fbb676454914b868b7ab4f2f1b20e725fedb8",
+ "sig": "0RFG8A7mZkEBXVx0XE1/PmmKPWqIa9e580OuS0PYnslrFuUKttwUe+vcXFHmBShssX0p8tjCM5smjroLfccWBA==",
+ "size": 2998159,
+ "notes": "Зеркала LED: пенопласт со всех сторон по размеру коробки."
 }
