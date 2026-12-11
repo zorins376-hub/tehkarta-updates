@@ -1,9 +1,9 @@
 {
- "n": 2612120139,
- "v": "2026.12.12 01:39",
- "file": "tehkarta-2612120139.tkz",
- "sha256": "9d22ec078ecd346cb32c541ec1c9efd7ddcebbc0990d292b9eaabad98288cdb9",
- "sig": "FjpeNcUO+V1fQO+X7/25F2tL/d+WGuf4zTguOlHWqJ9cUnlyYTIMG5tzMsh2xR9BwQQ4oA8T73h5WzQBdkSqDg==",
- "size": 3012672,
- "notes": "Этикетки: вместо QR-кода — штрихкод (Code 128) внизу маленькой этикетки и каждой половины листа А4."
+ "n": 2612120145,
+ "v": "2026.12.12 01:45",
+ "file": "tehkarta-2612120145.tkz",
+ "sha256": "d8e7c81604696885643b7f07c9bce3919699d1606d6c0911b7a941aaadd63a09",
+ "sig": "8qqA+aqiC4Omre94Dvc+2BWw8ZhMYa+ZkKgbhozpiy32GEhE1GBUiRdhPJ66eDVdWC296fYC+KOnisLv5V/TCQ==",
+ "size": 3012787,
+ "notes": "Этикетки: маленькая — без штрихкода; окно пишет, почему листы А4 не печатаются на этом компьютере."
 }
