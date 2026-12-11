@@ -1,9 +1,9 @@
 {
- "n": 2612112321,
- "v": "2026.12.11 23:21",
- "file": "tehkarta-2612112321.tkz",
- "sha256": "f7a2379fc78cff4e668b54b312af235c7e50927a845bf52c490d8232545dabe5",
- "sig": "AwZ7Qvc3K+bl5T6D95xL2K5w/5N2ltglKOMDtkbdy6ca5hZ2VUGVVF2fU6hWEY8V+owE2UR6uAdf4y81INCnDg==",
- "size": 3008250,
- "notes": "Этикетки: на изделие одна маленькая и одна большая на листе А4 (кнопка «А4» в окне этикеток)."
+ "n": 2612112344,
+ "v": "2026.12.11 23:44",
+ "file": "tehkarta-2612112344.tkz",
+ "sha256": "b6436dd11271f1e971fe6b6fb1f4084ee3e55f0df356d97a94ca54eea906830e",
+ "sig": "7mFNGaCEL6QUKIrfTWGKU5IiE80B85Kp7Q+ZoRPn86lbzgWL2KXp13TPCY5otPGaApfSsNLZyIIcgnXaUtaSDw==",
+ "size": 3010218,
+ "notes": "Этикетки: печать сразу на два принтера — маленькая этикетка и лист А4 одним нажатием (нужен новый помощник печати, версия 5)."
 }
