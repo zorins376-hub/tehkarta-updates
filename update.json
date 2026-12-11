@@ -1,9 +1,9 @@
 {
- "n": 2612112237,
- "v": "2026.12.11 22:37",
- "file": "tehkarta-2612112237.tkz",
- "sha256": "0945dcb3649c7532d48c303d2cc0267def9fc06466e2ad13fffd978c15857562",
- "sig": "arJUWLmd7zCSbC+YEgTEBHGbAooyIxqVpUIUfu8p8rBD9gJ9V0b8yjf1O6K9huKcj8Sz5kEruweCE6COEoRTDQ==",
- "size": 3005431,
- "notes": "Новая вкладка «Фото»: снимки изделий с названиями. В окне этикеток новый вид — «с фото»: снимок подставляется по названию модели."
+ "n": 2612112255,
+ "v": "2026.12.11 22:55",
+ "file": "tehkarta-2612112255.tkz",
+ "sha256": "ea28dc87d7ffca0ad42ba25ee92caea22bbacd036cff63aecb562b32cd2795b5",
+ "sig": "QNo6LTswh1X0V19EmHq/cUzm7ftx/tiDwo/0SYqTM2FUqyZw7ZDVImu3dQAUZXgoFgnqdq0vEQIjQkkf/RuiDw==",
+ "size": 3005843,
+ "notes": "Комплектация: «Силикон 100 E» больше не добавляется; зеркалам LED комплектация силикон не добавляет — у них свой «Силикон 900 N»."
 }
