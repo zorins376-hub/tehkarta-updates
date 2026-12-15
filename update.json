@@ -1,9 +1,9 @@
 {
- "n": 2612151328,
- "v": "2026.12.15 13:28",
- "file": "tehkarta-2612151328.tkz",
- "sha256": "d60d229463b257bfe33184fa39897ef6c3d0adcc9ca8d413bf98de9eff74400b",
- "sig": "aOSCSU+SggECXTWA/edkpN2/cInriO3gWmKU1GMOXoeymJ6Xtdmlh2WVKOJOrS7LVPmtcvkxDR+sgbZyyECJAA==",
- "size": 3036964,
- "notes": "Короткие обрывы связи (до 30 секунд, например при обновлении) больше не попадают в журнал ошибок. Если связь с сервером закрылась, окно само открывает её заново."
+ "n": 2612151333,
+ "v": "2026.12.15 13:33",
+ "file": "tehkarta-2612151333.tkz",
+ "sha256": "ada9814fc31fb81163bb6f4b7fdab0cfb5e87c731bb91f9d43bdd4a6d4cbbb3e",
+ "sig": "KPrZPLRDb+9t1YwyE2xMHUy+5nharmzN4YSY4bFoTSTblzHF4N7jtuXh1BJLtnXwe3spC86Pa/Y+xmTA6M07CA==",
+ "size": 3037137,
+ "notes": "Зеркало LED в краске «тайота»: работа «Шлифовка-Грунд М2» в итог больше не считается."
 }
