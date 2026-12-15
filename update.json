@@ -1,9 +1,9 @@
 {
- "n": 2612151420,
- "v": "2026.12.15 14:20",
- "file": "tehkarta-2612151420.tkz",
- "sha256": "fed8fa95b4f23ff5699fded2059745f5f231a62a04864d177900653ac050899a",
- "sig": "GOYRibPXzoJiLm/6GZSvun4haXvlTKnmyHLd5hNCTbP/Bk7qNdYBfOM2WRpm5AOYx2jHcHGsvFZxmMchVpSvAQ==",
- "size": 3264785,
- "notes": "Зеркало LED: в «Шлифовка-Грунд М2» теперь входит площадь плит МДФ L 16 / XL 16 из спецификации (с учётом сторон из названия плиты)."
+ "n": 2612151427,
+ "v": "2026.12.15 14:27",
+ "file": "tehkarta-2612151427.tkz",
+ "sha256": "173a1fa2bb8dbb058b8134bffb52c42834b155ed1f0cd01444250224071eda4a",
+ "sig": "EyUb8VQw0Tg1J69uhG53NQQNQ1lCnYEqsiNu4fZeJbW6pcYSmW0wEpAXLlSUE2DN6CnX9prDLCHvzUFQd2lGAg==",
+ "size": 3267626,
+ "notes": "Быстрое открытие на медленной связи: окно каталога хранит базу у себя и при открытии докачивает только изменения (копия стирается при выходе). Исправлен переключатель языка: с версии 14:08 перевод не применялся."
 }
