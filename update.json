@@ -1,9 +1,9 @@
 {
- "n": 2612151250,
- "v": "2026.12.15 12:50",
- "file": "tehkarta-2612151250.tkz",
- "sha256": "0e694b340a6d1f62a25b4a62cadd2bebd9f9c51196937d697dc581c571a1df81",
- "sig": "ndOeSQhgEah0Y8SpeHyzn/pWDb8qbuCXmkv2u1mT2i/xZwksHoUQxoDYE8H19gqGFRdwrxaZSejoqoqyREcpAg==",
- "size": 3024460,
- "notes": "Журнал ошибок программы теперь сам уходит разработчику в зашифрованном виде — для автоматического исправления сбоев. Имён и данных фабрики в нём нет."
+ "n": 2612151300,
+ "v": "2026.12.15 13:00",
+ "file": "tehkarta-2612151300.tkz",
+ "sha256": "9892dbdf3368b30cfeb630efa7d0632d920daf57f21099eabd411acf42b192bd",
+ "sig": "xqkGvYPtyDZcGDiVc80gBEszj1wMl0CqcaEVtBDNtYvinuzBStMQjI8aTdjRQ7ToRw+5SILztgTa+SODDiPzDw==",
+ "size": 3024740,
+ "notes": "В окне «Ошибки программы» появилась кнопка «Пробная ошибка» — проверить, что сбои доходят до разработчика."
 }
