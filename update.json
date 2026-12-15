@@ -1,9 +1,9 @@
 {
- "n": 2612151325,
- "v": "2026.12.15 13:25",
- "file": "tehkarta-2612151325.tkz",
- "sha256": "8d0d343d6c30d4c3635bf7fffa16eb05062ed52541578301dcd76937b42abdfa",
- "sig": "+mQVTY2qT7/8U1YeEKi5zenDf2wgAmxvlTiu/pKUxylXkAnRZPpXsnstcoH0kFzN9+qatzbVOO1Go2MEpwsCBw==",
- "size": 3036761,
- "notes": "Каталог берёт базу сразу при открытии, не дожидаясь сигнала по связи, и сам раз в 20 секунд сверяет, не изменилась ли база. Экран «Данные пока недоступны» должен уйти."
+ "n": 2612151328,
+ "v": "2026.12.15 13:28",
+ "file": "tehkarta-2612151328.tkz",
+ "sha256": "d60d229463b257bfe33184fa39897ef6c3d0adcc9ca8d413bf98de9eff74400b",
+ "sig": "aOSCSU+SggECXTWA/edkpN2/cInriO3gWmKU1GMOXoeymJ6Xtdmlh2WVKOJOrS7LVPmtcvkxDR+sgbZyyECJAA==",
+ "size": 3036964,
+ "notes": "Короткие обрывы связи (до 30 секунд, например при обновлении) больше не попадают в журнал ошибок. Если связь с сервером закрылась, окно само открывает её заново."
 }
