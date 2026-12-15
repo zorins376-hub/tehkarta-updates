@@ -1,9 +1,9 @@
 {
- "n": 2612151415,
- "v": "2026.12.15 14:15",
- "file": "tehkarta-2612151415.tkz",
- "sha256": "79f215e82a485da0288653c0be7c7f42c44208bfe1a8d45cf498d1e39605668d",
- "sig": "qyxH9cJhRsHtJ13J2OCDsvqm+43R74cND0ulAWPgVEzLJIqsEuF+vVpMGjABFTn6LQkzLZ6JabtQZl4OnTbZCQ==",
- "size": 3264479,
- "notes": "LED Black: зеркало для краски «тайота» узнаётся и по названию («Зеркало не обработанное»), а не только по типу материала. Правило действует только для моделей LED."
+ "n": 2612151420,
+ "v": "2026.12.15 14:20",
+ "file": "tehkarta-2612151420.tkz",
+ "sha256": "fed8fa95b4f23ff5699fded2059745f5f231a62a04864d177900653ac050899a",
+ "sig": "GOYRibPXzoJiLm/6GZSvun4haXvlTKnmyHLd5hNCTbP/Bk7qNdYBfOM2WRpm5AOYx2jHcHGsvFZxmMchVpSvAQ==",
+ "size": 3264785,
+ "notes": "Зеркало LED: в «Шлифовка-Грунд М2» теперь входит площадь плит МДФ L 16 / XL 16 из спецификации (с учётом сторон из названия плиты)."
 }
