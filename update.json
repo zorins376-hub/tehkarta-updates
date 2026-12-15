@@ -1,9 +1,9 @@
 {
- "n": 2612151318,
- "v": "2026.12.15 13:18",
- "file": "tehkarta-2612151318.tkz",
- "sha256": "1762ef98f8633824a7da24a8310f0f5bbb1bd832265f258c99d75745dea42344",
- "sig": "67vdLuKlfEO+0Ff5zh79PhtAszu/5kRV00JzXFexqqqc8cqt9ovTWVJLMuSNMcKmAPLdkAAvS9puG0meiSV6BA==",
- "size": 3036197,
- "notes": "Если каталог не получил базу за 12 секунд, он берёт её запасным путём, как раньше. В журнал ошибок пишется, на чём именно застряла загрузка."
+ "n": 2612151325,
+ "v": "2026.12.15 13:25",
+ "file": "tehkarta-2612151325.tkz",
+ "sha256": "8d0d343d6c30d4c3635bf7fffa16eb05062ed52541578301dcd76937b42abdfa",
+ "sig": "+mQVTY2qT7/8U1YeEKi5zenDf2wgAmxvlTiu/pKUxylXkAnRZPpXsnstcoH0kFzN9+qatzbVOO1Go2MEpwsCBw==",
+ "size": 3036761,
+ "notes": "Каталог берёт базу сразу при открытии, не дожидаясь сигнала по связи, и сам раз в 20 секунд сверяет, не изменилась ли база. Экран «Данные пока недоступны» должен уйти."
 }
