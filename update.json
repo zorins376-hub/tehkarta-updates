@@ -1,9 +1,9 @@
 {
- "n": 2612151308,
- "v": "2026.12.15 13:08",
- "file": "tehkarta-2612151308.tkz",
- "sha256": "f3007ea64ee6f6f3103d489862180182426b83a2ced35d867079cf9b2b774c84",
- "sig": "y9SeFT9CFefb8NMYU6hZpfBbd9VIEacwP1qQgkOyarGKkQCW8Ktt7YtyXMhC7awnvJtMIorvpW9lAsCMouLtDg==",
- "size": 3033198,
- "notes": "Окна цехов (маляр, сборщик, коробка, ЧПУ, распил, обои, краска) тоже записывают сбои связи в журнал ошибок: когда пропала связь и сколько длилось."
+ "n": 2612151314,
+ "v": "2026.12.15 13:14",
+ "file": "tehkarta-2612151314.tkz",
+ "sha256": "213f0d5801a8671d9d5f958991d3dec60327186f585ead3c371ce4aa3fa42349",
+ "sig": "2AIK3j+0a7akqW0uB3/nDTVh1pnQT/SNnBggdewrvTMv3yE85m/2DIkZr8aovig2QdbcJhVvjdEGnT7tn5hcAQ==",
+ "size": 3034857,
+ "notes": "Каталог открывается быстрее: база приходит один раз в сжатом виде, а при сохранении окнам уходят только изменившиеся записи, а не вся база целиком."
 }
