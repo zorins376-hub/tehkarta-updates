@@ -1,9 +1,9 @@
 {
- "n": 2612151402,
- "v": "2026.12.15 14:02",
- "file": "tehkarta-2612151402.tkz",
- "sha256": "50aa693cbee51cfefcf4978eaf901b9419ffbe1c4e1f585d6309a6fa0431431c",
- "sig": "aiksjM3Ds5KE8cusBlOMs0+jw1rzQDf+s8UECqPn1yKHeEXUiH8JpsH50DW0eFJr4VJrPFDgfUVB1Y33fZhkAg==",
- "size": 3193532,
- "notes": "Зеркало LED: если в спецификации есть плита «МДФ L 16 (2 сторон)» или «МДФ XL 16 (1 сторон)», грунт «Смесь Грунт (Сирка Милеси) Белый» добавляется в «Итог» сам — по площади плиты и числу сторон."
+ "n": 2612151403,
+ "v": "2026.12.15 14:03",
+ "file": "tehkarta-2612151403.tkz",
+ "sha256": "7fe95bdec0e67e285659c206aa234284975771d52a9eaf010ffa8d7c44f1f923",
+ "sig": "H6pwerV7qsZc+UhRey48RdtRwgMK1Jh/fpPQ3jObFfE67RDSYwBRjSzn9iRhbQAV5kk20cr8mfnlXdd0IHYqCg==",
+ "size": 3193516,
+ "notes": "Зеркало LED со словом Black в названии: на плиты «МДФ L 16» и «МДФ XL 16» вместо белого грунта в «Итог» сама добавляется краска «Смесь краска тайота»."
 }
