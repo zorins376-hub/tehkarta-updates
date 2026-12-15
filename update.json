@@ -1,9 +1,9 @@
 {
- "n": 2612151749,
- "v": "2026.12.15 17:49",
- "file": "tehkarta-2612151749.tkz",
- "sha256": "04febb62d9d43478e7b73b0789324071c3bf936b53592189df7fdd2b10899421",
- "sig": "VByeHFSneW05/dagKhen2dbHh+/J6utMA4kIaRfTpqCWleuUtUoXPgO1/9o6LeI5Ej+I4v64FA0tHgpnv03XCQ==",
- "size": 3321564,
- "notes": "Исправлено: кнопка «Проходная» в верхнем меню не нажималась в программе на компьютере."
+ "n": 2612151838,
+ "v": "2026.12.15 18:38",
+ "file": "tehkarta-2612151838.tkz",
+ "sha256": "7e6d34d4151b56471032a76d979915db0ef5449eada191ccce1bd47ea81db172",
+ "sig": "jxf1RO9jv6Q1omLyR4fqvBM3g9gcdqC/gQ2jDJp02kaEKm4Wvz0BRk4b6eUpduyVksSO7hjL9ET8Cv10ks3oBw==",
+ "size": 3332358,
+ "notes": "Новое окно «Крой для DEEPCUT» (кнопка «Крой в DEEPCUT» в заказе, только для тех, кто правит): заказ отправляется в очередь, программа раскроя DEEPCUT забирает детали сама по ключу. Подключение программы — по коду. Со стороны DEEPCUT приём ещё дописывается."
 }
