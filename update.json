@@ -1,9 +1,9 @@
 {
- "n": 2612151333,
- "v": "2026.12.15 13:33",
- "file": "tehkarta-2612151333.tkz",
- "sha256": "ada9814fc31fb81163bb6f4b7fdab0cfb5e87c731bb91f9d43bdd4a6d4cbbb3e",
- "sig": "KPrZPLRDb+9t1YwyE2xMHUy+5nharmzN4YSY4bFoTSTblzHF4N7jtuXh1BJLtnXwe3spC86Pa/Y+xmTA6M07CA==",
- "size": 3037137,
- "notes": "Зеркало LED в краске «тайота»: работа «Шлифовка-Грунд М2» в итог больше не считается."
+ "n": 2612151341,
+ "v": "2026.12.15 13:41",
+ "file": "tehkarta-2612151341.tkz",
+ "sha256": "90df002b9a0cf2815d897e0cb16b259142b0c3939160f47c4232b08c1fa8b8cc",
+ "sig": "FNvoeRlTwtEf5zVJxmC8oy009Z+Ra36yndYfghywwZgnzXZUQ7p7Y48gwmJmomirpEl8K7C0EHzETf6G/3phCA==",
+ "size": 3037845,
+ "notes": "Окно больше не застревает на «Данные пока недоступны»: запросы при открытии получили срок ожидания и повтор, а если данные не пришли за 30 секунд, окно перезагружается само. Зеркало LED: «Шлифовка-Грунд М2» считается только по деталям не в краске «тайота»."
 }
