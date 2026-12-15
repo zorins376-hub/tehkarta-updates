@@ -1,9 +1,9 @@
 {
- "n": 2612151300,
- "v": "2026.12.15 13:00",
- "file": "tehkarta-2612151300.tkz",
- "sha256": "9892dbdf3368b30cfeb630efa7d0632d920daf57f21099eabd411acf42b192bd",
- "sig": "xqkGvYPtyDZcGDiVc80gBEszj1wMl0CqcaEVtBDNtYvinuzBStMQjI8aTdjRQ7ToRw+5SILztgTa+SODDiPzDw==",
- "size": 3024740,
- "notes": "В окне «Ошибки программы» появилась кнопка «Пробная ошибка» — проверить, что сбои доходят до разработчика."
+ "n": 2612151304,
+ "v": "2026.12.15 13:04",
+ "file": "tehkarta-2612151304.tkz",
+ "sha256": "cc5e9ad776d482702ea74e5eb77afbab29af397c3b4366ac85990c19633ec2b5",
+ "sig": "eCO5nCClDEkXAJo30v9ChouAWSmuk1qv7yM051NPcJ+kOmrpk99Vp6oiP5wh0ALciZ7TV/q3dvFIgfpEj/uEBg==",
+ "size": 3025757,
+ "notes": "Сбои связи («Данные пока недоступны», «База не ответила», «Связь с хранилищем потеряна») теперь тоже записываются в журнал ошибок: когда случилось, сколько длилось и отвечал ли сервер."
 }
