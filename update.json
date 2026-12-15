@@ -1,9 +1,9 @@
 {
- "n": 2612151412,
- "v": "2026.12.15 14:12",
- "file": "tehkarta-2612151412.tkz",
- "sha256": "779a56b160b41105163ec9054041fc001e356ade1aee771b78010d4a2c3bf76a",
- "sig": "IjGJSN+VA2S55bj4UJ9zH2tSyUnTUHTp82TExGUCqOiY1fqMGbJbGC+2VaMAhqig1YqR/Hhe6OQ4IBUv94k8AQ==",
- "size": 3264398,
- "notes": "LED Black: краска «Смесь краска тайота» считается по площади зеркала из спецификации, одна сторона. Белый грунт на плиты МДФ L 16 / XL 16 остаётся."
+ "n": 2612151415,
+ "v": "2026.12.15 14:15",
+ "file": "tehkarta-2612151415.tkz",
+ "sha256": "79f215e82a485da0288653c0be7c7f42c44208bfe1a8d45cf498d1e39605668d",
+ "sig": "qyxH9cJhRsHtJ13J2OCDsvqm+43R74cND0ulAWPgVEzLJIqsEuF+vVpMGjABFTn6LQkzLZ6JabtQZl4OnTbZCQ==",
+ "size": 3264479,
+ "notes": "LED Black: зеркало для краски «тайота» узнаётся и по названию («Зеркало не обработанное»), а не только по типу материала. Правило действует только для моделей LED."
 }
