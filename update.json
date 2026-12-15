@@ -1,9 +1,9 @@
 {
- "n": 2612151653,
- "v": "2026.12.15 16:53",
- "file": "tehkarta-2612151653.tkz",
- "sha256": "0730a1e1cd49b1dac6c603b566e3ef36dc7354660e00ad9a5971350a023837e4",
- "sig": "4dwCSvTvmdJ5qalxEfuMYtQe2THKjILkd50v3R0bd7Ev/HYAeCcwka1W4fnXpjW4CW3H9K6WV5nF8tJZA1r9Dw==",
- "size": 3321563,
- "notes": "Исправлена опечатка «холдный» → «холодный» в названии LED-ленты — во всех местах базы (материалы, строки, заказы)."
+ "n": 2612151725,
+ "v": "2026.12.15 17:25",
+ "file": "tehkarta-2612151725.tkz",
+ "sha256": "6e57a9cc013e468ad14200c250029de74a8d3236ee461b2cba403fe8295cd193",
+ "sig": "PONh6URuyoS6oi4UKc0xPpIXENCKbdyZegRsiGtTa1eHKLtmz8qlTvKPkNo2qjk4jaGIzQeMFRf10P+sItnRCg==",
+ "size": 3321552,
+ "notes": "«Проходная» перенесена из «Заказов» в верхнее меню (видят те, кто правит)."
 }
