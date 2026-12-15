@@ -1,9 +1,9 @@
 {
- "n": 2612151039,
- "v": "2026.12.15 10:39",
- "file": "tehkarta-2612151039.tkz",
- "sha256": "c2fef2ba3488b365800efdfa5889f35a6623f5bf091312defde5d937742083e2",
- "sig": "cxuOZ/tzE+ZoSsLn7zOr+2OvlXi5BtlhcymOga1bH8giXOwgmeHbtRZsrHMsrf0x/olxDDvzSbnbLH/eI45uAA==",
- "size": 3023139,
- "notes": "Журнал ошибок программы: сбои во всех окнах и на сервере записываются на главном компьютере; смотреть — «Совместная работа» → «Ошибки программы»."
+ "n": 2612151250,
+ "v": "2026.12.15 12:50",
+ "file": "tehkarta-2612151250.tkz",
+ "sha256": "0e694b340a6d1f62a25b4a62cadd2bebd9f9c51196937d697dc581c571a1df81",
+ "sig": "ndOeSQhgEah0Y8SpeHyzn/pWDb8qbuCXmkv2u1mT2i/xZwksHoUQxoDYE8H19gqGFRdwrxaZSejoqoqyREcpAg==",
+ "size": 3024460,
+ "notes": "Журнал ошибок программы теперь сам уходит разработчику в зашифрованном виде — для автоматического исправления сбоев. Имён и данных фабрики в нём нет."
 }
