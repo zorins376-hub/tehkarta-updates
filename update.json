@@ -1,9 +1,9 @@
 {
- "n": 2612162352,
- "v": "2026.12.16 23:52",
- "file": "tehkarta-2612162352.tkz",
- "sha256": "3e0d01127ede6b6d4cd15296fe6386d00e2e5d31d117f9dfe875301a0fedef3e",
- "sig": "7sfdZm7rQW5r/XCYvoJhTjqYRtik/XAprARhTUhkThhYnEgkppMctihgaJQuj6h9Z00KoROJQfwnC7ajzKcQBw==",
- "size": 3435186,
- "notes": "Зарплата: у каждого человека видно, сколько выйдет за все открытые заказы, рядом с засчитанным"
+ "n": 2612162356,
+ "v": "2026.12.16 23:56",
+ "file": "tehkarta-2612162356.tkz",
+ "sha256": "06360ad1c02d465e340da3ca2998f8dee40a26c85e2dcaf1e6a8304c8e16db54",
+ "sig": "b5fbcLE1psA0PCAztroSpYscLS+90TLiVLLAzeqkQGvadn4nvcT9kr947+NuhLzkW2hE00IMpGx0saq7sL86Bw==",
+ "size": 3435561,
+ "notes": "Зарплата: иностранцам первого уровня — процент от доли бригады"
 }
