@@ -1,9 +1,9 @@
 {
- "n": 2612162055,
- "v": "2026.12.16 20:55",
- "file": "tehkarta-2612162055.tkz",
- "sha256": "55ce96bc2f6955fc084831f28a69b520d24d10225b546e659fa04eda061d23a6",
- "sig": "Mg/7SUy7AddGC3g8BnpyGbeXiV8w5sznKkJ/DdmKC4g2CfhBVuXvffqUssQS30GkCSdZzttx7d7ifHuadUjeDw==",
- "size": 3380642,
- "notes": "Разбор ошибок на фабрике: главный компьютер сам спрашивает Claude, что за сбой и что делать, — ответ виден в окне «Ошибки программы» (нужен ключ в разделе «Перевод названий»)"
+ "n": 2612162130,
+ "v": "2026.12.16 21:30",
+ "file": "tehkarta-2612162130.tkz",
+ "sha256": "f49d05889957e56ac18a550aa9763873986fa6b22051cc3cfe906b180e011a26",
+ "sig": "3yd52ER3HTjSKfQ/inicCGXQuMfQQ6vx7tXhdRwmaiOj65yACKRfy4DsORlqpgu4W+PTTpAaW7Z8KEjKPAIuAg==",
+ "size": 3382249,
+ "notes": "Кубатура: в заказе — общая кубатура заказа и кубатура каждой позиции; в карточке модели, вкладка «Упаковка» — кубатура коробки"
 }
