@@ -1,9 +1,9 @@
 {
- "n": 2612162328,
- "v": "2026.12.16 23:28",
- "file": "tehkarta-2612162328.tkz",
- "sha256": "96b88df781f4b3c0a3f6266536aedf9a0d74f3886df591ae42861bb0db20998f",
- "sig": "UJfM3PeCzgenqxzPR9w/x8AgSlVUj6eurq9EhRJQ0pQw2W0n7rldA+9CP6eirGyOAewIvf0Mu3zIA7GB7Mr5BA==",
- "size": 3427908,
- "notes": "Зарплата: у иностранцев два уровня — первый получает как участок, второй одну ставку за выход по отметкам проходной"
+ "n": 2612162334,
+ "v": "2026.12.16 23:34",
+ "file": "tehkarta-2612162334.tkz",
+ "sha256": "fcce9b56847e4616b117f13cb06b90095c6741766dff8b796f61bf8ade39afd8",
+ "sig": "K08je1HC5RvCsgW/BBNOGVz+448j0JiuM0G9dPWbVR5WavCsWpQN8C8DkZDKdrgDN1Wm2ZwKhhVFk2xUMLBmBg==",
+ "size": 3428088,
+ "notes": "Зарплата: добавлен участок «Полировка» (за м² окраски)"
 }
