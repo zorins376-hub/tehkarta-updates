@@ -1,9 +1,9 @@
 {
- "n": 2612170115,
- "v": "2026.12.17 01:15",
- "file": "tehkarta-2612170115.tkz",
- "sha256": "05ed3caeb51bd14b06084d58df83316338fd534dbdda1a7b6ec761a3f30b082c",
- "sig": "MGvAxgCxQf9yfBLCt2udQlmq/HxYKYY0L7wcyOJZLG2R0rMS+Zs8CtPax7CRZ+wPxhyflwWeeoDVt9P47jTfBw==",
- "size": 3442899,
- "notes": "Склад: кнопки Люкс, Эконом, LED — отбор заказов по типу"
+ "n": 2612170120,
+ "v": "2026.12.17 01:20",
+ "file": "tehkarta-2612170120.tkz",
+ "sha256": "337b93e9b4120007d864723f090949ca724810055a0e3c08fea2dcf061c004c7",
+ "sig": "4fHt+Lbafgjel+cZi/APKxerjJxUpvUo36nRTueiU8jvceSAaTJU6cTHN9rHp2HZTfVyL4k5bkeBGxoIiE3GAg==",
+ "size": 3443642,
+ "notes": "Зарплата: иностранцу первого уровня считаются только окрашенные детали — м² окраски, кроме заказов LED"
 }
