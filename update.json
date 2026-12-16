@@ -1,9 +1,9 @@
 {
- "n": 2612170100,
- "v": "2026.12.17 01:00",
- "file": "tehkarta-2612170100.tkz",
- "sha256": "83372d4f6a52bf0d47f3281a9f43f4f94643396a63d3f13742183a35ae909511",
- "sig": "ocaGu+Gjqx8NCCnMKyJ7N91GJJZwoPsdRNvR1qk0QplJLc2LmWOPD9I5mlVjQ8AYROYvzD8lUhrnKVJYP7u/DA==",
- "size": 3443337,
- "notes": "Зарплата: расценка у каждого человека своя, оплата за все изделия участка без дележа на бригаду"
+ "n": 2612170104,
+ "v": "2026.12.17 01:04",
+ "file": "tehkarta-2612170104.tkz",
+ "sha256": "6340afef22f0bf4ca252baa1f41ecabc92e8ce55038beb557fc923912db8d639",
+ "sig": "iG5XpqZj+mQLuxUQDr4L6RvwndLdLGf14N5eO/3UbxoSPOY2FoY3RI3T5UjMo7IYC3meCB1kVi6boS4yXevnAQ==",
+ "size": 3441851,
+ "notes": "Зарплата: иностранцы второго уровня получают ставку за весь выход Люкс и Эконом независимо от участка, за LED не получают"
 }
