@@ -1,9 +1,9 @@
 {
- "n": 2612162304,
- "v": "2026.12.16 23:04",
- "file": "tehkarta-2612162304.tkz",
- "sha256": "a6e565ddd39a5bb62769be49807991ae119f9b029355842600614bda236b2b85",
- "sig": "nCULYfScepFC251qUz8LdMp29cu57evd6HxkvzFQreMjrgGdzJegRk+ExcpCtGy/nhBJyYOfxPCiviWa/kS7Dg==",
- "size": 3415969,
- "notes": "Зарплата: люди по участкам — бригада делит сумму поровну, иностранцам процент по уровню мастерства; в окне цеха человек видит свою долю"
+ "n": 2612162308,
+ "v": "2026.12.16 23:08",
+ "file": "tehkarta-2612162308.tkz",
+ "sha256": "405210021acc4a0f0c20fef635aecaa819c89ae260fa58bd4309102460942676",
+ "sig": "/ngMqtQgybnprAulR3fsGpPvvsjbHhwj6NEhLgC1377bzfguQ/XJq4o4li0lvLBROC0nYdcYdNblYHtunwAgAw==",
+ "size": 3418855,
+ "notes": "Зарплата по неделям: суббота–пятница, выплата в субботу; выбор недели во вкладке «Зарплата» и в окнах цехов, закрытые заказы не пропадают"
 }
