@@ -1,9 +1,9 @@
 {
- "n": 2612162211,
- "v": "2026.12.16 22:11",
- "file": "tehkarta-2612162211.tkz",
- "sha256": "1898c6c0261a9d8c00aa8a49c57a08834f8bd5e0bb0c9a9a692683c4d40ccbbd",
- "sig": "E6jgdvmP09nsglPrB8eL/l8+LRSaEqSk5feXvMXaddIB3B7Wc6wSwR74WIcmKLzALh+KrD8Qp7bZlOPi4kzsCQ==",
- "size": 3393126,
- "notes": "Оплата показывается сверху: в окнах цехов — над списком заказов, в заказе — под кнопками"
+ "n": 2612162216,
+ "v": "2026.12.16 22:16",
+ "file": "tehkarta-2612162216.tkz",
+ "sha256": "e05ca4bbe57888975de111c65bfc134ed7c26b6fa880e49d4ea889fc8e941cf7",
+ "sig": "LV9LuQxWTIwYQXITLFSC3eNrXHXKdsehpgIN0vHtO7k3n4XXSU87Gjk09fiWGrzVXWRtH69knXLBV4cWz9FABg==",
+ "size": 3406042,
+ "notes": "Окно «Склад» и право «склад» для кладовщика: сдельная оплата засчитывается только за изделия, принятые на склад"
 }
