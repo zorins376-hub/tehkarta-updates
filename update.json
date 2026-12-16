@@ -1,9 +1,9 @@
 {
- "n": 2612162251,
- "v": "2026.12.16 22:51",
- "file": "tehkarta-2612162251.tkz",
- "sha256": "5b9092edf3f1fd56532a19a15e5f06ba582ec4db6d8200abd3556469065739de",
- "sig": "mErLqvXMfgtN52g0F96B/U72PizZPaFVWxZk3RiEww/kWFme3NTWqQQYS6hvqZSoxFs+hKv2ZET5ZzyxPZF2Bw==",
- "size": 3410683,
- "notes": "Зарплата: участки шлифовки заменены на «Шлифовка Люкс», «Шлифовальная машинка» и «Шлифовка Эконом и клей»"
+ "n": 2612162304,
+ "v": "2026.12.16 23:04",
+ "file": "tehkarta-2612162304.tkz",
+ "sha256": "a6e565ddd39a5bb62769be49807991ae119f9b029355842600614bda236b2b85",
+ "sig": "nCULYfScepFC251qUz8LdMp29cu57evd6HxkvzFQreMjrgGdzJegRk+ExcpCtGy/nhBJyYOfxPCiviWa/kS7Dg==",
+ "size": 3415969,
+ "notes": "Зарплата: люди по участкам — бригада делит сумму поровну, иностранцам процент по уровню мастерства; в окне цеха человек видит свою долю"
 }
