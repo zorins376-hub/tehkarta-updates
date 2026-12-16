@@ -1,9 +1,9 @@
 {
- "n": 2612162322,
- "v": "2026.12.16 23:22",
- "file": "tehkarta-2612162322.tkz",
- "sha256": "b4ab2ec2153abe4362cfcc4acbdb5b92c2c2bcd53e45e4ba03167db85c1d49c9",
- "sig": "GhdxKGhHkOpy2ktzsaeNwQiNsQ3bcUYH83UPo5TgYZBmuHgwjkVciLE6fIk1Tqp9lJFf0KwI5DAYKnq5HlIzDw==",
- "size": 3426819,
- "notes": "Зарплата: участок «Шлифовка Эконом и клей» убран"
+ "n": 2612162325,
+ "v": "2026.12.16 23:25",
+ "file": "tehkarta-2612162325.tkz",
+ "sha256": "f0d4b085f9a896210af090933db91fa41af1fa8c454ce0c0aa16f502cd891f2d",
+ "sig": "9KxSlYvkbIxF9XCVMXdjANDHozsUhAbxlLFG4t6SzoTkczZ78ZqHi2oSO/aL7fq0jsYWmhwP4GSuVMm7xu93Dw==",
+ "size": 3427286,
+ "notes": "Зарплата: участки «Грунтовка» и «Малярка» (за м² окраски); шлифовальная машинка — за изделие"
 }
