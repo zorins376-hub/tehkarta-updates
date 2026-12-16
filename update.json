@@ -1,9 +1,9 @@
 {
- "n": 2612162341,
- "v": "2026.12.16 23:41",
- "file": "tehkarta-2612162341.tkz",
- "sha256": "e824a3c2f49b7cdd50bf97b6465950f175f2aefeccb78ee030ed593b1ba050e2",
- "sig": "+OuLoyw3PI+8c9rrfuCHzUgfLgewxNIhQVjslpLmzVhyme4qV3vZeR1AbbR8TKvYXfJVvTBhuUmr1Ia7i2PYBw==",
- "size": 3428474,
- "notes": "Окно коробок показывает оплату участка «Коробки»"
+ "n": 2612162345,
+ "v": "2026.12.16 23:45",
+ "file": "tehkarta-2612162345.tkz",
+ "sha256": "cb841a2e0c7207f928105f810000cd630186e6fdcc9e2f8c27fe335e120bb58a",
+ "sig": "PPgNe2bmNRw1945b8zIKHbKk+p0yjxMts/2sK6klxjJEdfKCC8PlHh6nyXAF4pzzEWYk8yjwLAZ64F06KcmkAg==",
+ "size": 3434615,
+ "notes": "Окно участка для упаковки, кромки, сверла, полировки и зеркального цеха: заказы, модели и своя оплата"
 }
