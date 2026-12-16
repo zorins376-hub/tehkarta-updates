@@ -1,9 +1,9 @@
 {
- "n": 2612162308,
- "v": "2026.12.16 23:08",
- "file": "tehkarta-2612162308.tkz",
- "sha256": "405210021acc4a0f0c20fef635aecaa819c89ae260fa58bd4309102460942676",
- "sig": "/ngMqtQgybnprAulR3fsGpPvvsjbHhwj6NEhLgC1377bzfguQ/XJq4o4li0lvLBROC0nYdcYdNblYHtunwAgAw==",
- "size": 3418855,
- "notes": "Зарплата по неделям: суббота–пятница, выплата в субботу; выбор недели во вкладке «Зарплата» и в окнах цехов, закрытые заказы не пропадают"
+ "n": 2612162315,
+ "v": "2026.12.16 23:15",
+ "file": "tehkarta-2612162315.tkz",
+ "sha256": "be334c259c303bc7623852a6b3f5279b8f6266780137b8d96aa84efc4c8c705d",
+ "sig": "vQr1Q+HVzcIP24LY3Xu4Qe4Bdx6Mo8BIZv3YjGMPcZJLvUdK4JWKMlM77GLKPaDAzBqY2vK6CoWhqvogQMqlDA==",
+ "size": 3426698,
+ "notes": "Люди участков связаны с «Проходной» (вход по лицу), карточка сотрудника; сборка разделена на бригады Люкс, Эконом и LED"
 }
