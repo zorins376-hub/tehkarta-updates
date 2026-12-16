@@ -1,9 +1,9 @@
 {
- "n": 2612162151,
- "v": "2026.12.16 21:51",
- "file": "tehkarta-2612162151.tkz",
- "sha256": "1070060b21a766fd9151b2d8cc3afdaacb52567f0aa47c489eeed5b0b2d1aded",
- "sig": "b7lkfwLswc/uAtunHG9HKlGLx/RSTsHgE0DkBBK6f+K/FOgd46uGI+1pp46v+xaN7O3grVR6YehV68w333hKAg==",
- "size": 3384186,
- "notes": "Поиск в списке заказов: по номеру, заказчику, заметке и моделям заказа"
+ "n": 2612162206,
+ "v": "2026.12.16 22:06",
+ "file": "tehkarta-2612162206.tkz",
+ "sha256": "5dae574f3875c02fc4ddd44518d706da5da8b6755fd6e26cd4a7f6cec8f30370",
+ "sig": "YKhrJulaT+Zixw+lvvEZiXWNfWHAo1rJbCU9YZ3MYIeUmQtRJsxEw9cgfAKpSRO9JlkQo5z7TJMmrrg9CwJtBg==",
+ "size": 3392977,
+ "notes": "Сдельная оплата: расценки в «Нормы» → «Оплата труда», расчёт в заказе, своя сумма в окне каждого цеха; в окне распила отмечается станок 1 или 2"
 }
