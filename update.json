@@ -1,9 +1,9 @@
 {
- "n": 2612162219,
- "v": "2026.12.16 22:19",
- "file": "tehkarta-2612162219.tkz",
- "sha256": "28239ed3da343055b911fdcebed599e891980b4e2d9fbb6422d2fb3218678c52",
- "sig": "zxaR4cMpXv3rfSCHp2JscxMOsF7xqaDuNG79tuGqn/iSSdrTLVzAmKJv3Yi9gyc5vdMmiGBL758LUeuefp7ZAA==",
- "size": 3407400,
+ "n": 2612162220,
+ "v": "2026.12.16 22:20",
+ "file": "tehkarta-2612162220.tkz",
+ "sha256": "f285b570083a17ed0cbd7f117fcbb64c74253d6f158f8ec12bf3decf08dba02b",
+ "sig": "zgqDyZD/xBYiMWF2eiaw0XJFdL3+FG9qeZn83aXYpkDf18FcO2xudOwvepfSEudM/Qu57h4Oe+CXtjjl+pqpDw==",
+ "size": 3407399,
  "notes": "Вкладка «Зарплата» в верхнем меню: начислено по участкам и заказам и расценки; расценки остались и в «Нормы» → «Оплата труда»"
 }
