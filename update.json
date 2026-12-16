@@ -1,9 +1,9 @@
 {
- "n": 2612170017,
- "v": "2026.12.17 00:17",
- "file": "tehkarta-2612170017.tkz",
- "sha256": "500e605a2d3bebc78b075479c0e134719746f1fbcbe19215197551574f6008aa",
- "sig": "/oNcIDep6nXenUqRfaPhSIUJDeoWj/RM9OnRGEzq4QtSJV3LdQam+Nf5KJOGqvHBa72Ss+PH3wVz8aPzmfBHBQ==",
- "size": 3437712,
- "notes": "Зарплата: расценка «стекло, полка» — колонкой в строке зеркального цеха; иностранцам первого уровня расценки только Люкс и LED"
+ "n": 2612170018,
+ "v": "2026.12.17 00:18",
+ "file": "tehkarta-2612170018.tkz",
+ "sha256": "e27e40aeb3264d6d9603666b2e8c53fa09a04c8b47160e7052ebfd058357cd75",
+ "sig": "GAZkUXlqWowkv6xry0Ua3y9LQ+UDZFg5cdsSLmiOZ3/DgCgc/nB7SLHm+o5TjlWuHK7QupFY75ngNXRVGpIVDQ==",
+ "size": 3437719,
+ "notes": "Зарплата: в пояснении к распилу — «ПВС двухсторонний»"
 }
