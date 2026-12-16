@@ -1,9 +1,9 @@
 {
- "n": 2612162229,
- "v": "2026.12.16 22:29",
- "file": "tehkarta-2612162229.tkz",
- "sha256": "5240bb1346f46676435b8fc19a9dc0fb8aac59cafa09835207f384be0d034046",
- "sig": "kQt5PV+jsF5+dvJe8JE8Is6sZt/9jezk2HY3UFwRV1mwplt78S8gGIfrFP3AbCVsVOeE6CUEDVJo5atP/815Cw==",
- "size": 3408473,
- "notes": "Зарплата: добавлена шлифовка — у Люкса первая и вторая за м² окраски, у Эконома за изделие"
+ "n": 2612162232,
+ "v": "2026.12.16 22:32",
+ "file": "tehkarta-2612162232.tkz",
+ "sha256": "3a2eea86501ae4ba96fef02f019fdf056c92d7bd6f6ca26ad0de846133d681cc",
+ "sig": "0sQ6za+w8dqWR6KItRlJRSzH9C2KNVQ+uot4a0RF5DjCbmB+RbGdBeEj3nTvuU5wHMiNPD7C3q9GRgI4s7+HDQ==",
+ "size": 3410560,
+ "notes": "Окно «Шлифовка» и права «шлифовка первая» / «шлифовка вторая»: шлифовщик видит заказы и свою оплату"
 }
