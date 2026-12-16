@@ -1,9 +1,9 @@
 {
- "n": 2612162325,
- "v": "2026.12.16 23:25",
- "file": "tehkarta-2612162325.tkz",
- "sha256": "f0d4b085f9a896210af090933db91fa41af1fa8c454ce0c0aa16f502cd891f2d",
- "sig": "9KxSlYvkbIxF9XCVMXdjANDHozsUhAbxlLFG4t6SzoTkczZ78ZqHi2oSO/aL7fq0jsYWmhwP4GSuVMm7xu93Dw==",
- "size": 3427286,
- "notes": "Зарплата: участки «Грунтовка» и «Малярка» (за м² окраски); шлифовальная машинка — за изделие"
+ "n": 2612162328,
+ "v": "2026.12.16 23:28",
+ "file": "tehkarta-2612162328.tkz",
+ "sha256": "96b88df781f4b3c0a3f6266536aedf9a0d74f3886df591ae42861bb0db20998f",
+ "sig": "UJfM3PeCzgenqxzPR9w/x8AgSlVUj6eurq9EhRJQ0pQw2W0n7rldA+9CP6eirGyOAewIvf0Mu3zIA7GB7Mr5BA==",
+ "size": 3427908,
+ "notes": "Зарплата: у иностранцев два уровня — первый получает как участок, второй одну ставку за выход по отметкам проходной"
 }
