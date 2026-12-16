@@ -1,9 +1,9 @@
 {
- "n": 2612162319,
- "v": "2026.12.16 23:19",
- "file": "tehkarta-2612162319.tkz",
- "sha256": "5aac1d74a755f4fcd19f5cd8778236de209560624175f1111af35fba628c099b",
- "sig": "PCtuciBLOzEr1ISuAh65iOvrUclKMoiOccF+j6Ei4Utsb/V1gyZ+Jw4rkoT/OzDbAWlgQhXWOfPPHynrF0EICQ==",
- "size": 3426957,
- "notes": "Зарплата: упаковка разделена на бригады Люкс, Эконом и LED"
+ "n": 2612162321,
+ "v": "2026.12.16 23:21",
+ "file": "tehkarta-2612162321.tkz",
+ "sha256": "dacc94bab4239f43cbad7e325a5c558fd26825dae50f83a82ac87f9b07c855de",
+ "sig": "9lsQq6Jv8Aal08rzon75wGkOOGdUKedQrBZ+LMt+jHmDKw0TO2wu6gW0SBbaioBc1DZG7qmz7TwMTlkekf3nAw==",
+ "size": 3427240,
+ "notes": "Зарплата: обои оплачиваются только у заказов Эконом"
 }
