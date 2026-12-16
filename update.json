@@ -1,9 +1,9 @@
 {
- "n": 2612162216,
- "v": "2026.12.16 22:16",
- "file": "tehkarta-2612162216.tkz",
- "sha256": "e05ca4bbe57888975de111c65bfc134ed7c26b6fa880e49d4ea889fc8e941cf7",
- "sig": "LV9LuQxWTIwYQXITLFSC3eNrXHXKdsehpgIN0vHtO7k3n4XXSU87Gjk09fiWGrzVXWRtH69knXLBV4cWz9FABg==",
- "size": 3406042,
- "notes": "Окно «Склад» и право «склад» для кладовщика: сдельная оплата засчитывается только за изделия, принятые на склад"
+ "n": 2612162219,
+ "v": "2026.12.16 22:19",
+ "file": "tehkarta-2612162219.tkz",
+ "sha256": "2f1ab7ce97e8bdb88a1569618d84199a1b09d7ff9fc33454048e602be6407e42",
+ "sig": "xmOEHnUsp54ddZ9CIhU+buTCPphqgdOFT8jqmhilEcqSFoK/Rprum/knshq3CZj4L5eUM0ijJ9tx5+GBo0x+Bw==",
+ "size": 3407405,
+ "notes": "Вкладка «Зарплата» в верхнем меню: начислено по участкам и заказам, там же расценки"
 }
