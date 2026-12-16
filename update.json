@@ -1,9 +1,9 @@
 {
- "n": 2612162315,
- "v": "2026.12.16 23:15",
- "file": "tehkarta-2612162315.tkz",
- "sha256": "be334c259c303bc7623852a6b3f5279b8f6266780137b8d96aa84efc4c8c705d",
- "sig": "vQr1Q+HVzcIP24LY3Xu4Qe4Bdx6Mo8BIZv3YjGMPcZJLvUdK4JWKMlM77GLKPaDAzBqY2vK6CoWhqvogQMqlDA==",
- "size": 3426698,
- "notes": "Люди участков связаны с «Проходной» (вход по лицу), карточка сотрудника; сборка разделена на бригады Люкс, Эконом и LED"
+ "n": 2612162319,
+ "v": "2026.12.16 23:19",
+ "file": "tehkarta-2612162319.tkz",
+ "sha256": "5aac1d74a755f4fcd19f5cd8778236de209560624175f1111af35fba628c099b",
+ "sig": "PCtuciBLOzEr1ISuAh65iOvrUclKMoiOccF+j6Ei4Utsb/V1gyZ+Jw4rkoT/OzDbAWlgQhXWOfPPHynrF0EICQ==",
+ "size": 3426957,
+ "notes": "Зарплата: упаковка разделена на бригады Люкс, Эконом и LED"
 }
