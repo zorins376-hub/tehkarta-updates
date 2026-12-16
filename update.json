@@ -1,9 +1,9 @@
 {
- "n": 2612161849,
- "v": "2026.12.16 18:49",
- "file": "tehkarta-2612161849.tkz",
- "sha256": "76acae5cba2036e5fee64b8f01b214d2a5251252c14dbd509de437bf7b23554d",
- "sig": "4+YxQKrj+cn5nYbN/qUSVG88ktoyS2oTIhZT2LdEV9ApOaLQa708iz3DFNwabnaBa62ZDU1JFptopx4cqhzoDg==",
- "size": 3361951,
- "notes": "Перевод в карточке модели дополнен: подсказки на вкладке «Упаковка», счётчик треугольников, «Базис» латиницей в узбекском и бенгальском"
+ "n": 2612162043,
+ "v": "2026.12.16 20:43",
+ "file": "tehkarta-2612162043.tkz",
+ "sha256": "739ffe7f0214c9cc27379df6ca1de6d8d1b384a79e6031e75fb47e4d93952bfa",
+ "sig": "HG6PlPyTrH58hVQJJUFo/NtMD9WLNLzQrQiqQ7x+LxxBsB2WLpMIhd7f01K2XssqLVUaXnBqIa3H9k79m5doBQ==",
+ "size": 3367662,
+ "notes": "Перевод названий: модели, материалы, детали и цвета показываются на выбранном языке (узбекский, кыргызский, бенгальский); переводы приходят на главный компьютер сами"
 }
