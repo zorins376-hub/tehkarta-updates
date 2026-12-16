@@ -1,9 +1,9 @@
 {
- "n": 2612170120,
- "v": "2026.12.17 01:20",
- "file": "tehkarta-2612170120.tkz",
- "sha256": "337b93e9b4120007d864723f090949ca724810055a0e3c08fea2dcf061c004c7",
- "sig": "4fHt+Lbafgjel+cZi/APKxerjJxUpvUo36nRTueiU8jvceSAaTJU6cTHN9rHp2HZTfVyL4k5bkeBGxoIiE3GAg==",
- "size": 3443642,
- "notes": "Зарплата: иностранцу первого уровня считаются только окрашенные детали — м² окраски, кроме заказов LED"
+ "n": 2612170125,
+ "v": "2026.12.17 01:25",
+ "file": "tehkarta-2612170125.tkz",
+ "sha256": "62fcc9af4d270ab24717bada98a4c51d1947508db59eb557ef23f20801633c78",
+ "sig": "Qa82Q3rsMz1Gw98xg60VbejwaJeF+1QostZZcyG8LKsKjiC0wMpvbVmG+x5NHFdIKrrWBCFcLlNikHsQ27N8DQ==",
+ "size": 3443404,
+ "notes": "Зарплата: у людей и участков оставлена только сумма «засчитано»"
 }
