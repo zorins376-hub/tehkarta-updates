@@ -1,9 +1,9 @@
 {
- "n": 2612162206,
- "v": "2026.12.16 22:06",
- "file": "tehkarta-2612162206.tkz",
- "sha256": "5dae574f3875c02fc4ddd44518d706da5da8b6755fd6e26cd4a7f6cec8f30370",
- "sig": "YKhrJulaT+Zixw+lvvEZiXWNfWHAo1rJbCU9YZ3MYIeUmQtRJsxEw9cgfAKpSRO9JlkQo5z7TJMmrrg9CwJtBg==",
- "size": 3392977,
- "notes": "Сдельная оплата: расценки в «Нормы» → «Оплата труда», расчёт в заказе, своя сумма в окне каждого цеха; в окне распила отмечается станок 1 или 2"
+ "n": 2612162211,
+ "v": "2026.12.16 22:11",
+ "file": "tehkarta-2612162211.tkz",
+ "sha256": "1898c6c0261a9d8c00aa8a49c57a08834f8bd5e0bb0c9a9a692683c4d40ccbbd",
+ "sig": "E6jgdvmP09nsglPrB8eL/l8+LRSaEqSk5feXvMXaddIB3B7Wc6wSwR74WIcmKLzALh+KrD8Qp7bZlOPi4kzsCQ==",
+ "size": 3393126,
+ "notes": "Оплата показывается сверху: в окнах цехов — над списком заказов, в заказе — под кнопками"
 }
