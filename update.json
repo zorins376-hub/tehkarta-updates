@@ -1,9 +1,9 @@
 {
- "n": 2612161833,
- "v": "2026.12.16 18:33",
- "file": "tehkarta-2612161833.tkz",
- "sha256": "289b918777bdec1217a5b7899490bc9309372c5aaf6cecccc99591d9d43ae46a",
- "sig": "4IqAaDDYuKTSmkCxZtDHHR+YfMjVexdFPuLvPmu8AFThyzvbKnwC9C3nwAsIhvEibBC7JWUhVap6XMad0wbJAA==",
- "size": 3361006,
- "notes": "Каталог открывается сразу: окно показывает сохранённую копию базы и следом сверяет её с сервером; база сжимается плотнее"
+ "n": 2612161844,
+ "v": "2026.12.16 18:44",
+ "file": "tehkarta-2612161844.tkz",
+ "sha256": "728982f4768e8cb4c23cef60ec9d7b1157836039a677894eaeaa8d641fddcd82",
+ "sig": "7D5/tS8xcBPtrrKP4sU28F8B8daiT+UdhP//n5YPKBxjU7HBxC25FMvlUwn2Xs0JPVU4FkzgEqSPlGKXHzJqDw==",
+ "size": 3361156,
+ "notes": "Перевод в окнах цехов дополнен: «нет», «арт.», «мм», «или», «Люкс», «Эконом» и строки с ними"
 }
