@@ -1,9 +1,9 @@
 {
- "n": 2612170008,
- "v": "2026.12.17 00:08",
- "file": "tehkarta-2612170008.tkz",
- "sha256": "8dc82d3a5e56620cea097f1cc419e01c3b546bafece72da255f9e053674bed9a",
- "sig": "z/qGEAYzxm/OrazBOMstAMNtB2qqqk0QkZZpbFgjS603rgPp+521bH6RHniVnDjooEc9VZCAV5ZTUkIWpm5KCw==",
- "size": 3437143,
- "notes": "Зарплата: у галочки пишется «иностранец» или «местный», уровень виден только у иностранца"
+ "n": 2612170015,
+ "v": "2026.12.17 00:15",
+ "file": "tehkarta-2612170015.tkz",
+ "sha256": "3c674f1b5e127242e4ac5873ab77cacdc96b794a0f2db8f7da9915b60ece107f",
+ "sig": "yjgN5gIydTRV3tFJ7xL8HIOvLPZtLfXrsK5AYyMLtX5N37M69IUNDhjsKrNtjm+q2QA/pSGIPBlHQNzbeh+qBQ==",
+ "size": 3437382,
+ "notes": "Зарплата: первый уровень иностранцев — только на «Шлифовке Люкс», на остальных участках иностранец второго уровня"
 }
