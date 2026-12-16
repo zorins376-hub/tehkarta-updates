@@ -1,9 +1,9 @@
 {
- "n": 2612170104,
- "v": "2026.12.17 01:04",
- "file": "tehkarta-2612170104.tkz",
- "sha256": "6340afef22f0bf4ca252baa1f41ecabc92e8ce55038beb557fc923912db8d639",
- "sig": "iG5XpqZj+mQLuxUQDr4L6RvwndLdLGf14N5eO/3UbxoSPOY2FoY3RI3T5UjMo7IYC3meCB1kVi6boS4yXevnAQ==",
- "size": 3441851,
- "notes": "Зарплата: иностранцы второго уровня получают ставку за весь выход Люкс и Эконом независимо от участка, за LED не получают"
+ "n": 2612170107,
+ "v": "2026.12.17 01:07",
+ "file": "tehkarta-2612170107.tkz",
+ "sha256": "bf9801a8eec1ac386c860c04d793fefb6044948f7c745aa8eecf5fe0368db556",
+ "sig": "55ulzDRWIZS6WwwXdG5Ix/eVDtm5Pz8qdNzu8ByTZ1sRGJOKVR4Hf1JsKjr/dkXhQHeFtI6Fem9w5kkqNSMpCA==",
+ "size": 3442496,
+ "notes": "Зарплата: «Начислено» и оплата в заказе считаются по людям — как сумма начисленного по личным расценкам"
 }
