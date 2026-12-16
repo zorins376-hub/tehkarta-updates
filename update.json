@@ -1,9 +1,9 @@
 {
- "n": 2612170015,
- "v": "2026.12.17 00:15",
- "file": "tehkarta-2612170015.tkz",
- "sha256": "3c674f1b5e127242e4ac5873ab77cacdc96b794a0f2db8f7da9915b60ece107f",
- "sig": "yjgN5gIydTRV3tFJ7xL8HIOvLPZtLfXrsK5AYyMLtX5N37M69IUNDhjsKrNtjm+q2QA/pSGIPBlHQNzbeh+qBQ==",
- "size": 3437382,
- "notes": "Зарплата: первый уровень иностранцев — только на «Шлифовке Люкс», на остальных участках иностранец второго уровня"
+ "n": 2612170017,
+ "v": "2026.12.17 00:17",
+ "file": "tehkarta-2612170017.tkz",
+ "sha256": "500e605a2d3bebc78b075479c0e134719746f1fbcbe19215197551574f6008aa",
+ "sig": "/oNcIDep6nXenUqRfaPhSIUJDeoWj/RM9OnRGEzq4QtSJV3LdQam+Nf5KJOGqvHBa72Ss+PH3wVz8aPzmfBHBQ==",
+ "size": 3437712,
+ "notes": "Зарплата: расценка «стекло, полка» — колонкой в строке зеркального цеха; иностранцам первого уровня расценки только Люкс и LED"
 }
