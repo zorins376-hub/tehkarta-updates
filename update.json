@@ -1,9 +1,9 @@
 {
- "n": 2612162345,
- "v": "2026.12.16 23:45",
- "file": "tehkarta-2612162345.tkz",
- "sha256": "cb841a2e0c7207f928105f810000cd630186e6fdcc9e2f8c27fe335e120bb58a",
- "sig": "PPgNe2bmNRw1945b8zIKHbKk+p0yjxMts/2sK6klxjJEdfKCC8PlHh6nyXAF4pzzEWYk8yjwLAZ64F06KcmkAg==",
- "size": 3434615,
- "notes": "Окно участка для упаковки, кромки, сверла, полировки и зеркального цеха: заказы, модели и своя оплата"
+ "n": 2612162352,
+ "v": "2026.12.16 23:52",
+ "file": "tehkarta-2612162352.tkz",
+ "sha256": "3e0d01127ede6b6d4cd15296fe6386d00e2e5d31d117f9dfe875301a0fedef3e",
+ "sig": "7sfdZm7rQW5r/XCYvoJhTjqYRtik/XAprARhTUhkThhYnEgkppMctihgaJQuj6h9Z00KoROJQfwnC7ajzKcQBw==",
+ "size": 3435186,
+ "notes": "Зарплата: у каждого человека видно, сколько выйдет за все открытые заказы, рядом с засчитанным"
 }
