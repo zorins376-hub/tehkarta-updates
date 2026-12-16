@@ -1,9 +1,9 @@
 {
- "n": 2612152124,
- "v": "2026.12.15 21:24",
- "file": "tehkarta-2612152124.tkz",
- "sha256": "2f1d76d90fa5e9fb43eb64b06c5bac304c61aac2bf20ff1f9b75f6e4a4c8fb51",
- "sig": "vZm/zJJehoxSQpuQapK9kI4yys633WD0EkaqRlWnsHG/3JxeNFdf9acZwqX043wx3VD8zgZOnzSHSMDcSty2AQ==",
- "size": 3335014,
- "notes": "Карточка модели и заказ: кнопки «1С» и «Excel выгрузка» со значками"
+ "n": 2612161830,
+ "v": "2026.12.16 18:30",
+ "file": "tehkarta-2612161830.tkz",
+ "sha256": "89d8b0657d4dd31dc7cace0c9aa951d81f796117823b25b1e81df3d5227325f1",
+ "sig": "d4huZXx3X16yLZTlws+jrg63S8Vvay9Ss2Bu7TqgkDep5S0HV0y4Dtl8nu1OBywiXOU+ZQTwEISw6uVJmZ3VAQ==",
+ "size": 3359355,
+ "notes": "Перевод дополнен: окна «Проходная», «Загрузка машины», «Крой в DEEPCUT», подсказки про Базис, дни недели и месяцы — на узбекском, кыргызском и бенгальском"
 }
