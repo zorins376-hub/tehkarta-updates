@@ -1,9 +1,9 @@
 {
- "n": 2612170001,
- "v": "2026.12.17 00:01",
- "file": "tehkarta-2612170001.tkz",
- "sha256": "7211bcd17666ea0cbfd0b8f24ff55936cd8f0c53335c73772d577a6efacecfe5",
- "sig": "V5H9dt2riEO0cD8/vh3b+7kTbISwROShsZpkdSiE/AKgSOmV9G6sg8fP/h2DJK+P4Ju6YfMSEQX89e7lhF1OAg==",
- "size": 3436189,
- "notes": "Зарплата: свои расценки для иностранцев первого уровня"
+ "n": 2612170002,
+ "v": "2026.12.17 00:02",
+ "file": "tehkarta-2612170002.tkz",
+ "sha256": "14f841c6ff63cc1dc9b281b5188b8033b261356ef9bc1441b5c5a5ebbdae7bc8",
+ "sig": "fatk6oIDKg+GsGRp0vJwB7NZEl/Gq/8MHORZ5Zjjl8iEwNJGkr8aPUy1Th2nI4cU8WlMdbccnChe1R+s/ovSAA==",
+ "size": 3436473,
+ "notes": "Зарплата: иностранцы второго уровня получают одну ставку за изделие, а не за выход"
 }
