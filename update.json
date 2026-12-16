@@ -1,9 +1,9 @@
 {
- "n": 2612162339,
- "v": "2026.12.16 23:39",
- "file": "tehkarta-2612162339.tkz",
- "sha256": "369885f6bcac855324aea8e88b1883362be9103ce155d5786bfe6b30fcb598c9",
- "sig": "ZjUJpz2HW2165lPYMWaMq4Fg/E6XKKmesmfV1LnQzrrExyuMvRw8sL9PyBv64dDDvkfzzOKZ9fOEFzJ5ORs+CA==",
- "size": 3428472,
- "notes": "Зарплата: добавлены участки «Коробки» и «Зеркальный цех» (за изделие)"
+ "n": 2612162341,
+ "v": "2026.12.16 23:41",
+ "file": "tehkarta-2612162341.tkz",
+ "sha256": "e824a3c2f49b7cdd50bf97b6465950f175f2aefeccb78ee030ed593b1ba050e2",
+ "sig": "+OuLoyw3PI+8c9rrfuCHzUgfLgewxNIhQVjslpLmzVhyme4qV3vZeR1AbbR8TKvYXfJVvTBhuUmr1Ia7i2PYBw==",
+ "size": 3428474,
+ "notes": "Окно коробок показывает оплату участка «Коробки»"
 }
