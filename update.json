@@ -1,9 +1,9 @@
 {
- "n": 2612170133,
- "v": "2026.12.17 01:33",
- "file": "tehkarta-2612170133.tkz",
- "sha256": "bc0a7fd7e00387cc0ea402ae9cbc636a91b2f427f6eec765068f6de3005000fc",
- "sig": "FFEpK+xyAJ0URRSFXJcaPvASRubi1nxx+HLOLWT9sFJ21MY9sfeD7O96WYMrPMwej8Gi5WV/e12l1w5qdIN5BA==",
- "size": 3454337,
- "notes": "Окно «Бухгалтерия»: выдача зарплаты с отметкой «выдано» и счётом человека; право «бухгалтерия». Зарплата: заметная кнопка возврата из «Все открытые заказы»"
+ "n": 2612170140,
+ "v": "2026.12.17 01:40",
+ "file": "tehkarta-2612170140.tkz",
+ "sha256": "caed4afad9d5e620bf09a00bd50fb1192843d2858985bbab2094172f1153dce0",
+ "sig": "sMp/0yWvQcbodq0okN8xviBnDj3pCeB0cvgz1BLw5yfvMwDPmSh9B/NEVzZnl/uOcZXhGX7Nd2EpTxbnESncBw==",
+ "size": 3454617,
+ "notes": "Зарплата: добавлены бригадир, ОТК, технолог и руководитель — оплата за изделие по личной расценке"
 }
