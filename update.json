@@ -1,9 +1,9 @@
 {
- "n": 2612162050,
- "v": "2026.12.16 20:50",
- "file": "tehkarta-2612162050.tkz",
- "sha256": "2b7308188c84b918ffbf8ca664133b07829a2c097cceff1123dab9c63442c1b9",
- "sig": "MQz4EDsHlr7fycJc7CqYVPZOsRp6/NsD0oLcTg6mJ3TGhJMwdPfYc5+HzeB+SUJmN+AU/37IUQWwGq5+5FKKCQ==",
- "size": 3377687,
- "notes": "Перевод названий теперь делает сам главный компьютер через Claude API: окно «Совместная работа» → «Перевод названий» → вставить ключ API"
+ "n": 2612162055,
+ "v": "2026.12.16 20:55",
+ "file": "tehkarta-2612162055.tkz",
+ "sha256": "55ce96bc2f6955fc084831f28a69b520d24d10225b546e659fa04eda061d23a6",
+ "sig": "Mg/7SUy7AddGC3g8BnpyGbeXiV8w5sznKkJ/DdmKC4g2CfhBVuXvffqUssQS30GkCSdZzttx7d7ifHuadUjeDw==",
+ "size": 3380642,
+ "notes": "Разбор ошибок на фабрике: главный компьютер сам спрашивает Claude, что за сбой и что делать, — ответ виден в окне «Ошибки программы» (нужен ключ в разделе «Перевод названий»)"
 }
