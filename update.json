@@ -1,9 +1,9 @@
 {
- "n": 2612170140,
- "v": "2026.12.17 01:40",
- "file": "tehkarta-2612170140.tkz",
- "sha256": "caed4afad9d5e620bf09a00bd50fb1192843d2858985bbab2094172f1153dce0",
- "sig": "sMp/0yWvQcbodq0okN8xviBnDj3pCeB0cvgz1BLw5yfvMwDPmSh9B/NEVzZnl/uOcZXhGX7Nd2EpTxbnESncBw==",
- "size": 3454617,
- "notes": "Зарплата: добавлены бригадир, ОТК, технолог и руководитель — оплата за изделие по личной расценке"
+ "n": 2612170148,
+ "v": "2026.12.17 01:48",
+ "file": "tehkarta-2612170148.tkz",
+ "sha256": "78c08bac16d853c1d0f65c8fb25786bc604c9bd844d06715771fbc7aca1595e7",
+ "sig": "b6enEVeOkpDxtB6A+Eu6BYpaHid4abJRkNqqkNiqKaq+ejGriHecQWA7hvMJDPx26USwWIn9Fp/f5BqJyxoXAA==",
+ "size": 3456463,
+ "notes": "Шлифовка Люкс: в окне шлифовки отмечают, кто какую модель заказа взял (по именам людей участка, вместе с иностранцами)"
 }
