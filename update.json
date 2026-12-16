@@ -1,9 +1,9 @@
 {
- "n": 2612170029,
- "v": "2026.12.17 00:29",
- "file": "tehkarta-2612170029.tkz",
- "sha256": "41a1550e9d54cfe3ff923679d3ab247e0090a79d218b35c74f373cd01ba77ebf",
- "sig": "N96FqvfIi7HZlWStGPwLaI16nFsJmh2xO2wN71fzHYRdvbX2VgHdxOXBT4NxlOFbchRa3UwrdvspPv9OE0uvAw==",
- "size": 3440504,
- "notes": "Заказы: «Не завершено» считается по складу — заказ не завершён, пока на склад приняты не все изделия"
+ "n": 2612170033,
+ "v": "2026.12.17 00:33",
+ "file": "tehkarta-2612170033.tkz",
+ "sha256": "d5c366e0cbaa878ec63dc9f389c273913e1ae19f2f6b3fd409cfa7611d688c9b",
+ "sig": "J6JlG9sMMkr6qaLjoL9cKx0ylWd1xl8GPcKRLkbgFCFf5i7oRYkREaMHOZ4tqiSTv4eS/d3uqVByhDLPYavGCw==",
+ "size": 3441014,
+ "notes": "Заказы: в окне «Не завершено» выбор типа Люкс, Эконом или LED оставляет только его заказы"
 }
