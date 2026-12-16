@@ -1,9 +1,9 @@
 {
- "n": 2612170002,
- "v": "2026.12.17 00:02",
- "file": "tehkarta-2612170002.tkz",
- "sha256": "14f841c6ff63cc1dc9b281b5188b8033b261356ef9bc1441b5c5a5ebbdae7bc8",
- "sig": "fatk6oIDKg+GsGRp0vJwB7NZEl/Gq/8MHORZ5Zjjl8iEwNJGkr8aPUy1Th2nI4cU8WlMdbccnChe1R+s/ovSAA==",
- "size": 3436473,
- "notes": "Зарплата: иностранцы второго уровня получают одну ставку за изделие, а не за выход"
+ "n": 2612170007,
+ "v": "2026.12.17 00:07",
+ "file": "tehkarta-2612170007.tkz",
+ "sha256": "00c2a1498ae1664929dfeeefe143900e2d56d7851141cead93c911df5aebf218",
+ "sig": "kFPOtVrpoCXE3MpByQK9CCsEVNVMge8CDR6pn4JK5srZXzHjhpxFDhda5pyWiOkHg1Dj66MYUXhSYpKSj+9+Dg==",
+ "size": 3437163,
+ "notes": "Зарплата: зеркальный цех получает за изделие с зеркалом и отдельно за стеклянную полку"
 }
