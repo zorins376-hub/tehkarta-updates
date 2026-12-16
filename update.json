@@ -1,9 +1,9 @@
 {
- "n": 2612162232,
- "v": "2026.12.16 22:32",
- "file": "tehkarta-2612162232.tkz",
- "sha256": "3a2eea86501ae4ba96fef02f019fdf056c92d7bd6f6ca26ad0de846133d681cc",
- "sig": "0sQ6za+w8dqWR6KItRlJRSzH9C2KNVQ+uot4a0RF5DjCbmB+RbGdBeEj3nTvuU5wHMiNPD7C3q9GRgI4s7+HDQ==",
- "size": 3410560,
- "notes": "Окно «Шлифовка» и права «шлифовка первая» / «шлифовка вторая»: шлифовщик видит заказы и свою оплату"
+ "n": 2612162251,
+ "v": "2026.12.16 22:51",
+ "file": "tehkarta-2612162251.tkz",
+ "sha256": "5b9092edf3f1fd56532a19a15e5f06ba582ec4db6d8200abd3556469065739de",
+ "sig": "mErLqvXMfgtN52g0F96B/U72PizZPaFVWxZk3RiEww/kWFme3NTWqQQYS6hvqZSoxFs+hKv2ZET5ZzyxPZF2Bw==",
+ "size": 3410683,
+ "notes": "Зарплата: участки шлифовки заменены на «Шлифовка Люкс», «Шлифовальная машинка» и «Шлифовка Эконом и клей»"
 }
