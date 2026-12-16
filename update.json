@@ -1,9 +1,9 @@
 {
- "n": 2612162043,
- "v": "2026.12.16 20:43",
- "file": "tehkarta-2612162043.tkz",
- "sha256": "739ffe7f0214c9cc27379df6ca1de6d8d1b384a79e6031e75fb47e4d93952bfa",
- "sig": "HG6PlPyTrH58hVQJJUFo/NtMD9WLNLzQrQiqQ7x+LxxBsB2WLpMIhd7f01K2XssqLVUaXnBqIa3H9k79m5doBQ==",
- "size": 3367662,
- "notes": "Перевод названий: модели, материалы, детали и цвета показываются на выбранном языке (узбекский, кыргызский, бенгальский); переводы приходят на главный компьютер сами"
+ "n": 2612162050,
+ "v": "2026.12.16 20:50",
+ "file": "tehkarta-2612162050.tkz",
+ "sha256": "2b7308188c84b918ffbf8ca664133b07829a2c097cceff1123dab9c63442c1b9",
+ "sig": "MQz4EDsHlr7fycJc7CqYVPZOsRp6/NsD0oLcTg6mJ3TGhJMwdPfYc5+HzeB+SUJmN+AU/37IUQWwGq5+5FKKCQ==",
+ "size": 3377687,
+ "notes": "Перевод названий теперь делает сам главный компьютер через Claude API: окно «Совместная работа» → «Перевод названий» → вставить ключ API"
 }
