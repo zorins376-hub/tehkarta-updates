@@ -1,9 +1,9 @@
 {
- "n": 2612170152,
- "v": "2026.12.17 01:52",
- "file": "tehkarta-2612170152.tkz",
- "sha256": "d07ffd7e9f8398dd903348ad2afb5ce94ca0d4b9fe314647fa8832b9f68207f9",
- "sig": "Ji5FVDlGvuOc5fAmUfMFD7kfkOgu/KI/GzSGTSk9yCbcfEKNv4V5RwITp9TYfL0E+Rul+k7bdJ2zS+7o4WmIAA==",
- "size": 3457262,
- "notes": "Шлифовка Люкс: оплата по отметкам «кто взял». Зарплата: в расценку человека теперь можно вписать 0; ссылка «карточка» открывается в настольной программе"
+ "n": 2612170153,
+ "v": "2026.12.17 01:53",
+ "file": "tehkarta-2612170153.tkz",
+ "sha256": "b9106b36d9dad0c173567510c850e733a751a9b51667bf1205a37634bdda5ed8",
+ "sig": "KEMFtgcEZvV4E7a4JLJFQMfpciTuOr1tICi/88m/9uGayEd1QQ6Y4rGW83aCCIFiWkdnzTqZ44qHAzSzIfxPAw==",
+ "size": 3457344,
+ "notes": "Зарплата: ОТК, технолог и руководитель получают только за заказы Люкс и Эконом"
 }
