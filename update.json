@@ -1,9 +1,9 @@
 {
- "n": 2612162356,
- "v": "2026.12.16 23:56",
- "file": "tehkarta-2612162356.tkz",
- "sha256": "06360ad1c02d465e340da3ca2998f8dee40a26c85e2dcaf1e6a8304c8e16db54",
- "sig": "b5fbcLE1psA0PCAztroSpYscLS+90TLiVLLAzeqkQGvadn4nvcT9kr947+NuhLzkW2hE00IMpGx0saq7sL86Bw==",
- "size": 3435561,
- "notes": "Зарплата: иностранцам первого уровня — процент от доли бригады"
+ "n": 2612170001,
+ "v": "2026.12.17 00:01",
+ "file": "tehkarta-2612170001.tkz",
+ "sha256": "7211bcd17666ea0cbfd0b8f24ff55936cd8f0c53335c73772d577a6efacecfe5",
+ "sig": "V5H9dt2riEO0cD8/vh3b+7kTbISwROShsZpkdSiE/AKgSOmV9G6sg8fP/h2DJK+P4Ju6YfMSEQX89e7lhF1OAg==",
+ "size": 3436189,
+ "notes": "Зарплата: свои расценки для иностранцев первого уровня"
 }
