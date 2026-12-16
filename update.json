@@ -1,9 +1,9 @@
 {
- "n": 2612170007,
- "v": "2026.12.17 00:07",
- "file": "tehkarta-2612170007.tkz",
- "sha256": "00c2a1498ae1664929dfeeefe143900e2d56d7851141cead93c911df5aebf218",
- "sig": "kFPOtVrpoCXE3MpByQK9CCsEVNVMge8CDR6pn4JK5srZXzHjhpxFDhda5pyWiOkHg1Dj66MYUXhSYpKSj+9+Dg==",
- "size": 3437163,
- "notes": "Зарплата: зеркальный цех получает за изделие с зеркалом и отдельно за стеклянную полку"
+ "n": 2612170008,
+ "v": "2026.12.17 00:08",
+ "file": "tehkarta-2612170008.tkz",
+ "sha256": "8dc82d3a5e56620cea097f1cc419e01c3b546bafece72da255f9e053674bed9a",
+ "sig": "z/qGEAYzxm/OrazBOMstAMNtB2qqqk0QkZZpbFgjS603rgPp+521bH6RHniVnDjooEc9VZCAV5ZTUkIWpm5KCw==",
+ "size": 3437143,
+ "notes": "Зарплата: у галочки пишется «иностранец» или «местный», уровень виден только у иностранца"
 }
