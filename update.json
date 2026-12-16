@@ -1,9 +1,9 @@
 {
- "n": 2612170033,
- "v": "2026.12.17 00:33",
- "file": "tehkarta-2612170033.tkz",
- "sha256": "d5c366e0cbaa878ec63dc9f389c273913e1ae19f2f6b3fd409cfa7611d688c9b",
- "sig": "J6JlG9sMMkr6qaLjoL9cKx0ylWd1xl8GPcKRLkbgFCFf5i7oRYkREaMHOZ4tqiSTv4eS/d3uqVByhDLPYavGCw==",
- "size": 3441014,
- "notes": "Заказы: в окне «Не завершено» выбор типа Люкс, Эконом или LED оставляет только его заказы"
+ "n": 2612170053,
+ "v": "2026.12.17 00:53",
+ "file": "tehkarta-2612170053.tkz",
+ "sha256": "693d49d5cc24ef324132b32b459b1c14b07dbd7e22c2d2b5f0fb0a453f508f05",
+ "sig": "Ar8dxWpsgJmgUxVUo4cNabSdnPoMJmeN1tX5+GAGoF7nRL65OoIcEHbDoPDqKTsju6/ATfxuF3zz0Epox5gdBg==",
+ "size": 3442141,
+ "notes": "Зарплата: расценки участка стоят прямо в его блоке в «Люди по участкам»"
 }
