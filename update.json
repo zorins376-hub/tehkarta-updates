@@ -1,9 +1,9 @@
 {
- "n": 2612170019,
- "v": "2026.12.17 00:19",
- "file": "tehkarta-2612170019.tkz",
- "sha256": "b9d17198907b8007e10f7d58ce1ec6d1fce4ebb773b3291ec632c51cf11cd78d",
- "sig": "ijbmaCzeV+LUxL+OUXHcvdC2iOx6wxo2J14q3yWZRMsrP+nREB/ukkA3oAZwJOgAnTy2ORAc8OtxtOmbeLbQAA==",
- "size": 3438829,
- "notes": "Окна участков: заказ и модель, вышедшие на склад не полностью, выделены красным"
+ "n": 2612170021,
+ "v": "2026.12.17 00:21",
+ "file": "tehkarta-2612170021.tkz",
+ "sha256": "e0309c7df5804ea7309d73453382c09c5b7bee330cfc7ebaf57ea05dc5d20309",
+ "sig": "t4//BRPIPzTeW1dt+XHcZZn5l56aIxvBNfvCDoRSakoZbjFnkCYezZljYNNuYJjOCL4TkV8WTp2rzLSftI3IDw==",
+ "size": 3438875,
+ "notes": "Окна участков: красным всё, что не вышло на склад полностью, включая заказы, где на складе 0"
 }
