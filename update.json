@@ -1,9 +1,9 @@
 {
- "n": 2612162140,
- "v": "2026.12.16 21:40",
- "file": "tehkarta-2612162140.tkz",
- "sha256": "911a4124d618b132c067758417cd2ad72cecf51f347cf0734ca9cb4d28102fef",
- "sig": "AM6EzN1N438A6zySzFnmkCmLqmFBYHLcRcw8ETzvXrmjUJEaGZ89XRrKg8WxTKU3fpxSG2M3jC5prJNp6dTuAQ==",
- "size": 3383074,
- "notes": "Кубатура считается по наружному размеру коробки (с толщиной картона): в заказе, в карточке модели и на наклейках"
+ "n": 2612162142,
+ "v": "2026.12.16 21:42",
+ "file": "tehkarta-2612162142.tkz",
+ "sha256": "09e36a04525a4dd3238921c00f5d55e872e5d6ccbd1ddab90c5b70f44a818e37",
+ "sig": "HiaEsphderAtgp/X/aROg+QTlkxEUs9ilCj6nT18jTICGCUYJvnXkTjcoFDs5JtBCDQ4R3DVnAWmUzt3moL1Dg==",
+ "size": 3383588,
+ "notes": "Окно загрузки машины считает коробки по наружному размеру — цифры совпадают с кубатурой в заказе"
 }
