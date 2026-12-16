@@ -1,9 +1,9 @@
 {
- "n": 2612162136,
- "v": "2026.12.16 21:36",
- "file": "tehkarta-2612162136.tkz",
- "sha256": "f60cf697f670d806238137f3de3400de0380edc1697c547ebec5b9ccbece4bc4",
- "sig": "A2/hhXnPJwXYdBa3jOEo/IZp2xV+MAWi6FOQgewO1pDfimswRM7NNoji1KcLLBS5ev2uoAK1QoCJdrKnBDLCAQ==",
- "size": 3382101,
- "notes": "Кубатура коробки теперь печатается на маленькой этикетке и на наклейке А4"
+ "n": 2612162138,
+ "v": "2026.12.16 21:38",
+ "file": "tehkarta-2612162138.tkz",
+ "sha256": "21ada79bc8196125da3f67ce57b04f9826b104e31bf167868455208951d9e6d7",
+ "sig": "rYMCfA4cZUs/tjZdf4bwNGeeybx+/2TnafaSeWn/4QB91sWyOowOEhb5B83iLUC3k0y2gNLhYpZQgPm/GTOKCQ==",
+ "size": 3382792,
+ "notes": "В заказе вверху появился поиск по позициям: название, артикул, исполнение"
 }
