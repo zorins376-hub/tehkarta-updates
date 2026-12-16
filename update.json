@@ -1,9 +1,9 @@
 {
- "n": 2612161830,
- "v": "2026.12.16 18:30",
- "file": "tehkarta-2612161830.tkz",
- "sha256": "89d8b0657d4dd31dc7cace0c9aa951d81f796117823b25b1e81df3d5227325f1",
- "sig": "d4huZXx3X16yLZTlws+jrg63S8Vvay9Ss2Bu7TqgkDep5S0HV0y4Dtl8nu1OBywiXOU+ZQTwEISw6uVJmZ3VAQ==",
- "size": 3359355,
- "notes": "Перевод дополнен: окна «Проходная», «Загрузка машины», «Крой в DEEPCUT», подсказки про Базис, дни недели и месяцы — на узбекском, кыргызском и бенгальском"
+ "n": 2612161833,
+ "v": "2026.12.16 18:33",
+ "file": "tehkarta-2612161833.tkz",
+ "sha256": "289b918777bdec1217a5b7899490bc9309372c5aaf6cecccc99591d9d43ae46a",
+ "sig": "4IqAaDDYuKTSmkCxZtDHHR+YfMjVexdFPuLvPmu8AFThyzvbKnwC9C3nwAsIhvEibBC7JWUhVap6XMad0wbJAA==",
+ "size": 3361006,
+ "notes": "Каталог открывается сразу: окно показывает сохранённую копию базы и следом сверяет её с сервером; база сжимается плотнее"
 }
