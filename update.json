@@ -1,9 +1,9 @@
 {
- "n": 2612170107,
- "v": "2026.12.17 01:07",
- "file": "tehkarta-2612170107.tkz",
- "sha256": "bf9801a8eec1ac386c860c04d793fefb6044948f7c745aa8eecf5fe0368db556",
- "sig": "55ulzDRWIZS6WwwXdG5Ix/eVDtm5Pz8qdNzu8ByTZ1sRGJOKVR4Hf1JsKjr/dkXhQHeFtI6Fem9w5kkqNSMpCA==",
- "size": 3442496,
- "notes": "Зарплата: «Начислено» и оплата в заказе считаются по людям — как сумма начисленного по личным расценкам"
+ "n": 2612170113,
+ "v": "2026.12.17 01:13",
+ "file": "tehkarta-2612170113.tkz",
+ "sha256": "88e99be8bab0ad13fb2f36716ec4b25e9d411b34d34b2c77626c4fbaab786bbf",
+ "sig": "4PuBJzzqa9wI7SfgKR9YVy/OBTw/wufGaiVFkhzgDn6lK1zMWo0Zbv+byybNY+VlnGWkpczeZwnIY1WVoN+9Dw==",
+ "size": 3442597,
+ "notes": "Зарплата: у иностранца первого уровня вместо процента — ставка за м² окраски"
 }
