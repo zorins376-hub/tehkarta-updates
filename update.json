@@ -1,9 +1,9 @@
 {
- "n": 2612211827,
- "v": "2026.12.21 18:27",
- "file": "tehkarta-2612211827.tkz",
- "sha256": "fa5a4a19db36c76e0411feb36f4b444c3b9dc8e113d2b5672a4b00ecdef8388c",
- "sig": "6L7UsCylSNlW7ZtumOOwS7D6FMIRUyV6IhG0ZTu33isa8ypI37ajFb19e7dxEQ8rS+hKUWsobLdYp7v5Ygu2Dg==",
- "size": 3475789,
- "notes": "Зарплата: временная кнопка «Проверка расчёта» — зарплата каждого по строкам и сверка"
+ "n": 2612211831,
+ "v": "2026.12.21 18:31",
+ "file": "tehkarta-2612211831.tkz",
+ "sha256": "373260acc5a9002ef30dad7f1e6c6403584f02ec273ae539545c82036a7c9384",
+ "sig": "5tQ26vYLal9CjHWg9Q0FMuU6YpPLqfGSLYQb0/GgqpKDGdhBbn6/2lLubHm5iD6Hko0DxPa1Rqz5pWcTToboAA==",
+ "size": 3477258,
+ "notes": "Зарплата: программа раз в час сама проверяет расчёт и пишет расхождения в «Ошибки программы»"
 }
