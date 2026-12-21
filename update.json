@@ -1,9 +1,9 @@
 {
- "n": 2612211953,
- "v": "2026.12.21 19:53",
- "file": "tehkarta-2612211953.tkz",
- "sha256": "a4bd9e1ed6681c99000b90c4290ea92f4834e645a536d68d24a84e380e0af849",
- "sig": "Z9HP1UFRLPngqLmthSfnSSR9vmlyvv6doZq84iLS3BFBE2KquN3DYEuLI4CJDSQDVL98msJUbwCdqNFebWYmAw==",
- "size": 3479687,
- "notes": "Зарплата: участок «Упаковка LED» убран"
+ "n": 2612212000,
+ "v": "2026.12.21 20:00",
+ "file": "tehkarta-2612212000.tkz",
+ "sha256": "4a905409ab0d583154d3efc115fbf6bd2d0c5c9ebbcf7fb915a417f73e4ac3c5",
+ "sig": "dChqv59pbEsVUYRA796GtH1pdJ40TVdtiIjbdJZm82GiKUgt2/VZ0mM+e0H6zuSxeVBfF29J1tV6X4clVsAUDQ==",
+ "size": 3480194,
+ "notes": "Остатки: отдельный экран с заголовком «Остатки» и разделами Люкс, LED, Эконом"
 }
