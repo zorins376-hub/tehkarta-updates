@@ -1,9 +1,9 @@
 {
- "n": 2612211334,
- "v": "2026.12.21 13:34",
- "file": "tehkarta-2612211334.tkz",
- "sha256": "8e027b2d92df9c954935c70c4399e613c4f641c17e2061810dd83751f0d810ec",
- "sig": "4NMDmZytqlGIWEX6cLhT+01sJsFXEIwdtmP0hu8QzhkOeQbBUeoFKnwQS4y+dsC0u2uqCwOBMKTCFuXrWWlhAw==",
- "size": 3460269,
- "notes": "Шлифовка Люкс: принятое на склад засчитывается тем, кто взял модель, по взятым штукам"
+ "n": 2612211347,
+ "v": "2026.12.21 13:47",
+ "file": "tehkarta-2612211347.tkz",
+ "sha256": "30fe7c68a9860647c3d604630fa628e6865191324b154257aadd36e60979a6aa",
+ "sig": "sW7IPJlNcdTeeqNlP8DHnNzKGtsBTE2wjvhJLbZx6mBqQ2PXxTsjdZWhiJL9hRxk4wb1QKIbVVwRF22ujybRCQ==",
+ "size": 3460937,
+ "notes": "Зарплата: название участка красным, имя человека оранжевым; у распила видно, сколько м² без отметки станка"
 }
