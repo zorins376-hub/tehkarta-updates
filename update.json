@@ -1,9 +1,9 @@
 {
- "n": 2612211418,
- "v": "2026.12.21 14:18",
- "file": "tehkarta-2612211418.tkz",
- "sha256": "657197c34bba17695d35b72a286f6b71eed01535a93a9111fca9170707b3703d",
- "sig": "+8gINPxVsAjKpShVNFDKeaZHEEs7DUA0YtKQDpL8QCa9+F0Ba3CeWjYbh/rBJ/0/spNqM0eWEvg8r9UyrFQICg==",
- "size": 3462483,
- "notes": "Зарплата: у распила две расценки — «ЛДСП, МДФ, ПВС» и «ХДФ»; обычный ПВС идёт в распил"
+ "n": 2612211433,
+ "v": "2026.12.21 14:33",
+ "file": "tehkarta-2612211433.tkz",
+ "sha256": "18366dc77f72d06ea26a6c23c5beed5fa0240bdfac94e4234d26f40efe21b184",
+ "sig": "W+mBLWzdH4zzQUDJ3UQG5XJrkLEMBcIiWOAf5SoLbTb0scD9tza7ejxiGZPMQyOZ2lsfgo42VmrfZh+6/ywdBg==",
+ "size": 3462748,
+ "notes": "Зарплата: ХДФ у распила отдельной строкой; после сумм пишется «сом»"
 }
