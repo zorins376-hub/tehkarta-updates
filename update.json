@@ -1,9 +1,9 @@
 {
- "n": 2612211831,
- "v": "2026.12.21 18:31",
- "file": "tehkarta-2612211831.tkz",
- "sha256": "373260acc5a9002ef30dad7f1e6c6403584f02ec273ae539545c82036a7c9384",
- "sig": "5tQ26vYLal9CjHWg9Q0FMuU6YpPLqfGSLYQb0/GgqpKDGdhBbn6/2lLubHm5iD6Hko0DxPa1Rqz5pWcTToboAA==",
- "size": 3477258,
- "notes": "Зарплата: программа раз в час сама проверяет расчёт и пишет расхождения в «Ошибки программы»"
+ "n": 2612211833,
+ "v": "2026.12.21 18:33",
+ "file": "tehkarta-2612211833.tkz",
+ "sha256": "4f36270d684fcca153b9dd713f98ce2a508a58f9dafe98b3d9c0976cbea08d63",
+ "sig": "TKOCwDlVvZOdojcLOqgKEnkGATYaDYLmwu291BqIRb0hZ9c6kAt2muUiWTQszqoyXyebr8ebYLPUt7R6LQI/Cg==",
+ "size": 3477550,
+ "notes": "Зарплата: самопроверка расчёта запускается по запросу, а не по расписанию"
 }
