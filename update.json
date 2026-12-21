@@ -1,9 +1,9 @@
 {
- "n": 2612211912,
- "v": "2026.12.21 19:12",
- "file": "tehkarta-2612211912.tkz",
- "sha256": "a6f8dba3bf1587241b35b83359070c119228e086185c7c80233b5a9dcf1cf664",
- "sig": "mLH5ZZkXU0tU/gVtrZB4bRELuoBd3xtcdfRyWFojcp4E7MhCO7cchHLh4ghSKMCP/wZiwhMwPxMes29G9tuEAg==",
- "size": 3479500,
- "notes": "Шлифовка Люкс: сложные модели (Капелла, Атрия, Амстердам, Норд Форт, ПВС) и отдельная расценка за них"
+ "n": 2612211919,
+ "v": "2026.12.21 19:19",
+ "file": "tehkarta-2612211919.tkz",
+ "sha256": "c8168b5e410fdc96706556dea0e2e69ccd424654f611c86054554c1e297aec1b",
+ "sig": "CS5hI94Hg+bakmZvnJAH+ljDSZ4ZyYM+mKtRwiQLl8MW1pJcTa7Fsu7n7SRHx9pF7GBinvbvRc7M9Y9UZbAnDw==",
+ "size": 3479682,
+ "notes": "Зарплата: каждый участок в отдельной рамке с цветной полосой"
 }
