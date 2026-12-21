@@ -1,9 +1,9 @@
 {
- "n": 2612211919,
- "v": "2026.12.21 19:19",
- "file": "tehkarta-2612211919.tkz",
- "sha256": "c8168b5e410fdc96706556dea0e2e69ccd424654f611c86054554c1e297aec1b",
- "sig": "CS5hI94Hg+bakmZvnJAH+ljDSZ4ZyYM+mKtRwiQLl8MW1pJcTa7Fsu7n7SRHx9pF7GBinvbvRc7M9Y9UZbAnDw==",
- "size": 3479682,
- "notes": "Зарплата: каждый участок в отдельной рамке с цветной полосой"
+ "n": 2612211953,
+ "v": "2026.12.21 19:53",
+ "file": "tehkarta-2612211953.tkz",
+ "sha256": "a4bd9e1ed6681c99000b90c4290ea92f4834e645a536d68d24a84e380e0af849",
+ "sig": "Z9HP1UFRLPngqLmthSfnSSR9vmlyvv6doZq84iLS3BFBE2KquN3DYEuLI4CJDSQDVL98msJUbwCdqNFebWYmAw==",
+ "size": 3479687,
+ "notes": "Зарплата: участок «Упаковка LED» убран"
 }
