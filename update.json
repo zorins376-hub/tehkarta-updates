@@ -1,9 +1,9 @@
 {
- "n": 2612211308,
- "v": "2026.12.21 13:08",
- "file": "tehkarta-2612211308.tkz",
- "sha256": "2fa2c02763eeaec5365272f518683c15a35564da635b2d16dad6ba8105f429de",
- "sig": "OyJlphBAjD3t6sOyXLYk7KKi369cz5ssKAgZXOTECu13M1T+9TooPmd2d/amhK3ApoxMdpJNQRteIaOuIMFrBA==",
- "size": 3457594,
- "notes": "Зарплата: шлифовка Люкс, грунтовка, малярка и полировка по заказам Эконом не оплачиваются"
+ "n": 2612211314,
+ "v": "2026.12.21 13:14",
+ "file": "tehkarta-2612211314.tkz",
+ "sha256": "37074f21fbc866e05a52e14d70fc84e9441e1234fa89a3682b656635ba3b13f0",
+ "sig": "al10eXLuQbX7qiRmBUJ6aoo727PxJh+3WFPXCBO4aS0GVjwXTMqET94TwDYKeBlathcUMBQlWmcmhd0WfopaAA==",
+ "size": 3458521,
+ "notes": "Зарплата: площадь для оплаты за м² берётся из модели (строка работ по отделке); у шлифовщика Люкс видно число отметок «взял»"
 }
