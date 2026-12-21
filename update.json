@@ -1,9 +1,9 @@
 {
- "n": 2612211833,
- "v": "2026.12.21 18:33",
- "file": "tehkarta-2612211833.tkz",
- "sha256": "4f36270d684fcca153b9dd713f98ce2a508a58f9dafe98b3d9c0976cbea08d63",
- "sig": "TKOCwDlVvZOdojcLOqgKEnkGATYaDYLmwu291BqIRb0hZ9c6kAt2muUiWTQszqoyXyebr8ebYLPUt7R6LQI/Cg==",
- "size": 3477550,
- "notes": "Зарплата: самопроверка расчёта запускается по запросу, а не по расписанию"
+ "n": 2612211912,
+ "v": "2026.12.21 19:12",
+ "file": "tehkarta-2612211912.tkz",
+ "sha256": "a6f8dba3bf1587241b35b83359070c119228e086185c7c80233b5a9dcf1cf664",
+ "sig": "mLH5ZZkXU0tU/gVtrZB4bRELuoBd3xtcdfRyWFojcp4E7MhCO7cchHLh4ghSKMCP/wZiwhMwPxMes29G9tuEAg==",
+ "size": 3479500,
+ "notes": "Шлифовка Люкс: сложные модели (Капелла, Атрия, Амстердам, Норд Форт, ПВС) и отдельная расценка за них"
 }
