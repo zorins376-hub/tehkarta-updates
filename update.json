@@ -1,9 +1,9 @@
 {
- "n": 2612211351,
- "v": "2026.12.21 13:51",
- "file": "tehkarta-2612211351.tkz",
- "sha256": "1784df2672056a54fca5d5ddd30627ad38337a211eff2a66bedac50c14948b01",
- "sig": "1/peT1TXhq4zgZj9ybyF6aGQDRK4AbqgaGjCmA5n9y/wO7VKZThlcQaXiY122p95VX8upi8lRI9xsplTRO50Aw==",
- "size": 3461154,
- "notes": "Зарплата: кнопки окон всех этапов"
+ "n": 2612211401,
+ "v": "2026.12.21 14:01",
+ "file": "tehkarta-2612211401.tkz",
+ "sha256": "9ae27a85716b00d8f7dd88a16ad05917faaa24a5544371c3690d1e118d32ae4f",
+ "sig": "wQ46odtSDW738Zpe/5XNoE5X7kypOGWRNqWrMCtFIixZ0PsQRkOszOihZpEaP6oU82Bt+bPDUoO251LVsqAZCA==",
+ "size": 3461930,
+ "notes": "Зарплата: распил засчитывается по «Распилено» в окне распила, не дожидаясь склада"
 }
