@@ -1,9 +1,9 @@
 {
- "n": 2612211438,
- "v": "2026.12.21 14:38",
- "file": "tehkarta-2612211438.tkz",
- "sha256": "4e652a52e8ab9f2d3472d714793695fd2f385cc87b9ec277e523c7270e9b88a6",
- "sig": "bv285pqeV2BQpPXCmELCdrTUZlvkTnURhTsQf4AVo3Vg3ypw0cVb2SN43Ax4/95b81A35QkeJwirPJbKst6xCA==",
- "size": 3462771,
- "notes": "Зарплата: вместо «засчитано» пишется «зарплата»"
+ "n": 2612211657,
+ "v": "2026.12.21 16:57",
+ "file": "tehkarta-2612211657.tkz",
+ "sha256": "4eb49edab068337925126bd72728e12086c232f4000de403de2c942c08b61133",
+ "sig": "M3SBm2e/se20QSNfNQreDv3Dvtomfr1eGa6S1OiYhhhZxSm/riy53ZoOMg7fEIOGOhAUnTKTJM+R8yW/slBFCg==",
+ "size": 3468796,
+ "notes": "Остатки: сборщик отмечает «не готово к сборке» — штуки, участок, комментарий; список во вкладке «Зарплата» → «Остатки»"
 }
