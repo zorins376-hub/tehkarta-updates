@@ -1,9 +1,9 @@
 {
- "n": 2612211401,
- "v": "2026.12.21 14:01",
- "file": "tehkarta-2612211401.tkz",
- "sha256": "9ae27a85716b00d8f7dd88a16ad05917faaa24a5544371c3690d1e118d32ae4f",
- "sig": "wQ46odtSDW738Zpe/5XNoE5X7kypOGWRNqWrMCtFIixZ0PsQRkOszOihZpEaP6oU82Bt+bPDUoO251LVsqAZCA==",
- "size": 3461930,
- "notes": "Зарплата: распил засчитывается по «Распилено» в окне распила, не дожидаясь склада"
+ "n": 2612211418,
+ "v": "2026.12.21 14:18",
+ "file": "tehkarta-2612211418.tkz",
+ "sha256": "657197c34bba17695d35b72a286f6b71eed01535a93a9111fca9170707b3703d",
+ "sig": "+8gINPxVsAjKpShVNFDKeaZHEEs7DUA0YtKQDpL8QCa9+F0Ba3CeWjYbh/rBJ/0/spNqM0eWEvg8r9UyrFQICg==",
+ "size": 3462483,
+ "notes": "Зарплата: у распила две расценки — «ЛДСП, МДФ, ПВС» и «ХДФ»; обычный ПВС идёт в распил"
 }
