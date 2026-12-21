@@ -1,9 +1,9 @@
 {
- "n": 2612212022,
- "v": "2026.12.21 20:22",
- "file": "tehkarta-2612212022.tkz",
- "sha256": "d4a622d891df4ae90112dc79bea41fc5cfa0b3191da95b1cbe419f2da53cb354",
- "sig": "UUwxCfxAA4T8qi0g7zNtTBshT8NEGAT09sPd6cI/2TNzS+TVhzBgYuSL/HkyhY3/8ROQDndtlqjk0zKcDnqFAQ==",
+ "n": 2612212036,
+ "v": "2026.12.21 20:36",
+ "file": "tehkarta-2612212036.tkz",
+ "sha256": "ff4de6e21b0a7e204c4c8c3de895a24fd4eac9e82e1af5615fbdc12d5794a99b",
+ "sig": "J2l8ACdrADItpLY+xY8UBxc5gMdW3U/xv/40aAn8zGxJ43ZwLbc46oXZlBWjyDZHHwa0s2v6En3TI/klts1WCg==",
  "size": 3484149,
- "notes": "Бухгалтерия: кнопка «QR-код» у человека — куда перевести зарплату"
+ "notes": "Зарплата: участки идут по порядку работ — распил, ЧПУ, обои, кромка, сверло, шлифовка, грунтовка, малярка, полировка"
 }
