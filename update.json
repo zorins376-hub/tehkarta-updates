@@ -1,9 +1,9 @@
 {
- "n": 2612252222,
- "v": "2026.12.25 22:22",
- "file": "tehkarta-2612252222.tkz",
- "sha256": "4609144cd111a80e9c25766f0e83eac65cf48b6135fdae1c09fc5a4a81d27f2a",
- "sig": "oXRDJxfIdBz9KlLwvDephN6olpuvqPXTxAndAwFBfs7G9NFJxEYoJ0PiQ+Mgvx1f8/Z7Cinf4yjvCqUf4MyjBg==",
- "size": 3611674,
- "notes": "Итог изделия и заказа: плиты идут по порядку — ХДФ, HPL, зеркало, стекло, МДФ односторонний, МДФ двухсторонний, МДФ гладкий, ЛДСП гладкий, ЛДСП шагрень, дальше остальные."
+ "n": 2612252231,
+ "v": "2026.12.25 22:31",
+ "file": "tehkarta-2612252231.tkz",
+ "sha256": "fa0b7f5b080a31e9877a83838d3180354b21569dabf8cbdedfafaa9745d19166",
+ "sig": "NiKEZamKBLCU/17bP38PCM9QUHBZ8pHk9+wtXkBnUyo8xCt59HNukbWw7BkMNFApwooo+iJip+zELjCYG6KSDw==",
+ "size": 3613349,
+ "notes": "Список устройств: тех, кто не заходил больше недели, можно убрать одной кнопкой; отключённое устройство можно сразу убрать из списка."
 }
