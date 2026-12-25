@@ -1,9 +1,9 @@
 {
- "n": 2612251240,
- "v": "2026.12.25 12:40",
- "file": "tehkarta-2612251240.tkz",
- "sha256": "da5fabe01141845ded92034ef1fb91b3e4be952b2ae5dce60b18a3dde0248744",
- "sig": "rjskKqmQKTdoajy6C4okeqlc9UhxyRCPQICaRcWD1s/jgQnD5A6MHYokKmU7i9Baqu/8clH0IjZe3VqI7bFuBg==",
- "size": 3506012,
- "notes": "Спасение копий базы с устройств, даже если в базе уже что-то есть"
+ "n": 2612251303,
+ "v": "2026.12.25 13:03",
+ "file": "tehkarta-2612251303.tkz",
+ "sha256": "b963f97e39b970d794d6269b57225dd455e86b6a3a9d8a9264ecd73ca81138af",
+ "sig": "2jNx2sZtHOFwLJyfVk3rcMjekk7HwE/VuLRxyzwoqsaZsRlztmqwmm+e6ildHGJ/eShmcd6V4L8CdyJShg2ZAg==",
+ "size": 3513152,
+ "notes": "Сборщик каталога из файлов Базиса"
 }
