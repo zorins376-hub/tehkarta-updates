@@ -1,9 +1,9 @@
 {
- "n": 2612251237,
- "v": "2026.12.25 12:37",
- "file": "tehkarta-2612251237.tkz",
- "sha256": "6982be7d85712a64f03307a9bcc4f018086af4ddba14657eb6ed2cc3c7fcec17",
- "sig": "v6TxmPk6cUxzP57F1wDDMTaAgpsYF/neGyrbrii/rQ6cvXhkZvAq3GNO+eJRFaLB+EJnSE6TvbUuuVzhNRUrAg==",
- "size": 3505724,
- "notes": "Поиск и возврат базы из копий, ежедневные копии, защита файла базы"
+ "n": 2612251240,
+ "v": "2026.12.25 12:40",
+ "file": "tehkarta-2612251240.tkz",
+ "sha256": "da5fabe01141845ded92034ef1fb91b3e4be952b2ae5dce60b18a3dde0248744",
+ "sig": "rjskKqmQKTdoajy6C4okeqlc9UhxyRCPQICaRcWD1s/jgQnD5A6MHYokKmU7i9Baqu/8clH0IjZe3VqI7bFuBg==",
+ "size": 3506012,
+ "notes": "Спасение копий базы с устройств, даже если в базе уже что-то есть"
 }
