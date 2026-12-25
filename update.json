@@ -1,9 +1,9 @@
 {
- "n": 2612251733,
- "v": "2026.12.25 17:33",
- "file": "tehkarta-2612251733.tkz",
- "sha256": "13b8fc647c6d98a81178f5a312f18def6e19c1ebef8a77d3d18c6e409c86cbd7",
- "sig": "Q5lZd3B0REftHr49lXXof51rHMGILj547JKqxcvhsvjImVHFb/s5ObHCp+Qr8pIsqcpchIgntqxPVoLo/6hACQ==",
- "size": 3565699,
- "notes": "Этикетки: название можно поправить прямо в окне печати, перед печатью. Итог: ХДФ стоит первой строкой"
+ "n": 2612251813,
+ "v": "2026.12.25 18:13",
+ "file": "tehkarta-2612251813.tkz",
+ "sha256": "3f72fbd2178ca800427000661ce3251a41d73cfb3f58e38e99b7ca2f49aa9c7e",
+ "sig": "Wbz+39IyBGXd/Uird5iFH1receEVAE50Cb+FASCnpbGIlwRk/QgeQnqc39qUPcQDyCy75zx+obX3UL8IhJLOBw==",
+ "size": 3586370,
+ "notes": "Этикетки: помощник печати скачивается прямо из окна этикеток; на сервере без принтеров окно сразу ведёт к помощнику"
 }
