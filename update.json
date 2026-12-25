@@ -1,9 +1,9 @@
 {
- "n": 2612251443,
- "v": "2026.12.25 14:43",
- "file": "tehkarta-2612251443.tkz",
- "sha256": "7e6baa773d94a84b24fefa7a312cf8d14bac503a7a7d051a0fa5e7025bfe98b0",
- "sig": "TK0Z0Z4wDBSFBYp3dzW9VDPDZcwe40GQg91ncPYPjaMEhckbKSLh3WqARitL4fT+WRQ2SOkNSumjWhsNo2yyAA==",
- "size": 3543477,
- "notes": "Материалы, замесы и нормы возвращены; заказ Эко 248; цвета в заказах"
+ "n": 2612251458,
+ "v": "2026.12.25 14:58",
+ "file": "tehkarta-2612251458.tkz",
+ "sha256": "ec9a8d7059ce0b16577cd23f1dad94d3a4d362259fc0b37601b7cf3918387633",
+ "sig": "5rlE3TNLoFivwQhkQ7XjQvHRyqYdp+Ea/pFkyTsBn196w0hV7CN5gWdbDTayGW+0mMJlVWHQBtEhTJfSKsA+DQ==",
+ "size": 3544408,
+ "notes": "Тип заказа не меняется случайным касанием; цвета для Люкс 221"
 }
