@@ -1,9 +1,9 @@
 {
- "n": 2612251813,
- "v": "2026.12.25 18:13",
- "file": "tehkarta-2612251813.tkz",
- "sha256": "3f72fbd2178ca800427000661ce3251a41d73cfb3f58e38e99b7ca2f49aa9c7e",
- "sig": "Wbz+39IyBGXd/Uird5iFH1receEVAE50Cb+FASCnpbGIlwRk/QgeQnqc39qUPcQDyCy75zx+obX3UL8IhJLOBw==",
- "size": 3586370,
- "notes": "Этикетки: помощник печати скачивается прямо из окна этикеток; на сервере без принтеров окно сразу ведёт к помощнику"
+ "n": 2612251830,
+ "v": "2026.12.25 18:30",
+ "file": "tehkarta-2612251830.tkz",
+ "sha256": "50cb9723f33f0eaec50604a9cac5f91edf208c1d5d05d03ae83d574870adf6b7",
+ "sig": "xEShIS5gytWfF9bAf4gtpPVypMbkgrV///cuKZnLusbUuLPu2wQ/BIAd0C8Ot79oDutWFY90K3cC4MQPfCLOCQ==",
+ "size": 3589937,
+ "notes": "Заказы: новые типы «Кухня» и «Детская» и пометка «Срочный»; у каждого типа свой цвет, метки типа крупнее и жирнее. Срочный заказ виден в окнах цехов."
 }
