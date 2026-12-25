@@ -1,9 +1,9 @@
 {
- "n": 2612251303,
- "v": "2026.12.25 13:03",
- "file": "tehkarta-2612251303.tkz",
- "sha256": "b963f97e39b970d794d6269b57225dd455e86b6a3a9d8a9264ecd73ca81138af",
- "sig": "2jNx2sZtHOFwLJyfVk3rcMjekk7HwE/VuLRxyzwoqsaZsRlztmqwmm+e6ildHGJ/eShmcd6V4L8CdyJShg2ZAg==",
- "size": 3513152,
- "notes": "Сборщик каталога из файлов Базиса"
+ "n": 2612251311,
+ "v": "2026.12.25 13:11",
+ "file": "tehkarta-2612251311.tkz",
+ "sha256": "80043851c0220dbc9a655ab582e6de659b84b7aa33dd845e33bd77af3046bd7a",
+ "sig": "SoGDM7TQhNNxOOhoSIygUr9CbvxGQemE0gDcCTbnLDpCeTxAfurvKEjI1RUxn6jNc07iL26llgAsFvL0su67Bw==",
+ "size": 3513406,
+ "notes": "Сборщик каталога: выбор названия по дате и пометка спорных карточек"
 }
