@@ -1,9 +1,9 @@
 {
- "n": 2612251424,
- "v": "2026.12.25 14:24",
- "file": "tehkarta-2612251424.tkz",
- "sha256": "50bee0949a185582759544517936cfb1a86d2d54550743a959dd802071429f1b",
- "sig": "ihM6mz6vJRPuDjjpg3aXsy4czHhSZq7s4qBOQtaaiLWTqIVStQQ1212JOUyIufMo85ftKJVrGmItjhVOmt+rAw==",
- "size": 3531003,
- "notes": "Загрузка заказов Люкс 214–222 и Эко 229–247 из журналов"
+ "n": 2612251436,
+ "v": "2026.12.25 14:36",
+ "file": "tehkarta-2612251436.tkz",
+ "sha256": "1557874adf49df0bfe64b74721a4f35fc8cdadb285e3e2269bed6b9b40b94652",
+ "sig": "i5ofS3paJ1wktaRJhRH+e4z3cDoyc6O1qGT3KGbMWYIdPNfWhmaYsoW58ydKox70qH19odh/zMS0FUnXPOE3CA==",
+ "size": 3537721,
+ "notes": "Названия моделей снова латиницей"
 }
