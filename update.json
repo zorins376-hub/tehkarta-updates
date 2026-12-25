@@ -1,9 +1,9 @@
 {
- "n": 2612212116,
- "v": "2026.12.21 21:16",
- "file": "tehkarta-2612212116.tkz",
- "sha256": "c7fefb7af99d95fc12f340d8cb6505a721e6ef2d182fed4e378d994d10188a73",
- "sig": "NQ17pUeWDXkmIMQIjuC6GtO89FT87aivpyPZgsczFNv28QdM5RT+EBzORpPcneYs5/9u6rU6s6hxAFl7OuaaAg==",
- "size": 3496562,
- "notes": "Зарплата: рядом с суммой человека видно, сколько штраф за уборку"
+ "n": 2612251237,
+ "v": "2026.12.25 12:37",
+ "file": "tehkarta-2612251237.tkz",
+ "sha256": "6982be7d85712a64f03307a9bcc4f018086af4ddba14657eb6ed2cc3c7fcec17",
+ "sig": "v6TxmPk6cUxzP57F1wDDMTaAgpsYF/neGyrbrii/rQ6cvXhkZvAq3GNO+eJRFaLB+EJnSE6TvbUuuVzhNRUrAg==",
+ "size": 3505724,
+ "notes": "Поиск и возврат базы из копий, ежедневные копии, защита файла базы"
 }
