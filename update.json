@@ -1,9 +1,9 @@
 {
- "n": 2612251501,
- "v": "2026.12.25 15:01",
- "file": "tehkarta-2612251501.tkz",
- "sha256": "952bffc7787e9ade4e85bdce0cfc0a3b4b21bf2c9460b8e458324343bd788b09",
- "sig": "QLL1/KLaXuKvHkEOlXwnlA++/KjavIHO/I53RvM9DQn8pX5Pm0PYx31Q4292U9KWyTbB3JYLjnN++cmiXKfgBw==",
- "size": 3544912,
- "notes": "Заказы: исполнение и установка заполнены, 214 и 221 снова Люкс"
+ "n": 2612251517,
+ "v": "2026.12.25 15:17",
+ "file": "tehkarta-2612251517.tkz",
+ "sha256": "a716cdf62096d6a2552f6aee349f58b4bf327a4d7a49b89127440b46d857f3bf",
+ "sig": "qmT5wASds7QfR1gp3y2rNELsUqXEJkJwjDWpNzpNXqrR3tsr8VnqCShuffjO8F8WQtC1N6kVpTFxLi2WwHMkBw==",
+ "size": 3548581,
+ "notes": "Цвет фасада и корпуса на картинках — из заказа и названия"
 }
