@@ -1,9 +1,9 @@
 {
- "n": 2612251311,
- "v": "2026.12.25 13:11",
- "file": "tehkarta-2612251311.tkz",
- "sha256": "80043851c0220dbc9a655ab582e6de659b84b7aa33dd845e33bd77af3046bd7a",
- "sig": "SoGDM7TQhNNxOOhoSIygUr9CbvxGQemE0gDcCTbnLDpCeTxAfurvKEjI1RUxn6jNc07iL26llgAsFvL0su67Bw==",
- "size": 3513406,
- "notes": "Сборщик каталога: выбор названия по дате и пометка спорных карточек"
+ "n": 2612251358,
+ "v": "2026.12.25 13:58",
+ "file": "tehkarta-2612251358.tkz",
+ "sha256": "1bf607457d82a1af3e6f34d1e8edf357ddeb4aed62cdfa793caa961fc2de6d80",
+ "sig": "J7h5rL6UmMM8hQLyEbrj6pZABUYHCX5cw+Ntq8156EyI2qGFwRrBhuKVnA95bYv9nC6ww9Ffwz2qTXI5IJI1AQ==",
+ "size": 3513892,
+ "notes": "Возврат каталога: старые копии с устройств принимаются и после него"
 }
