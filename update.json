@@ -1,9 +1,9 @@
 {
- "n": 2612251718,
- "v": "2026.12.25 17:18",
- "file": "tehkarta-2612251718.tkz",
- "sha256": "94bffe6430c49c7383b42883dc7697ea89d26e5c74d6d0943c5bc03529114859",
- "sig": "IBDggfpUojcaqw4OjT3JJq/xhzlcOogREPqWyEToczcGJAYWFuxhkfL1w7vNlBo4i2HLEF6DExNmFtQedlubAw==",
- "size": 3563892,
- "notes": "Заказ 215: у подвесных Milan 30 Omega WH и LT теперь детали подвесной модели, как в старой выгрузке. Грей глянец: серый грунт, краска Милеси Грей глянец и лак, лак 800 г на м²."
+ "n": 2612251733,
+ "v": "2026.12.25 17:33",
+ "file": "tehkarta-2612251733.tkz",
+ "sha256": "13b8fc647c6d98a81178f5a312f18def6e19c1ebef8a77d3d18c6e409c86cbd7",
+ "sig": "Q5lZd3B0REftHr49lXXof51rHMGILj547JKqxcvhsvjImVHFb/s5ObHCp+Qr8pIsqcpchIgntqxPVoLo/6hACQ==",
+ "size": 3565699,
+ "notes": "Этикетки: название можно поправить прямо в окне печати, перед печатью. Итог: ХДФ стоит первой строкой"
 }
