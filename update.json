@@ -1,9 +1,9 @@
 {
- "n": 2612251458,
- "v": "2026.12.25 14:58",
- "file": "tehkarta-2612251458.tkz",
- "sha256": "ec9a8d7059ce0b16577cd23f1dad94d3a4d362259fc0b37601b7cf3918387633",
- "sig": "5rlE3TNLoFivwQhkQ7XjQvHRyqYdp+Ea/pFkyTsBn196w0hV7CN5gWdbDTayGW+0mMJlVWHQBtEhTJfSKsA+DQ==",
- "size": 3544408,
- "notes": "Тип заказа не меняется случайным касанием; цвета для Люкс 221"
+ "n": 2612251501,
+ "v": "2026.12.25 15:01",
+ "file": "tehkarta-2612251501.tkz",
+ "sha256": "952bffc7787e9ade4e85bdce0cfc0a3b4b21bf2c9460b8e458324343bd788b09",
+ "sig": "QLL1/KLaXuKvHkEOlXwnlA++/KjavIHO/I53RvM9DQn8pX5Pm0PYx31Q4292U9KWyTbB3JYLjnN++cmiXKfgBw==",
+ "size": 3544912,
+ "notes": "Заказы: исполнение и установка заполнены, 214 и 221 снова Люкс"
 }
