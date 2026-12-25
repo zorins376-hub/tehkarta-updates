@@ -1,9 +1,9 @@
 {
- "n": 2612251616,
- "v": "2026.12.25 16:16",
- "file": "tehkarta-2612251616.tkz",
- "sha256": "4ddfcba616a6821d921d895a9b6c832784cf2afb77005759d0263b3571f01ae8",
- "sig": "8A0TbayQcKAYiaWTR1kFSySpsKe4lJlSvK33U+nhqcm8IdF07reRE1p7Mx9Wq2OrqT5HrA2TyfvMHFYUwbH5BA==",
- "size": 3561286,
- "notes": "В заказах Люкса название позиции теперь по цвету из журнала (например, Milan 75 Akcent 2Y LF вместо WH при краске Лофт). Окраска Люкса уточнена по старым выгрузкам: царга красится, дно нет, у тумб Дарк Блу красятся боки и планка. Клей под обои — 64 г на м²."
+ "n": 2612251718,
+ "v": "2026.12.25 17:18",
+ "file": "tehkarta-2612251718.tkz",
+ "sha256": "94bffe6430c49c7383b42883dc7697ea89d26e5c74d6d0943c5bc03529114859",
+ "sig": "IBDggfpUojcaqw4OjT3JJq/xhzlcOogREPqWyEToczcGJAYWFuxhkfL1w7vNlBo4i2HLEF6DExNmFtQedlubAw==",
+ "size": 3563892,
+ "notes": "Заказ 215: у подвесных Milan 30 Omega WH и LT теперь детали подвесной модели, как в старой выгрузке. Грей глянец: серый грунт, краска Милеси Грей глянец и лак, лак 800 г на м²."
 }
