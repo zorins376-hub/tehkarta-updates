@@ -1,9 +1,9 @@
 {
- "n": 2612251517,
- "v": "2026.12.25 15:17",
- "file": "tehkarta-2612251517.tkz",
- "sha256": "a716cdf62096d6a2552f6aee349f58b4bf327a4d7a49b89127440b46d857f3bf",
- "sig": "qmT5wASds7QfR1gp3y2rNELsUqXEJkJwjDWpNzpNXqrR3tsr8VnqCShuffjO8F8WQtC1N6kVpTFxLi2WwHMkBw==",
- "size": 3548581,
- "notes": "Цвет фасада и корпуса на картинках — из заказа и названия"
+ "n": 2612251542,
+ "v": "2026.12.25 15:42",
+ "file": "tehkarta-2612251542.tkz",
+ "sha256": "fe895bd3919eea2ab55bee58edab92f8d41c4ab77a8fa078fa40ba3e86bbc455",
+ "sig": "9oriBWF4ick25UWeaGSadiEQ/qeqabfshR3dROrNjqpm6SUsP7ftZAuaX1tOiQw79o0qAP4XsEBJILEQKUZyDw==",
+ "size": 3554888,
+ "notes": "В моделях Эконома на фасады из МДФ возвращены обои — по цвету из заказа или из названия. В «Комплектацию» добавлены правила на саморезы: ножки, петли, ручки, тандемы, уголки, ушки, крабы, U-борт, держатели зеркала и стекла."
 }
