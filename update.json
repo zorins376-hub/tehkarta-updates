@@ -1,9 +1,9 @@
 {
- "n": 2612251436,
- "v": "2026.12.25 14:36",
- "file": "tehkarta-2612251436.tkz",
- "sha256": "1557874adf49df0bfe64b74721a4f35fc8cdadb285e3e2269bed6b9b40b94652",
- "sig": "i5ofS3paJ1wktaRJhRH+e4z3cDoyc6O1qGT3KGbMWYIdPNfWhmaYsoW58ydKox70qH19odh/zMS0FUnXPOE3CA==",
- "size": 3537721,
- "notes": "Названия моделей снова латиницей"
+ "n": 2612251443,
+ "v": "2026.12.25 14:43",
+ "file": "tehkarta-2612251443.tkz",
+ "sha256": "7e6baa773d94a84b24fefa7a312cf8d14bac503a7a7d051a0fa5e7025bfe98b0",
+ "sig": "TK0Z0Z4wDBSFBYp3dzW9VDPDZcwe40GQg91ncPYPjaMEhckbKSLh3WqARitL4fT+WRQ2SOkNSumjWhsNo2yyAA==",
+ "size": 3543477,
+ "notes": "Материалы, замесы и нормы возвращены; заказ Эко 248; цвета в заказах"
 }
