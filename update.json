@@ -1,9 +1,9 @@
 {
- "n": 2612251408,
- "v": "2026.12.25 14:08",
- "file": "tehkarta-2612251408.tkz",
- "sha256": "9f471609b0becde146d246be8ce0088f31958e9ac72f2de869c4c8ed5a21e445",
- "sig": "QEQ2yXFe0dtw/Xx1v41dLvTdMGh2Udp+sMBC44NH/lXkR1n4LILpMFvBxzVq3nfoUOD5tGsVByv2RB0JT/YADA==",
- "size": 3528274,
- "notes": "Заказы из журнала Excel"
+ "n": 2612251424,
+ "v": "2026.12.25 14:24",
+ "file": "tehkarta-2612251424.tkz",
+ "sha256": "50bee0949a185582759544517936cfb1a86d2d54550743a959dd802071429f1b",
+ "sig": "ihM6mz6vJRPuDjjpg3aXsy4czHhSZq7s4qBOQtaaiLWTqIVStQQ1212JOUyIufMo85ftKJVrGmItjhVOmt+rAw==",
+ "size": 3531003,
+ "notes": "Загрузка заказов Люкс 214–222 и Эко 229–247 из журналов"
 }
